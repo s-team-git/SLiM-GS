@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SLiM-GS · Sharp and Lightweight Fusion of Multi-Temporal 3D Gaussian Submaps</title>
+  <meta name="description" content="SLiM-GS merges independently trained multi-temporal 3D Gaussian submaps into one sharp, lightweight canonical model, sweeping rank 1 across 5 NeRF-OSR scenes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/editorial.css?v=20261203a">
+  <script type="importmap">{"imports":{"three":"./static/vendor/three-0.180.0/three.module.js","three/addons/":"./static/vendor/three-0.180.0/addons/"}}</script>
+  <script defer src="static/js/editorial.js?v=20261203a"></script>
+</head>
+<body>
+
+  <!-- Floating Frosted Navigation -->
+  <nav class="topbar" aria-label="Primary Navigation">
+    <a class="brand" href="#"><i class="brand-dot"></i>SLiM<span>–GS</span></a>
+    <div class="navlinks">
+      <a href="#studio">Fusion Studio</a>
+      <a href="#method">Architecture</a>
+      <a href="#benchmark">Benchmark</a>
+      <a href="#cinema">Latency Cinema</a>
+      <a href="#airground">Air–Ground</a>
+      <a href="#viewer-3d">3D Viewer</a>
+      <a href="#bibtex">Citation</a>
+    </div>
+    <a class="nav-cta" href="static/paper.pdf" target="_blank" rel="noopener">Paper PDF ↗</a>
+  </nav>
+
+  <!-- ==================== HERO: GALLERY WHITE EDITORIAL ==================== -->
+  <header class="hero-band">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-eyebrow">PREPRINT · 5 NERF-OSR SCENES · RANK 1 ACROSS ALL 6 METRICS</p>
+          <h1 class="hero-title">
+            SLiM–GS:<br>
+            <em>Sharp and lightweight</em> fusion of multi-temporal 3DGS submaps.
+          </h1>
+          <p class="hero-sub">
+            Merge independently trained outdoor 3DGS submaps into one crisp canonical model—cutting primitives by 48.6% while beating every compression baseline in both fidelity and speed.
+          </p>
+          <p class="hero-authors">
+            <strong>Anonymous Authors</strong> · Evaluated on <code>lk2</code>, <code>stjohann</code>, <code>stjacob</code>, <code>europa</code>, <code>lwp</code>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#studio">Inspect Visuals ↓</a>
+            <a class="btn btn-secondary" href="#airground">Air–Ground Campus</a>
+            <a class="btn btn-secondary" href="#viewer-3d">Live 3DGS (6 Scenes)</a>
+          </div>
+        </div>
+
+        <!-- Interactive Optical Wipe -->
+        <div class="hero-stage-shell">
+          <div class="hero-stage-top">
+            <span class="mini-title">Degraded Submap vs. SLiM-GS</span>
+            <div class="chip-group">
+              <button type="button" class="light-chip" data-hero-scene="europa_B0" aria-pressed="true">europa B0</button>
+              <button type="button" class="light-chip" data-hero-scene="europa_A1" aria-pressed="false">europa A1</button>
+              <button type="button" class="light-chip" data-hero-scene="lwp_B0" aria-pressed="false">lwp B0</button>
+              <button type="button" class="light-chip" data-hero-scene="stjohann_A1" aria-pressed="false">stjohann A1</button>
+            </div>
+          </div>
+          <div class="optic-wipe">
+            <img id="hero-base-img" src="static/images/v10_showcase/europa_B0/Ours.png" alt="SLiM-GS Fused">
+            <div class="wipe-left" id="hero-wipe-left">
+              <img id="hero-left-img" src="static/images/v10_showcase/europa_B0/SubmapA.png" alt="Degraded Submap">
+            </div>
+            <span class="optic-tag left" id="hero-left-tag">Submap A · 8.83 dB</span>
+            <span class="optic-tag right" id="hero-right-tag">SLiM-GS · 19.46 dB</span>
+            <div class="wipe-line" id="hero-wipe-line"><div class="wipe-knob">↔</div></div>
+            <input class="optic-range" id="hero-range" type="range" min="0" max="100" value="48" aria-label="Hero comparison wipe">
+          </div>
+          <div class="hero-stage-foot">
+            <span id="hero-foot-note">Occluded Submap A recovered by SLiM-GS · <code>+10.63 dB</code></span>
+            <span>50% matched budget</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clean 4-Metric Ribbon -->
+      <div class="kpi-strip">
+        <article class="kpi-card">
+          <div class="k-val">15.81 dB</div>
+          <div class="k-label">Bi-PSNR · Rank 1 / 6</div>
+          <div class="k-sub">A-LPIPS 0.3613 · A-SSIM 0.6751</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">544.8 MiB</div>
+          <div class="k-label">Lowest Peak VRAM</div>
+          <div class="k-sub">−42.2% vs Concat · −26.9% vs LightGS</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">2.22 ms</div>
+          <div class="k-label">450+ FPS on RTX 4090</div>
+          <div class="k-sub">1.84× faster than LightGaussian</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">1.11×</div>
+          <div class="k-label">Zero-Bloat Geometry</div>
+          <div class="k-sub">4.88 ms closed-form V₄ solve</div>
+        </article>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 1: COMPLEMENTARY FUSION STUDIO ==================== -->
+  <section class="band-paper" id="studio">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">01 · COMPLEMENTARY FUSION</p>
+          <h2 class="sec-title">Sharp everywhere—where single submaps fail.</h2>
+          <p class="sec-desc">Compare both input submaps and four compression baselines against SLiM-GS. Hover to inspect 3× details.</p>
+        </div>
+        <div class="chip-group">
+          <button type="button" class="light-chip" data-studio-scene="europa_B0" aria-pressed="true">europa · B0</button>
+          <button type="button" class="light-chip" data-studio-scene="europa_A1" aria-pressed="false">europa · A1</button>
+          <button type="button" class="light-chip" data-studio-scene="lwp_B0" aria-pressed="false">lwp · B0</button>
+          <button type="button" class="light-chip" data-studio-scene="stjohann_A1" aria-pressed="false">stjohann · A1</button>
+          <button type="button" class="light-chip" data-studio-scene="stjohann_B0" aria-pressed="false">stjohann · B0</button>
+        </div>
+      </div>
+
+      <div class="studio-card">
+        <div class="studio-controls">
+          <div class="chip-group">
+            <button type="button" class="light-chip" data-studio-method="SubmapA" aria-pressed="true">Submap A</button>
+            <button type="button" class="light-chip" data-studio-method="SubmapB" aria-pressed="false">Submap B</button>
+            <button type="button" class="light-chip" data-studio-method="NanoGS" aria-pressed="false">NanoGS</button>
+            <button type="button" class="light-chip" data-studio-method="FlexGaussian" aria-pressed="false">FlexGaussian</button>
+            <button type="button" class="light-chip" data-studio-method="PUP3DGS" aria-pressed="false">PUP 3D-GS</button>
+            <button type="button" class="light-chip" data-studio-method="LightGaussian" aria-pressed="false">LightGaussian</button>
+            <button type="button" class="light-chip" data-studio-method="GT" aria-pressed="false">Ground Truth</button>
+          </div>
+        </div>
+
+        <div class="studio-stage-wrap">
+          <div class="optic-wipe studio-optic" id="studio-optic">
+            <img id="studio-base" src="static/images/v10_showcase/europa_B0/Ours.png" alt="SLiM-GS">
+            <div class="wipe-left" id="studio-wipe-left">
+              <img id="studio-left" src="static/images/v10_showcase/europa_B0/SubmapA.png" alt="Compared method">
+            </div>
+            <span class="optic-tag left" id="studio-left-tag">Submap A</span>
+            <span class="optic-tag right" id="studio-right-tag">SLiM-GS</span>
+            <div class="wipe-line" id="studio-wipe-line"><div class="wipe-knob">↔</div></div>
+            <input class="optic-range" id="studio-range" type="range" min="0" max="100" value="50" aria-label="Studio comparison wipe">
+          </div>
+
+          <div class="loupe-panel">
+            <div class="loupe-box">
+              <h4><span>3× Optical Loupe</span><span>Hover to aim</span></h4>
+              <div class="loupe-pair">
+                <div>
+                  <div class="loupe-lens" id="loupe-left"></div>
+                  <div class="loupe-cap" id="loupe-cap-left">Submap A</div>
+                </div>
+                <div>
+                  <div class="loupe-lens ours-lens" id="loupe-right"></div>
+                  <div class="loupe-cap" style="color: var(--accent);">SLiM-GS (Ours)</div>
+                </div>
+              </div>
+            </div>
+            <div class="delta-metrics">
+              <div class="delta-pill">
+                <span>PSNR GAIN</span>
+                <strong id="delta-psnr">+10.63 dB</strong>
+                <small id="delta-psnr-sub">19.46 vs 8.83 dB</small>
+              </div>
+              <div class="delta-pill">
+                <span>LPIPS DELTA</span>
+                <strong id="delta-lpips">-0.382</strong>
+                <small id="delta-lpips-sub">0.283 vs 0.665</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filmstrip" id="studio-filmstrip"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 2: ARCHITECTURE & O(3)->V4 LAB ==================== -->
+  <section class="band-white" id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">02 · ARCHITECTURE &amp; GAUGE GEOMETRY</p>
+          <h2 class="sec-title">Three coupled mechanisms, one compact pipeline.</h2>
+          <p class="sec-desc">Dual-cue scoring, closed-form Klein-V₄ alignment, and tile-safe angular capping eliminate bloat at every stage.</p>
+        </div>
+      </div>
+
+      <figure class="arch-showcase" data-lightbox="static/images/v10_showcase/fig_pipeline.png?v=20261130f" data-lightbox-title="Fig. 1 · SLiM-GS Pipeline Architecture">
+        <img src="static/images/v10_showcase/fig_pipeline.png?v=20261130f" alt="SLiM-GS Architecture Diagram">
+        <figcaption class="arch-cap">
+          <span><strong>Fig. 1 · SLiM-GS Overview.</strong> Leak-free scoring → exact O(3)→V₄ merging &amp; budget cut → exposure-decoupled tile-safe refinement.</span>
+          <span style="font-family: var(--font-mono); color: var(--accent);">Click to inspect full resolution ↗</span>
+        </figcaption>
+      </figure>
+
+      <div class="playground-grid" id="gauge">
+        <div class="canvas-card">
+          <div class="canvas-card-head">
+            <span>Interactive O(3) → Klein-V₄ Surfel Sandbox</span>
+            <div class="chip-group">
+              <button type="button" class="chip" data-gauge-mode="ours" aria-pressed="true">V₄ SLERP (Ours)</button>
+              <button type="button" class="chip" data-gauge-mode="raw" aria-pressed="false">Raw SLERP</button>
+              <button type="button" class="chip" data-gauge-mode="arith" aria-pressed="false">Arithmetic Mean</button>
+            </div>
+          </div>
+          <canvas id="gauge-canvas"></canvas>
+          <div class="slider-row">
+            <button type="button" class="chip" id="gauge-play">❚❚ Pause</button>
+            <input type="range" id="gauge-t" min="0" max="100" value="50" aria-label="Interpolation parameter t">
+            <span id="gauge-t-val">t = 0.50</span>
+          </div>
+          <div class="gauge-readouts">
+            <div class="g-stat good" data-eval><span>VOLUME</span><strong id="gs-vol">1.35×</strong></div>
+            <div class="g-stat good" data-eval><span>THICKNESS</span><strong id="gs-thick">1.11×</strong></div>
+            <div class="g-stat good" data-eval><span>WORST ANGLE</span><strong id="gs-ang">12.07°</strong></div>
+            <div class="g-stat"><span>SOLVE TIME</span><strong id="gs-ms">4.88 ms</strong></div>
+          </div>
+        </div>
+
+        <div class="trilemma-stack">
+          <article class="tri-item">
+            <span class="tri-num">01 · COVERAGE–FISHER SCORING</span>
+            <h3>Dual-cue priority for merging &amp; pruning</h3>
+            <p>Single-pass transmittance <em>r<sub>C</sub></em> + Fisher <em>r<sub>F</sub></em> protects sparse sky anchors while pruning translucent floaters.</p>
+          </article>
+          <article class="tri-item">
+            <span class="tri-num">02 · O(3) → KLEIN-V₄ ALIGNMENT</span>
+            <h3>Zero axis-permutation swelling in 4.88 ms</h3>
+            <p>Canonical semi-axis sorting and 4-way trace maximization keep thin facades razor-sharp (1.11× thickness, 8.4× faster than OT).</p>
+          </article>
+          <article class="tri-item">
+            <span class="tri-num">03 · FROZEN EXPOSURE &amp; TILE CAP</span>
+            <h3>−45.9 MiB VRAM &amp; +19.7% faster rendering</h3>
+            <p>Frozen per-session exposures stop gray averaging; opacity-gated <em>L<sub>ang</sub></em> clamps translucent tile bloaters (α&lt;0.35).</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 3: 5-SCENE PARETO & BENCHMARK ==================== -->
+  <section class="band-paper" id="benchmark">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">03 · FIVE-SCENE BENCHMARK</p>
+          <h2 class="sec-title">Rank 1 on all 6 metrics across 5 NeRF-OSR scenes.</h2>
+          <p class="sec-desc">Exact matched budgets (−48.6% mean), isolated RTX 4090 timing, and zero retuning on held-out <code>europa</code> &amp; <code>lwp</code>.</p>
+        </div>
+      </div>
+
+      <div class="bench-grid">
+        <div class="pareto-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+            <strong style="font-size:13.5px;">5-Scene Pareto Frontier</strong>
+            <div class="chip-group">
+              <button type="button" class="light-chip" data-pareto="psnr_ms" aria-pressed="true">PSNR vs ms</button>
+              <button type="button" class="light-chip" data-pareto="psnr_vram" aria-pressed="false">PSNR vs VRAM</button>
+              <button type="button" class="light-chip" data-pareto="lpips_vram" aria-pressed="false">LPIPS vs VRAM</button>
+            </div>
+          </div>
+          <div id="pareto-svg-box"></div>
+        </div>
+
+        <div class="table-shell">
+          <div class="chip-group">
+            <button type="button" class="light-chip" data-bench-tab="mean5" aria-pressed="true">5-Scene Mean</button>
+            <button type="button" class="light-chip" data-bench-tab="europa" aria-pressed="false">europa (New)</button>
+            <button type="button" class="light-chip" data-bench-tab="lwp" aria-pressed="false">lwp (New)</button>
+            <button type="button" class="light-chip" data-bench-tab="lk2" aria-pressed="false">lk2</button>
+            <button type="button" class="light-chip" data-bench-tab="stjohann" aria-pressed="false">stjohann</button>
+            <button type="button" class="light-chip" data-bench-tab="stjacob" aria-pressed="false">stjacob</button>
+            <button type="button" class="light-chip" data-bench-tab="ablation" aria-pressed="false">Ablation</button>
+            <button type="button" class="light-chip" data-bench-tab="cov" aria-pressed="false">Covariance Ops</button>
+          </div>
+          <div class="data-table-wrap">
+            <table class="ieee">
+              <thead id="bench-thead"></thead>
+              <tbody id="bench-tbody"></tbody>
+            </table>
+          </div>
+          <p id="bench-note" style="margin:10px 2px 0; font-size:12px; color:var(--muted);"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 4: LATENCY & SMOOTHNESS CINEMA ==================== -->
+  <section class="band-white" id="cinema">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">04 · LATENCY &amp; SMOOTHNESS CINEMA</p>
+          <h2 class="sec-title">2.2×–2.6× faster rendering in motion.</h2>
+          <p class="sec-desc">Trajectory playback paced by isolated RTX 4090 render latency.</p>
+        </div>
+        <div class="chip-group">
+          <button type="button" class="light-chip" data-cinema-scene="lk2" aria-pressed="true">lk2 · 2.30×</button>
+          <button type="button" class="light-chip" data-cinema-scene="stjohann" aria-pressed="false">stjohann · 2.21×</button>
+          <button type="button" class="light-chip" data-cinema-scene="stjacob" aria-pressed="false">stjacob · 2.56×</button>
+        </div>
+      </div>
+
+      <div class="cinema-toolbar">
+        <div class="chip-group" role="group" aria-label="Trajectory playback mode">
+          <button type="button" class="light-chip" data-cinema-mode="race" aria-pressed="true">Latency Race</button>
+          <button type="button" class="light-chip" data-cinema-mode="cadence" aria-pressed="false">60 Hz Cadence</button>
+          <button type="button" class="light-chip" data-cinema-mode="sync" aria-pressed="false">Frame-Locked</button>
+        </div>
+        <div class="cinema-actions">
+          <button type="button" class="cinema-play-btn" id="cinema-play">▶ Play</button>
+          <button type="button" class="light-chip" id="cinema-restart">↺ Restart</button>
+        </div>
+      </div>
+
+      <div class="cinema-mode-banner" id="cinema-mode-banner">
+        <strong>Latency Race:</strong> Playback speed scaled strictly by measured RTX 4090 latency ratio (t_ours / t_method).
+      </div>
+
+      <div class="video-grid" id="cinema-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 5: IN-THE-WILD AIR-GROUND FEATURE CHAPTER ==================== -->
+  <section class="band-paper" id="airground">
+    <div class="wrap">
+      <!-- Chapter Header + 4 Headline Metrics -->
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">05 · IN-THE-WILD AIR–GROUND CASE STUDY · SYSU YIXIAN HALL</p>
+          <h2 class="sec-title">From aerial fog to eye-level clarity—in one 296k model.</h2>
+          <p class="sec-desc">Fusing a January drone submap (290k, cold daylight) with a December handheld Insta360 walk (302k, warm sunset) at an exact 50% primitive budget.</p>
+        </div>
+        <button type="button" class="btn btn-primary" id="ag-jump-3d">Walk Inside Yixian Hall (70.1 MB 3DGS) ↓</button>
+      </div>
+
+      <div class="ag-kpi-strip">
+        <article class="kpi-card">
+          <div class="k-val">+12.98 dB</div>
+          <div class="k-label">Blurred Entry Arch Recovery</div>
+          <div class="k-sub">11.05 → 24.03 dB ROI vs Drone Only</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">553 FPS</div>
+          <div class="k-label">Fastest Across All 9 Methods</div>
+          <div class="k-sub">1.81 ms · 1.61× faster than LightGS</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">1,436 MiB</div>
+          <div class="k-label">Lowest Isolated Peak VRAM</div>
+          <div class="k-sub">−28.8% vs LightGS · −49.3% vs Concat</div>
+        </article>
+        <article class="kpi-card">
+          <div class="k-val">23.51 dB</div>
+          <div class="k-label">Rank-1 Bidirectional PSNR</div>
+          <div class="k-sub">24.47 dB Ground · 22.56 dB Aerial</div>
+        </article>
+      </div>
+
+      <!-- BEAT 1: Curated 3-Story Full-Width Interactive Wipe + 3x Detail Loupe -->
+      <div class="ag-chapter-card">
+        <div class="ag-story-tabs" role="tablist" aria-label="Curated Air-Ground stories">
+          <button type="button" class="ag-story-tab" data-ag-story="entry_recovery" aria-pressed="true">
+            <span class="st-num">01</span>
+            <div>
+              <strong>Eye-Level Blur Recovery</strong>
+              <small>Drone fog (11.05 dB) → SLiM-GS sharp arches (24.03 dB)</small>
+            </div>
+          </button>
+          <button type="button" class="ag-story-tab" data-ag-story="aerial_clean" aria-pressed="false">
+            <span class="st-num">02</span>
+            <div>
+              <strong>Aerial Floater Suppression</strong>
+              <small>2× Concat sky artifacts (13.53 dB) → SLiM-GS clean (24.09 dB)</small>
+            </div>
+          </button>
+          <button type="button" class="ag-story-tab" data-ag-story="lighting_shift" aria-pressed="false">
+            <span class="st-num">03</span>
+            <div>
+              <strong>10.5-Month Lighting Switch</strong>
+              <small>Same 296k model: Jan Cold Daylight ↔ Dec Golden Sunset</small>
+            </div>
+          </button>
+        </div>
+
+        <div class="ag-hero-stage">
+          <div class="optic-wipe ag-hero-optic" id="ag-hero-optic">
+            <img id="ag-base-img" src="static/images/yixian_airground/ground_0026/v9.png" alt="SLiM-GS Air-Ground">
+            <div class="wipe-left" id="ag-wipe-left">
+              <img id="ag-left-img" src="static/images/yixian_airground/ground_0026/aerial.png" alt="Compared Air-Ground input">
+            </div>
+            <span class="optic-tag left" id="ag-left-tag">Drone Only · 13.53 dB</span>
+            <span class="optic-tag right" id="ag-right-tag">SLiM-GS (50%) · 24.30 dB</span>
+            <div class="wipe-line" id="ag-wipe-line"><div class="wipe-knob">↔</div></div>
+            <input class="optic-range" id="ag-range" type="range" min="0" max="100" value="50" aria-label="Air-Ground story wipe">
+          </div>
+
+          <div class="ag-story-aside">
+            <div class="loupe-box">
+              <h4><span>3× Detail Crop</span><span>Hover image to move</span></h4>
+              <div class="loupe-pair">
+                <div>
+                  <div class="loupe-lens" id="ag-loupe-left"></div>
+                  <div class="loupe-cap" id="ag-loupe-cap-left">Drone Only</div>
+                </div>
+                <div>
+                  <div class="loupe-lens ours-lens" id="ag-loupe-right"></div>
+                  <div class="loupe-cap" id="ag-loupe-cap-right" style="color: var(--accent);">SLiM-GS (Ours)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ag-story-note" id="ag-story-note">
+              <h4>Why this matters</h4>
+              <p id="ag-story-desc">Drone block models degrade into opaque white fog at pedestrian height. SLiM-GS transfers eye-level brick and arch geometry from Insta360 while keeping the 50% budget.</p>
+              <div class="ag-story-stat">
+                <strong id="ag-story-delta">+12.98 dB</strong>
+                <span id="ag-story-delta-sub">Entry Arch ROI · 553 FPS · 1,436 MiB</span>
+              </div>
+            </div>
+
+            <div class="ag-mini-sources">
+              <div class="ag-src-chip">
+                <img src="static/images/yixian_airground/capture_aerial.webp" alt="Drone input">
+                <div><strong>Jan Drone</strong><span>290k · Cold Sun</span></div>
+              </div>
+              <div class="ag-src-chip">
+                <img src="static/images/yixian_airground/capture_ground.webp" alt="Insta360 input">
+                <div><strong>Dec Insta360</strong><span>302k · Sunset</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEAT 2: Full-Width Visible 12s Synchronized Air-Ground Flythrough -->
+      <div class="ag-block-head">
+        <div>
+          <h3>Synchronized 12-second Air–Ground Flythrough</h3>
+          <p>Identical 288-frame (24 fps) pedestrian-to-facade camera path—left is Drone Only, right is our 296k SLiM-GS model.</p>
+        </div>
+        <div class="cinema-actions">
+          <button type="button" class="cinema-play-btn" id="ag-vid-play">❚❚ Pause</button>
+          <button type="button" class="light-chip" id="ag-vid-restart">↺ Restart</button>
+        </div>
+      </div>
+      <div class="ag-video-pair ag-video-wide">
+        <figure class="ag-vid-box">
+          <div class="ag-vid-wrap">
+            <video id="ag-vid-aerial" src="static/videos/yixian_airground/aerial_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="auto"></video>
+            <span class="hud-pill slow-pill ag-vid-badge">Drone Only · 13.30 dB · 351 FPS</span>
+          </div>
+          <figcaption><span>Drone Aerial Submap Only (290k)</span><code>Severe ground-level fog &amp; washed stonework</code></figcaption>
+        </figure>
+        <figure class="ag-vid-box ours-ag-vid">
+          <div class="ag-vid-wrap">
+            <video id="ag-vid-ours" src="static/videos/yixian_airground/v9_exposure_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="auto"></video>
+            <span class="hud-pill ours-pill ag-vid-badge">SLiM-GS (Ours) · 24.47 dB · 553 FPS</span>
+          </div>
+          <figcaption><span>SLiM-GS Air–Ground Fused (296k, 50% budget)</span><code>Crisp brick arches · 1.61× faster · lowest VRAM</code></figcaption>
+        </figure>
+      </div>
+
+      <!-- BEAT 3: At-a-Glance 4-Card Baseline Progression (No Clicks Needed) -->
+      <div class="ag-block-head">
+        <div>
+          <h3>Why existing baselines fall short on real Air–Ground data</h3>
+          <p>Same Entry Arch held-out view (0026.jpg) at exact matched 50% primitive budget—click any card to open the full 9-method sheet.</p>
+        </div>
+        <button type="button" class="light-chip" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">Full 9-Method Sheet ↗</button>
+      </div>
+      <div class="ag-prog-grid">
+        <figure class="ag-prog-card bad-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
+          <img src="static/images/yixian_airground/ground_0026/aerial.png" alt="Drone Only">
+          <figcaption>
+            <div class="ag-prog-top"><strong>Drone Only</strong><code class="bad-num">11.05 dB ROI</code></div>
+            <span>Heavy white fog hides entrance arches · 351 FPS</span>
+          </figcaption>
+        </figure>
+        <figure class="ag-prog-card bad-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
+          <img src="static/images/yixian_airground/ground_0026/nanogs.png" alt="NanoGS">
+          <figcaption>
+            <div class="ag-prog-top"><strong>NanoGS (50%)</strong><code class="bad-num">12.44 dB ROI</code></div>
+            <span>Training-free pruning fails to clear aerial fog · 500 FPS</span>
+          </figcaption>
+        </figure>
+        <figure class="ag-prog-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
+          <img src="static/images/yixian_airground/ground_0026/light.png" alt="LightGaussian">
+          <figcaption>
+            <div class="ag-prog-top"><strong>LightGaussian (50%)</strong><code>22.36 dB ROI</code></div>
+            <span>Softer arch edges · 344 FPS · 2,018 MiB VRAM</span>
+          </figcaption>
+        </figure>
+        <figure class="ag-prog-card ours-prog-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
+          <img src="static/images/yixian_airground/ground_0026/v9.png" alt="SLiM-GS">
+          <figcaption>
+            <div class="ag-prog-top"><strong>SLiM-GS (Ours, 50%)</strong><code class="good-num">24.03 dB ROI</code></div>
+            <span>Sharpest arches · <strong>553 FPS</strong> · <strong>1,436 MiB</strong> VRAM</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- BEAT 4: Full-Width Spacious 9-Method Benchmark Table (Zero Horizontal Scroll) -->
+      <div class="ag-full-table">
+        <div class="ag-table-head">
+          <strong>Complete 9-Method Quantitative Benchmark — SYSU Yixian Hall (6 Ground + 6 Aerial Held-Out Views · Exclusive Single-Process RTX 4090)</strong>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="light-chip" data-lightbox="static/images/yixian_airground/yixian_9method_aerial_overview.jpg" data-lightbox-title="Yixian Hall · 9-Method Aerial Overview Comparison">Aerial 9-Method Sheet ↗</button>
+            <button type="button" class="light-chip" data-lightbox="static/images/yixian_airground/yixian_lighting_decoupling.jpg" data-lightbox-title="Yixian Hall · Cross-Session Lighting Decoupling">Lighting Sheet ↗</button>
+          </div>
+        </div>
+        <div class="data-table-wrap" style="margin-top:12px;">
+          <table class="ieee">
+            <thead>
+              <tr>
+                <th>Method</th>
+                <th>Prims</th>
+                <th>Ground PSNR ↑</th>
+                <th>Aerial PSNR ↑</th>
+                <th>Bi-PSNR ↑</th>
+                <th>Entry ROI ↑</th>
+                <th>Bi-LPIPS ↓</th>
+                <th>Render ms ↓</th>
+                <th>FPS ↑</th>
+                <th>Peak MiB ↓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="ref-row"><td>Aerial Only (Drone, Jan)</td><td>290,344</td><td>13.30</td><td>21.22</td><td>17.26</td><td>11.05</td><td>0.1888</td><td>2.85</td><td>351</td><td>1,786.0</td></tr>
+              <tr class="ref-row"><td>Ground Only (Insta360, Dec)</td><td>302,479</td><td>24.42</td><td>12.06</td><td>18.24</td><td>23.93</td><td>0.1732</td><td>2.33</td><td>429</td><td>1,672.0</td></tr>
+              <tr class="ref-row"><td>Direct Concatenation (2×)</td><td>592,823</td><td>16.50</td><td>14.03</td><td>15.26</td><td>12.36</td><td>0.2069</td><td>4.74</td><td>211</td><td>2,830.0</td></tr>
+              <tr><td>NanoGS (50%)</td><td>296,412</td><td>16.61</td><td>13.80</td><td>15.21</td><td>12.44</td><td>0.1996</td><td class="second">2.00</td><td class="second">500</td><td class="second">1,792.0</td></tr>
+              <tr><td>FlexGaussian (50%)</td><td>296,412</td><td>16.50</td><td>14.03</td><td>15.26</td><td>12.36</td><td>0.2069</td><td>2.84</td><td>352</td><td>1,970.0</td></tr>
+              <tr><td>PUP 3D-GS (50%)</td><td>296,412</td><td>24.17</td><td>22.50</td><td>23.34</td><td>22.28</td><td>0.0827</td><td>2.84</td><td>352</td><td>2,000.0</td></tr>
+              <tr><td>LightGaussian (50%)</td><td>296,412</td><td class="second">24.19</td><td class="best">22.61</td><td class="second">23.40</td><td class="second">22.36</td><td class="best">0.0822</td><td>2.91</td><td>344</td><td>2,018.0</td></tr>
+              <tr class="ours-row"><td>SLiM-GS (Ours, 50%)</td><td>296,412</td><td class="best">24.47</td><td class="second">22.56</td><td class="best">23.51</td><td class="best">24.03</td><td class="second">0.0825</td><td class="best">1.81*</td><td class="best">553*</td><td class="best">1,436.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:10px 2px 0; font-size:11.5px; color:var(--muted);">*SLiM-GS with frozen domain exposure achieves 1.81 ms (553 FPS, 1,436 MiB, 23.47 dB Bi-PSNR); canonical SLiM-GS achieves 1.83 ms (546 FPS, 1,436 MiB, 23.51 dB Bi-PSNR). Isolated single-process RTX 4090 timing averaged across all 6 ground + 6 aerial held-out views.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 6: LIVE 3DGS VIEWER ==================== -->
+  <section class="band-charcoal" id="viewer-3d">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">06 · INTERACTIVE WEBGL 2 VIEWER · 6 SCENES</p>
+          <h2 class="sec-title">Explore all 6 canonical SH3 models live.</h2>
+          <p class="sec-desc">Uncompressed, full-resolution fused <code>.ply</code> scenes (5 NeRF-OSR + real-world Air–Ground Yixian Hall) rendered via Spark WebGL 2.</p>
+        </div>
+        <a class="btn btn-dark-ghost" id="viewer-download-ply" href="https://github.com/s-team-git/SLiM-GS/releases/download/v1.0-models/stjohann_ours_gauge_aligned.ply" download="stjohann_ours_gauge_aligned.ply">Download stjohann .ply (199.6 MB) ↓</a>
+      </div>
+
+      <div class="viewer-scene-bar" role="group" aria-label="Select 3DGS dataset scene">
+        <span class="viewer-scene-label">SCENE</span>
+        <div class="chip-group">
+          <button type="button" class="chip" data-viewer-scene="yixian" aria-pressed="false">yixian (Air–Ground) · 296k</button>
+          <button type="button" class="chip" data-viewer-scene="stjohann" aria-pressed="true">stjohann · 805k</button>
+          <button type="button" class="chip" data-viewer-scene="lk2" aria-pressed="false">lk2 · 514k</button>
+          <button type="button" class="chip" data-viewer-scene="stjacob" aria-pressed="false">stjacob · 735k</button>
+          <button type="button" class="chip" data-viewer-scene="europa" aria-pressed="false">europa · 720k</button>
+          <button type="button" class="chip" data-viewer-scene="lwp" aria-pressed="false">lwp · 597k</button>
+        </div>
+      </div>
+
+      <div class="viewer-shell" id="gaussian-viewer-card">
+        <div id="webgl-canvas-container" class="gaussian-canvas"
+             data-manifest-url="static/models/stjohann_20261111_nearclip_fix/manifest.json"
+             data-model-revision="20261118_coverage_v9">
+          <div id="webgl-loading-overlay" class="viewer-loading">
+            <div>
+              <p id="webgl-loading-text">stjohann · 804,870 SH3 Gaussians · 199.6 MB · WebGL 2</p>
+              <button class="btn btn-dark-primary" type="button" id="load-viewer">Launch Live 3DGS Viewer</button>
+            </div>
+          </div>
+        </div>
+        <div class="viewer-bar">
+          <p id="viewer-runtime-status" role="status">stjohann · 804,870 Gaussians · Drag to orbit, scroll to zoom</p>
+          <div class="viewer-tools">
+            <button type="button" id="viewer-reset" data-viewer-control disabled>Reset</button>
+            <button type="button" id="btn-auto-rotate" data-viewer-control aria-pressed="false" disabled>Auto-Orbit</button>
+            <button type="button" id="viewer-fullscreen" data-viewer-control disabled>Fullscreen</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 7: FULL FIGURE & BIBTEX ==================== -->
+  <section class="band-paper" id="bibtex">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="sec-eyebrow">07 · VISUAL SUMMARY &amp; CITATION</p>
+          <h2 class="sec-title">7-column qualitative overview &amp; BibTeX.</h2>
+        </div>
+      </div>
+
+      <figure class="full-fig-card" data-lightbox="static/images/v10_showcase/fig_complementary_baselines.jpg" data-lightbox-title="Fig. 2 · Complementary Submap Fusion vs. Budget-Matched Baselines">
+        <img src="static/images/v10_showcase/fig_complementary_baselines.jpg" alt="Unified 7-column Complementary Fusion Comparison">
+        <figcaption class="arch-cap">
+          <span><strong>Fig. 2 · Multi-Temporal Fusion vs. Baselines.</strong> Left: Submap A &amp; B inputs. Right: five 50%-budget fusion/compression methods.</span>
+          <span style="font-family: var(--font-mono); color: var(--accent);">Click to zoom ↗</span>
+        </figcaption>
+      </figure>
+
+      <div class="bibtex-box">
+        <button type="button" class="copy-btn" id="copy-bibtex">Copy BibTeX</button>
+<pre id="bibtex-code" style="margin:0;">@article{slimgs2026,
+  title   = {SLiM-GS: Sharp and Lightweight Fusion of Multi-Temporal 3D Gaussian Submaps},
+  author  = {Anonymous Authors},
+  journal = {arXiv preprint},
+  year    = {2026}
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="brand" href="#"><i class="brand-dot"></i>SLiM<span>–GS</span></a> · Sharp and lightweight multi-temporal 3DGS submap fusion.</div>
+      <div class="footer-links">
+        <a href="static/paper.pdf" target="_blank" rel="noopener">Paper PDF</a>
+        <a href="static/supplementary.pdf" target="_blank" rel="noopener">Supplementary</a>
+        <a href="static/data/publication_results.json" target="_blank" rel="noopener">Results JSON</a>
+        <a href="extended_results.html">Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <dialog id="lightbox" class="lightbox">
+    <div class="lightbox-bar">
+      <strong id="lightbox-title">Figure</strong>
+      <button type="button" class="chip" id="lightbox-close">Close ×</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" alt="Fullscreen figure preview">
+    </div>
+  </dialog>
+
+</body>
+</html>

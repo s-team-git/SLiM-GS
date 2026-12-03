@@ -1,0 +1,3195 @@
+{
+  "schema_version": 1,
+  "scene": "stjohann",
+  "generated_at": "2026-11-10T07:11:45.965180+00:00",
+  "groups": {
+    "A": {
+      "group": "A",
+      "result": {
+        "scene": "stjohann",
+        "group": "A",
+        "training_seconds": 295.2437334060669,
+        "original_ply_sha256": "51d781bdab0b3130f159c28445f9fc11004fc98e47b24d2eba2fb3fd2333ca7e",
+        "new_ply_sha256": "d3a74120f641711b058b1cfac27b7ccfad4237425e623c4d758613f38dc90527",
+        "original": {
+          "per_view": [
+            {
+              "image": "01-08_07_30_IMG_6600.JPG",
+              "psnr": 18.866296768188477,
+              "ssim": 0.8637082576751709,
+              "lpips": 0.2185993790626526
+            },
+            {
+              "image": "01-08_07_30_IMG_6570.JPG",
+              "psnr": 14.141050338745117,
+              "ssim": 0.5003052353858948,
+              "lpips": 0.5263648629188538
+            },
+            {
+              "image": "01-08_07_30_IMG_6610.JPG",
+              "psnr": 15.445272445678711,
+              "ssim": 0.6152887344360352,
+              "lpips": 0.38335156440734863
+            },
+            {
+              "image": "21-11_09_50_IMG_3562.JPG",
+              "psnr": 13.577911376953125,
+              "ssim": 0.7213817834854126,
+              "lpips": 0.33707690238952637
+            }
+          ],
+          "mean": {
+            "psnr": 15.507632732391357,
+            "ssim": 0.6751710027456284,
+            "lpips": 0.36634817719459534
+          },
+          "primitives": 669459,
+          "test_exposure": "identity; no test fitting"
+        },
+        "v2": {
+          "per_view": [
+            {
+              "image": "01-08_07_30_IMG_6600.JPG",
+              "psnr": 18.61333465576172,
+              "ssim": 0.8990795612335205,
+              "lpips": 0.14638198912143707
+            },
+            {
+              "image": "01-08_07_30_IMG_6570.JPG",
+              "psnr": 14.354787826538086,
+              "ssim": 0.4955141246318817,
+              "lpips": 0.5481890439987183
+            },
+            {
+              "image": "01-08_07_30_IMG_6610.JPG",
+              "psnr": 15.770912170410156,
+              "ssim": 0.6884161829948425,
+              "lpips": 0.29733940958976746
+            },
+            {
+              "image": "21-11_09_50_IMG_3562.JPG",
+              "psnr": 13.584356307983398,
+              "ssim": 0.7431772351264954,
+              "lpips": 0.2761230766773224
+            }
+          ],
+          "mean": {
+            "psnr": 15.58084774017334,
+            "ssim": 0.706546775996685,
+            "lpips": 0.3170083798468113
+          },
+          "primitives": 812580,
+          "test_exposure": "identity; no test fitting"
+        },
+        "delta": {
+          "psnr": 0.07321500778198242,
+          "ssim": 0.03137577325105667,
+          "lpips": -0.04933979734778404
+        },
+        "final_step": 15000,
+        "selected_using_test": false,
+        "note": "Source models only. Fusion/compression benchmark remains on original inputs until explicit validation."
+      },
+      "training_config": {
+        "scene": "stjohann",
+        "group": "A",
+        "seed": 42,
+        "iterations": 15000,
+        "training_images": [
+          "01-08_07_30_IMG_6530.JPG",
+          "01-08_07_30_IMG_6550.JPG",
+          "01-08_07_30_IMG_6555.JPG",
+          "01-08_07_30_IMG_6575.JPG",
+          "01-08_07_30_IMG_6580.JPG",
+          "01-08_07_30_IMG_6585.JPG",
+          "01-08_07_30_IMG_6590.JPG",
+          "01-08_07_30_IMG_6595.JPG",
+          "01-08_07_30_IMG_6615.JPG",
+          "01-08_07_30_IMG_6620.JPG",
+          "01-08_07_30_IMG_6625.JPG",
+          "01-08_07_30_IMG_6630.JPG",
+          "21-11_09_50_IMG_3457.JPG",
+          "21-11_09_50_IMG_3462.JPG",
+          "21-11_09_50_IMG_3467.JPG",
+          "21-11_09_50_IMG_3472.JPG",
+          "21-11_09_50_IMG_3477.JPG",
+          "21-11_09_50_IMG_3482.JPG",
+          "21-11_09_50_IMG_3487.JPG",
+          "21-11_09_50_IMG_3492.JPG",
+          "21-11_09_50_IMG_3497.JPG",
+          "21-11_09_50_IMG_3502.JPG",
+          "21-11_09_50_IMG_3507.JPG",
+          "21-11_09_50_IMG_3512.JPG",
+          "21-11_09_50_IMG_3517.JPG",
+          "21-11_09_50_IMG_3522.JPG",
+          "21-11_09_50_IMG_3527.JPG",
+          "21-11_09_50_IMG_3532.JPG",
+          "21-11_09_50_IMG_3537.JPG",
+          "21-11_09_50_IMG_3542.JPG",
+          "21-11_09_50_IMG_3547.JPG",
+          "21-11_09_50_IMG_3552.JPG",
+          "21-11_09_50_IMG_3557.JPG",
+          "21-11_09_50_IMG_3567.JPG",
+          "21-11_09_50_IMG_3572.JPG",
+          "21-11_09_50_IMG_3577.JPG",
+          "21-11_09_50_IMG_3582.JPG"
+        ],
+        "test_images": [
+          "01-08_07_30_IMG_6600.JPG",
+          "01-08_07_30_IMG_6570.JPG",
+          "01-08_07_30_IMG_6610.JPG",
+          "21-11_09_50_IMG_3562.JPG"
+        ],
+        "selection": "fixed final iteration; no held-out checkpoint selection",
+        "initialization": "train-only fixed-camera triangulation",
+        "initial_points": 28203,
+        "geometry_sha256": "ffdb6f21f98bb1a03c65b958972210438b81eee288291910a89703fbc59415ab",
+        "geometry_manifest": {
+          "scene": "stjohann",
+          "group": "A",
+          "timestamp_iso": "2026-11-10T14:41:14.614209",
+          "method": "RootSIFT mutual ratio matching; fixed-camera epipolar filtering; multi-view DLT triangulation",
+          "coordinate_frame": "Existing kai_cameras_normalized.json world frame; normalized units, not metric units",
+          "train_camera_names": [
+            "01-08_07_30_IMG_6530.JPG",
+            "01-08_07_30_IMG_6550.JPG",
+            "01-08_07_30_IMG_6555.JPG",
+            "01-08_07_30_IMG_6575.JPG",
+            "01-08_07_30_IMG_6580.JPG",
+            "01-08_07_30_IMG_6585.JPG",
+            "01-08_07_30_IMG_6590.JPG",
+            "01-08_07_30_IMG_6595.JPG",
+            "01-08_07_30_IMG_6615.JPG",
+            "01-08_07_30_IMG_6620.JPG",
+            "01-08_07_30_IMG_6625.JPG",
+            "01-08_07_30_IMG_6630.JPG",
+            "21-11_09_50_IMG_3457.JPG",
+            "21-11_09_50_IMG_3462.JPG",
+            "21-11_09_50_IMG_3467.JPG",
+            "21-11_09_50_IMG_3472.JPG",
+            "21-11_09_50_IMG_3477.JPG",
+            "21-11_09_50_IMG_3482.JPG",
+            "21-11_09_50_IMG_3487.JPG",
+            "21-11_09_50_IMG_3492.JPG",
+            "21-11_09_50_IMG_3497.JPG",
+            "21-11_09_50_IMG_3502.JPG",
+            "21-11_09_50_IMG_3507.JPG",
+            "21-11_09_50_IMG_3512.JPG",
+            "21-11_09_50_IMG_3517.JPG",
+            "21-11_09_50_IMG_3522.JPG",
+            "21-11_09_50_IMG_3527.JPG",
+            "21-11_09_50_IMG_3532.JPG",
+            "21-11_09_50_IMG_3537.JPG",
+            "21-11_09_50_IMG_3542.JPG",
+            "21-11_09_50_IMG_3547.JPG",
+            "21-11_09_50_IMG_3552.JPG",
+            "21-11_09_50_IMG_3557.JPG",
+            "21-11_09_50_IMG_3567.JPG",
+            "21-11_09_50_IMG_3572.JPG",
+            "21-11_09_50_IMG_3577.JPG",
+            "21-11_09_50_IMG_3582.JPG"
+          ],
+          "excluded_heldout_names": [
+            "01-08_07_30_IMG_6570.JPG",
+            "01-08_07_30_IMG_6600.JPG",
+            "01-08_07_30_IMG_6610.JPG",
+            "08-08_16_00_IMG_8065.JPG",
+            "08-08_16_00_IMG_8105.JPG",
+            "21-11_09_50_IMG_3562.JPG",
+            "21-11_15_30_IMG_4502.JPG",
+            "21-11_15_30_IMG_4557.JPG"
+          ],
+          "train_view_count": 37,
+          "heldout_rgb_or_features_used": false,
+          "camera_poses_optimized": false,
+          "random_or_planar_points_added": false,
+          "mask_semantics": "255 keeps a pixel; 0 excludes it. Dataset masks target dynamic objects; sky is NOT masked.",
+          "mask_source": "https://github.com/r00tman/NeRF-OSR#data",
+          "opencv_version": "4.12.0",
+          "parameters": {
+            "group": "all",
+            "max_features": 10000,
+            "neighbors": 12,
+            "ratio": 0.8,
+            "epipolar_px": 1.5,
+            "reprojection_px": 2.0,
+            "min_angle_deg": 1.5,
+            "threads": 6
+          },
+          "camera_json_sha256": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45",
+          "split_manifest_sha256": "9f6449d2220842c023f98f6b5b6f217c00ea153c831c914b47c967c5aa89de78",
+          "preparation_script_sha256": "bd7eec9425c495e7b994711235ee419040ecf2257e5068ba8c9daa947ec70205",
+          "input_sha256": {
+            "01-08_07_30_IMG_6530.JPG": {
+              "rgb": "766fe749defffa6a5a89075e3a78c326d5133760951d2541b3cc2c7a68edc2a9",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6550.JPG": {
+              "rgb": "b869e4e50014747b70224c83642964bda74d464c54774c3ea4bba786d3e8d7e2",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6555.JPG": {
+              "rgb": "265051a4652e35cc8e6f016346eb51e7d511c557e0ea08447b5c88493260fdf8",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6575.JPG": {
+              "rgb": "6d96ff7e8d85c28f279720bf51c4c830d40ed4b6771cc95a574ca0f7f458fa6b",
+              "mask": "c6df76466790e62970703c454fb642d6a6e9c0e627b668db83462d47a45c2876"
+            },
+            "01-08_07_30_IMG_6580.JPG": {
+              "rgb": "4fd473b40bd6a52a619f62c213ed4e73d42d2badca134e68ceb9fe63b03f704f",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6585.JPG": {
+              "rgb": "a135cfc31f7da0f39236a63c4bb5c19c14394d9ae3cb8724ea91cfbd63a07944",
+              "mask": "985c98fd4733a4f7d1716320ed39d7ea8f499adb41caddf3dc98f8db7e1353e7"
+            },
+            "01-08_07_30_IMG_6590.JPG": {
+              "rgb": "70c9de12be0c7aecbf894c8000abe66ee2c280cc6eef2650725079d7c0d788a3",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6595.JPG": {
+              "rgb": "064c9ca74bb60dd6b446885b16be86ad1589b272c90e919814faaebd4eed9c69",
+              "mask": null
+            },
+            "01-08_07_30_IMG_6615.JPG": {
+              "rgb": "86b10ca6306f870bfba9202e28be72b8014391110047aa34d034ca7e9da92894",
+              "mask": "be3ad7521715e72302ad6306e632ee8663e7b6d23872e189fb2a879cdf66aab4"
+            },
+            "01-08_07_30_IMG_6620.JPG": {
+              "rgb": "75a59f7fdf7e0e13c48af340685a7735189d4bdb8251849e70ac58a008543662",
+              "mask": "b5159f3c00f62d865163af10e698624a1cafc49c0f20bd4ea2f6f51c06d671c7"
+            },
+            "01-08_07_30_IMG_6625.JPG": {
+              "rgb": "3ca5012826cf304ac24f1ff453a2c4afeac9d3fc4b89daca6f8c178e13c74fb7",
+              "mask": "9cf8a76c422c4f2dea3c59dd95f0ac972bc82b7f3bda1731c6f4676e0a3dbe63"
+            },
+            "01-08_07_30_IMG_6630.JPG": {
+              "rgb": "0f5dd8d469c0a2edb4161bf3d5a56a6fdf0f526cacb88f561c95b5216ff0d36a",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "21-11_09_50_IMG_3457.JPG": {
+              "rgb": "1f41c85356f61521d4b21f46670663e534915a5ea8ce53603a365c6bac0ba760",
+              "mask": "93322bf19fc0c9a685bd622b50e9aa30f8c40bc2302d3181ebc758195db4901d"
+            },
+            "21-11_09_50_IMG_3462.JPG": {
+              "rgb": "969fe55cf68aa58b689ff978b9bfcbb8ada170b2dae5da864b0faefcedf8b0df",
+              "mask": "cb3c914a3e322b6bf3c07681baddd08ba6f38490a92eab2100fcb6a238f0f6e5"
+            },
+            "21-11_09_50_IMG_3467.JPG": {
+              "rgb": "3555b42d6086dd2fd0f55386f78d349f4a1f2f64195fa386e9d7e6e24e279cb7",
+              "mask": "f1f014626773be24705f8d99a79480e5c06ac3ab2cbd49e528f0ccb6229f8e5b"
+            },
+            "21-11_09_50_IMG_3472.JPG": {
+              "rgb": "5a52b4d9f7b889baaa082220fa7dc6b3fe5c4f35a1292d71c75e0896fcc40a42",
+              "mask": "6e78796d4e6395dca6d6992acc8d11b238e528dc81739fe2a9b97c1eb85a83d3"
+            },
+            "21-11_09_50_IMG_3477.JPG": {
+              "rgb": "121c34c9facc3ac2b38fa188d664e691e156f52b9ca12737077f5828e11c7ecd",
+              "mask": "34603667b7849d7dc3642956bd5fac57d5fcf28d4da49bde5419873b15a3d07a"
+            },
+            "21-11_09_50_IMG_3482.JPG": {
+              "rgb": "741d7f13910b8f9edb9f525172524e2964c222721979c768a769eb52b01b3fa6",
+              "mask": "50899a237ee26378c8b3c5b9a2c412c657f5c9a050802e99afe8d84df1690c6e"
+            },
+            "21-11_09_50_IMG_3487.JPG": {
+              "rgb": "51b3ad86682bb0fc9f429fd86cb173964637cdde5a775b095d39c1487bf31d3f",
+              "mask": "ec96392cadf4a7cc4b0f38300fe1460f00dbfe938daa8e6f04c5ec35dadc7234"
+            },
+            "21-11_09_50_IMG_3492.JPG": {
+              "rgb": "490661ededd6ddb18f2e749c5f0fd7eda9f36d92d9b83cb9ef52a9ee56288ea2",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "21-11_09_50_IMG_3497.JPG": {
+              "rgb": "b40d07b23634ad31e64e5aa7b72377a288e0ab4ad263e6eb86b0184af12cf86a",
+              "mask": "ef5a49b5ac6fbac9449db0e2003e568784378342388ffaffe6beaec440c8870c"
+            },
+            "21-11_09_50_IMG_3502.JPG": {
+              "rgb": "5b428302e89f5f6af0da7d46f1c27f1461bae8f400018c09ea24f256d81de232",
+              "mask": "f33a12b0d5b393b3cd6c2099943857fbb063e2482c5f1858f03f4ade56dfb94c"
+            },
+            "21-11_09_50_IMG_3507.JPG": {
+              "rgb": "aa31986a46d37a3013c0dd4dff427504f5a26b147ef9e408f20eb5c44af0cedc",
+              "mask": "a82afdef42ef33c894778470b6bfd56afcedf1d4ffdb92ac1bfa14c90f798f56"
+            },
+            "21-11_09_50_IMG_3512.JPG": {
+              "rgb": "3e198dbee9b9994bcbcc3e014ca85a03cddde1f752f0b4e31dbd352e8f0e65ee",
+              "mask": "00e2372196da566d676c4c949d1e7141dbac9d078bf84b7b7ffa16a1a3f3af40"
+            },
+            "21-11_09_50_IMG_3517.JPG": {
+              "rgb": "e4bcf4387de6508e6635500f207d547428418c0c824464b0fae90f11cffbd0e5",
+              "mask": "d5ea3330c5bc14ee0f73b3beb9c2e74e2e095d30aced093b25725c6d3f2a5e6f"
+            },
+            "21-11_09_50_IMG_3522.JPG": {
+              "rgb": "1cbe9be8b90576d4dc35f7279412084957424d67ef6ac3937eac919d33b9e7ce",
+              "mask": "b861637ffab6cef9a8e968e9d82ee28cf56bc1cb46935eb887e0f1ee409e8427"
+            },
+            "21-11_09_50_IMG_3527.JPG": {
+              "rgb": "59aa782c0dddb7e54bc6c982be9fb87bab31758088e15b4d84c0a9956f7cdcb4",
+              "mask": "bb427c149b2b993e4a0bf0c5e18dd3a3efb2d24e6b5af3ceeeb98e98a5e463f5"
+            },
+            "21-11_09_50_IMG_3532.JPG": {
+              "rgb": "d833c795ece7581125e90114f6727b1015d1f86f9202bbc71f5916da9f6d3f96",
+              "mask": "64bfe4ac26da33b92a616aa8024f784df9c9e6b3951e5173ff1a50dafe24e541"
+            },
+            "21-11_09_50_IMG_3537.JPG": {
+              "rgb": "5caf04cc9353fd31449081a68d880791bdc9512192ddbb3a29ea95e373f01d56",
+              "mask": "f7ec98cf3b2ca2848f0c0081fb06537c788a00ada1f01409ca2f190e4a281d0b"
+            },
+            "21-11_09_50_IMG_3542.JPG": {
+              "rgb": "c4917e90fac8927d482dd581b35cd5f9bc5ae956d925f859722b706bc8378a9c",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "21-11_09_50_IMG_3547.JPG": {
+              "rgb": "0ae26dabbae73a878a026977f8924ed6c7e32c16153881fad3fc6fbd0528eb55",
+              "mask": "3c2a05417eacc74bc83bf1dfdd60d3bd2d900b63ad4299d3a460ef7fa206f566"
+            },
+            "21-11_09_50_IMG_3552.JPG": {
+              "rgb": "08072ec9273da9e0e7216da27b38d9729c96a13847226c93e201d280544be52d",
+              "mask": "1fb94dc3f6ff505c7dde0290de492c10a1972ebf85357f3343a89747b5938eea"
+            },
+            "21-11_09_50_IMG_3557.JPG": {
+              "rgb": "07869db42e366d456f9e3744c464738ccf53661238194f5460944aef59ac01df",
+              "mask": "27826feff576875f0e7d797b123e33164e983ad66177a92438720c20d5b35419"
+            },
+            "21-11_09_50_IMG_3567.JPG": {
+              "rgb": "a9ca43e1f13ec00792d0650caa6b4ad4b8870b52d47ee614d400932873873fb1",
+              "mask": "58cd8eebb3eeaca2c5c6bcc46b1b301cdc563d16a157fe5cf49e2e716046c63e"
+            },
+            "21-11_09_50_IMG_3572.JPG": {
+              "rgb": "e068f9eb305397809c6443b7641a17c50918de4d3a9eba9ab55ebd98948267ef",
+              "mask": "65f8fd972affe124aa7bf3e20925f1c480c95a24008635931023d17d7411e005"
+            },
+            "21-11_09_50_IMG_3577.JPG": {
+              "rgb": "1c55e2dad2842b71f52984c86e29b8cd744bd2e45b19a20175c38eb5f122d684",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "21-11_09_50_IMG_3582.JPG": {
+              "rgb": "ec856f1d42f24aef765ae91358f485701c47423ef2e430f750911b8b408c58ee",
+              "mask": "f86e344046c9f8261746fe6cda6de81d3328bc699e9762eb390a82ff847db285"
+            }
+          },
+          "pair_count": 266,
+          "accepted_pair_edges": 193170,
+          "track_camera_conflicts_rejected": 1037,
+          "candidate_tracks": 28207,
+          "point_count": 28203,
+          "reprojection_error_px": {
+            "count": 28203,
+            "min": 2.611372656247113e-05,
+            "median": 0.23852655291557312,
+            "mean": 0.3380590869226826,
+            "p90": 0.7505231380462647,
+            "max": 1.9997402429580688
+          },
+          "track_length": {
+            "count": 28203,
+            "min": 2.0,
+            "median": 3.0,
+            "mean": 4.460305641243839,
+            "p90": 9.0,
+            "max": 28.0
+          },
+          "triangulation_angle_deg": {
+            "count": 28203,
+            "min": 1.5005366802215576,
+            "median": 13.952859878540039,
+            "mean": 21.0426170451292,
+            "p90": 51.33574600219727,
+            "max": 127.83610534667969
+          },
+          "camera_median_baseline_normalized": 0.19133702141391715,
+          "points_bounds": {
+            "min": [
+              -1.5331908464431763,
+              -0.6495689153671265,
+              -0.6252841949462891
+            ],
+            "max": [
+              0.724968671798706,
+              0.20566417276859283,
+              0.8051382899284363
+            ],
+            "median": [
+              0.033066511154174805,
+              -0.035963594913482666,
+              -0.4394422471523285
+            ]
+          },
+          "view_coverage": [
+            {
+              "image": "01-08_07_30_IMG_6530.JPG",
+              "sift_features": 10001,
+              "reconstructed_track_observations": 5871,
+              "occupied_8x8_image_cells": 48,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6550.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 3997,
+              "occupied_8x8_image_cells": 50,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6555.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 4435,
+              "occupied_8x8_image_cells": 54,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6575.JPG",
+              "sift_features": 5766,
+              "reconstructed_track_observations": 274,
+              "occupied_8x8_image_cells": 28,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9987151342975207
+            },
+            {
+              "image": "01-08_07_30_IMG_6580.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 343,
+              "occupied_8x8_image_cells": 43,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6585.JPG",
+              "sift_features": 6506,
+              "reconstructed_track_observations": 352,
+              "occupied_8x8_image_cells": 42,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6590.JPG",
+              "sift_features": 2820,
+              "reconstructed_track_observations": 82,
+              "occupied_8x8_image_cells": 26,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6595.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 4681,
+              "occupied_8x8_image_cells": 52,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "01-08_07_30_IMG_6615.JPG",
+              "sift_features": 8811,
+              "reconstructed_track_observations": 5800,
+              "occupied_8x8_image_cells": 41,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9990582570838252
+            },
+            {
+              "image": "01-08_07_30_IMG_6620.JPG",
+              "sift_features": 2757,
+              "reconstructed_track_observations": 2039,
+              "occupied_8x8_image_cells": 27,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9988461112750886
+            },
+            {
+              "image": "01-08_07_30_IMG_6625.JPG",
+              "sift_features": 9281,
+              "reconstructed_track_observations": 3505,
+              "occupied_8x8_image_cells": 39,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9563966573199528
+            },
+            {
+              "image": "01-08_07_30_IMG_6630.JPG",
+              "sift_features": 4147,
+              "reconstructed_track_observations": 1756,
+              "occupied_8x8_image_cells": 29,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_09_50_IMG_3457.JPG",
+              "sift_features": 9555,
+              "reconstructed_track_observations": 4803,
+              "occupied_8x8_image_cells": 47,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9052868277186761
+            },
+            {
+              "image": "21-11_09_50_IMG_3462.JPG",
+              "sift_features": 5754,
+              "reconstructed_track_observations": 3736,
+              "occupied_8x8_image_cells": 34,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9998023788416076
+            },
+            {
+              "image": "21-11_09_50_IMG_3467.JPG",
+              "sift_features": 6480,
+              "reconstructed_track_observations": 3484,
+              "occupied_8x8_image_cells": 36,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9994468454491726
+            },
+            {
+              "image": "21-11_09_50_IMG_3472.JPG",
+              "sift_features": 9935,
+              "reconstructed_track_observations": 5182,
+              "occupied_8x8_image_cells": 52,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.996943336288416
+            },
+            {
+              "image": "21-11_09_50_IMG_3477.JPG",
+              "sift_features": 9652,
+              "reconstructed_track_observations": 4207,
+              "occupied_8x8_image_cells": 49,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9747943108028335
+            },
+            {
+              "image": "21-11_09_50_IMG_3482.JPG",
+              "sift_features": 9451,
+              "reconstructed_track_observations": 1997,
+              "occupied_8x8_image_cells": 55,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9588040510625738
+            },
+            {
+              "image": "21-11_09_50_IMG_3487.JPG",
+              "sift_features": 9527,
+              "reconstructed_track_observations": 1070,
+              "occupied_8x8_image_cells": 46,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9745461924439197
+            },
+            {
+              "image": "21-11_09_50_IMG_3492.JPG",
+              "sift_features": 4492,
+              "reconstructed_track_observations": 1073,
+              "occupied_8x8_image_cells": 34,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_09_50_IMG_3497.JPG",
+              "sift_features": 8985,
+              "reconstructed_track_observations": 1287,
+              "occupied_8x8_image_cells": 47,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9862843122786304
+            },
+            {
+              "image": "21-11_09_50_IMG_3502.JPG",
+              "sift_features": 9893,
+              "reconstructed_track_observations": 4202,
+              "occupied_8x8_image_cells": 59,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9839880688534279
+            },
+            {
+              "image": "21-11_09_50_IMG_3507.JPG",
+              "sift_features": 6064,
+              "reconstructed_track_observations": 2847,
+              "occupied_8x8_image_cells": 38,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9991079343971632
+            },
+            {
+              "image": "21-11_09_50_IMG_3512.JPG",
+              "sift_features": 9280,
+              "reconstructed_track_observations": 2683,
+              "occupied_8x8_image_cells": 51,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9667595188902007
+            },
+            {
+              "image": "21-11_09_50_IMG_3517.JPG",
+              "sift_features": 4054,
+              "reconstructed_track_observations": 2916,
+              "occupied_8x8_image_cells": 30,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9996269208037825
+            },
+            {
+              "image": "21-11_09_50_IMG_3522.JPG",
+              "sift_features": 9774,
+              "reconstructed_track_observations": 5815,
+              "occupied_8x8_image_cells": 48,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.970848108747045
+            },
+            {
+              "image": "21-11_09_50_IMG_3527.JPG",
+              "sift_features": 3553,
+              "reconstructed_track_observations": 2020,
+              "occupied_8x8_image_cells": 32,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999972328807556
+            },
+            {
+              "image": "21-11_09_50_IMG_3532.JPG",
+              "sift_features": 9681,
+              "reconstructed_track_observations": 5003,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9704824172576832
+            },
+            {
+              "image": "21-11_09_50_IMG_3537.JPG",
+              "sift_features": 9671,
+              "reconstructed_track_observations": 5327,
+              "occupied_8x8_image_cells": 59,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9511330895390071
+            },
+            {
+              "image": "21-11_09_50_IMG_3542.JPG",
+              "sift_features": 4729,
+              "reconstructed_track_observations": 3286,
+              "occupied_8x8_image_cells": 36,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_09_50_IMG_3547.JPG",
+              "sift_features": 9734,
+              "reconstructed_track_observations": 5675,
+              "occupied_8x8_image_cells": 60,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9534930268595041
+            },
+            {
+              "image": "21-11_09_50_IMG_3552.JPG",
+              "sift_features": 5682,
+              "reconstructed_track_observations": 4001,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999898538961038
+            },
+            {
+              "image": "21-11_09_50_IMG_3557.JPG",
+              "sift_features": 9832,
+              "reconstructed_track_observations": 4555,
+              "occupied_8x8_image_cells": 57,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9808002733451536
+            },
+            {
+              "image": "21-11_09_50_IMG_3567.JPG",
+              "sift_features": 9425,
+              "reconstructed_track_observations": 2454,
+              "occupied_8x8_image_cells": 42,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9701806006493506
+            },
+            {
+              "image": "21-11_09_50_IMG_3572.JPG",
+              "sift_features": 7153,
+              "reconstructed_track_observations": 4497,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999474247343566
+            },
+            {
+              "image": "21-11_09_50_IMG_3577.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 6175,
+              "occupied_8x8_image_cells": 64,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_09_50_IMG_3582.JPG",
+              "sift_features": 9587,
+              "reconstructed_track_observations": 4364,
+              "occupied_8x8_image_cells": 52,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9630503841607565
+            }
+          ],
+          "preparation_wall_s": 117.65949142503086,
+          "geometry_init_sha256": "ffdb6f21f98bb1a03c65b958972210438b81eee288291910a89703fbc59415ab",
+          "train_names": [
+            "01-08_07_30_IMG_6530.JPG",
+            "01-08_07_30_IMG_6550.JPG",
+            "01-08_07_30_IMG_6555.JPG",
+            "01-08_07_30_IMG_6575.JPG",
+            "01-08_07_30_IMG_6580.JPG",
+            "01-08_07_30_IMG_6585.JPG",
+            "01-08_07_30_IMG_6590.JPG",
+            "01-08_07_30_IMG_6595.JPG",
+            "01-08_07_30_IMG_6615.JPG",
+            "01-08_07_30_IMG_6620.JPG",
+            "01-08_07_30_IMG_6625.JPG",
+            "01-08_07_30_IMG_6630.JPG",
+            "21-11_09_50_IMG_3457.JPG",
+            "21-11_09_50_IMG_3462.JPG",
+            "21-11_09_50_IMG_3467.JPG",
+            "21-11_09_50_IMG_3472.JPG",
+            "21-11_09_50_IMG_3477.JPG",
+            "21-11_09_50_IMG_3482.JPG",
+            "21-11_09_50_IMG_3487.JPG",
+            "21-11_09_50_IMG_3492.JPG",
+            "21-11_09_50_IMG_3497.JPG",
+            "21-11_09_50_IMG_3502.JPG",
+            "21-11_09_50_IMG_3507.JPG",
+            "21-11_09_50_IMG_3512.JPG",
+            "21-11_09_50_IMG_3517.JPG",
+            "21-11_09_50_IMG_3522.JPG",
+            "21-11_09_50_IMG_3527.JPG",
+            "21-11_09_50_IMG_3532.JPG",
+            "21-11_09_50_IMG_3537.JPG",
+            "21-11_09_50_IMG_3542.JPG",
+            "21-11_09_50_IMG_3547.JPG",
+            "21-11_09_50_IMG_3552.JPG",
+            "21-11_09_50_IMG_3557.JPG",
+            "21-11_09_50_IMG_3567.JPG",
+            "21-11_09_50_IMG_3572.JPG",
+            "21-11_09_50_IMG_3577.JPG",
+            "21-11_09_50_IMG_3582.JPG"
+          ],
+          "training_images": [
+            "01-08_07_30_IMG_6530.JPG",
+            "01-08_07_30_IMG_6550.JPG",
+            "01-08_07_30_IMG_6555.JPG",
+            "01-08_07_30_IMG_6575.JPG",
+            "01-08_07_30_IMG_6580.JPG",
+            "01-08_07_30_IMG_6585.JPG",
+            "01-08_07_30_IMG_6590.JPG",
+            "01-08_07_30_IMG_6595.JPG",
+            "01-08_07_30_IMG_6615.JPG",
+            "01-08_07_30_IMG_6620.JPG",
+            "01-08_07_30_IMG_6625.JPG",
+            "01-08_07_30_IMG_6630.JPG",
+            "21-11_09_50_IMG_3457.JPG",
+            "21-11_09_50_IMG_3462.JPG",
+            "21-11_09_50_IMG_3467.JPG",
+            "21-11_09_50_IMG_3472.JPG",
+            "21-11_09_50_IMG_3477.JPG",
+            "21-11_09_50_IMG_3482.JPG",
+            "21-11_09_50_IMG_3487.JPG",
+            "21-11_09_50_IMG_3492.JPG",
+            "21-11_09_50_IMG_3497.JPG",
+            "21-11_09_50_IMG_3502.JPG",
+            "21-11_09_50_IMG_3507.JPG",
+            "21-11_09_50_IMG_3512.JPG",
+            "21-11_09_50_IMG_3517.JPG",
+            "21-11_09_50_IMG_3522.JPG",
+            "21-11_09_50_IMG_3527.JPG",
+            "21-11_09_50_IMG_3532.JPG",
+            "21-11_09_50_IMG_3537.JPG",
+            "21-11_09_50_IMG_3542.JPG",
+            "21-11_09_50_IMG_3547.JPG",
+            "21-11_09_50_IMG_3552.JPG",
+            "21-11_09_50_IMG_3557.JPG",
+            "21-11_09_50_IMG_3567.JPG",
+            "21-11_09_50_IMG_3572.JPG",
+            "21-11_09_50_IMG_3577.JPG",
+            "21-11_09_50_IMG_3582.JPG"
+          ]
+        },
+        "camera_sha256": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45",
+        "exposure": "train-only diagonal RGB affine; mean-zero log-gain/bias gauge; identity at test",
+        "exposure_lr": 0.001,
+        "exposure_gain_penalty": 0.01,
+        "exposure_bias_penalty": 0.1,
+        "background": [
+          0.87,
+          0.87,
+          0.89
+        ],
+        "downscale": 1,
+        "density_stop": 10000,
+        "density_cap": 800000,
+        "loss": "0.8 full RGB L1 + 0.2 SSIM + exposure regularization",
+        "scope": "bundled source-pipeline repair; not a single-factor causal ablation",
+        "torch_version": "2.5.1",
+        "script_sha256": "bcdc874f9e3ea5c5046e66015dac2ab7809312724ef1cb2f407e2f61dfd31e80",
+        "exposure_first_gradient_l1": 1.161875605583191
+      },
+      "source": {
+        "result_file": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\A\\source_quality_results.json",
+        "result_sha256": "529702dc0c0cc4069b2add04b31f48bca5f8a35ed0ab1615ddd241bae68eb886",
+        "training_config_file": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\A\\training_config.json",
+        "training_config_sha256": "778b5f3fef0f495aa3f340526e013b62c2864a1c43dfeeaea681084c29d91703"
+      },
+      "views": [
+        {
+          "image": "01-08_07_30_IMG_6600.JPG",
+          "original": {
+            "psnr": 18.866296768188477,
+            "ssim": 0.8637082576751709,
+            "lpips": 0.2185993790626526
+          },
+          "v2": {
+            "psnr": 18.61333465576172,
+            "ssim": 0.8990795612335205,
+            "lpips": 0.14638198912143707
+          },
+          "images": {
+            "original": "static/images/source_quality/A/original/01-08_07_30_IMG_6600.JPG.png",
+            "v2_final": "static/images/source_quality/A/v2_final/01-08_07_30_IMG_6600.JPG.png",
+            "real_gt": "static/images/source_quality/A/real_gt/01-08_07_30_IMG_6600.JPG.png"
+          },
+          "width": 1280,
+          "height": 847,
+          "image_sha256": {
+            "original": "a8ea61147b68a0f02c2e187291fc44ca50d4ccc574ef59d210da9d01aa3ed96f",
+            "v2_final": "b2da82ae0873b088b03c503f36aeb8d6ed030af9e6899e50d9ced5810e9e3b23",
+            "real_gt": "39f7491ec7d19c0d8be52912acaecbafc8ce42340a5f97bfe342300c95c2cb6d"
+          }
+        },
+        {
+          "image": "01-08_07_30_IMG_6570.JPG",
+          "original": {
+            "psnr": 14.141050338745117,
+            "ssim": 0.5003052353858948,
+            "lpips": 0.5263648629188538
+          },
+          "v2": {
+            "psnr": 14.354787826538086,
+            "ssim": 0.4955141246318817,
+            "lpips": 0.5481890439987183
+          },
+          "images": {
+            "original": "static/images/source_quality/A/original/01-08_07_30_IMG_6570.JPG.png",
+            "v2_final": "static/images/source_quality/A/v2_final/01-08_07_30_IMG_6570.JPG.png",
+            "real_gt": "static/images/source_quality/A/real_gt/01-08_07_30_IMG_6570.JPG.png"
+          },
+          "width": 1280,
+          "height": 847,
+          "image_sha256": {
+            "original": "cde6d4e38a223aa20b75be642f6069d99c183af31d70d899e5d868a9ca97bc99",
+            "v2_final": "40fd655fcc722f8b53a16e57950c5c91c0b99b99885e365bf5f7ab51c05b4b68",
+            "real_gt": "8459aa2dd335421630ae73e1cc91d9bcf4ebea6b61c69277ed813c438036ecd6"
+          }
+        },
+        {
+          "image": "01-08_07_30_IMG_6610.JPG",
+          "original": {
+            "psnr": 15.445272445678711,
+            "ssim": 0.6152887344360352,
+            "lpips": 0.38335156440734863
+          },
+          "v2": {
+            "psnr": 15.770912170410156,
+            "ssim": 0.6884161829948425,
+            "lpips": 0.29733940958976746
+          },
+          "images": {
+            "original": "static/images/source_quality/A/original/01-08_07_30_IMG_6610.JPG.png",
+            "v2_final": "static/images/source_quality/A/v2_final/01-08_07_30_IMG_6610.JPG.png",
+            "real_gt": "static/images/source_quality/A/real_gt/01-08_07_30_IMG_6610.JPG.png"
+          },
+          "width": 1280,
+          "height": 847,
+          "image_sha256": {
+            "original": "c3002fcd19774817b7744f52eb1b4a8b22d2a9271a99104bc9517aa17d94cad2",
+            "v2_final": "53e8abc8efd1c3649343222b1f19d595706034c8b0cdd64670081c7253abb4ea",
+            "real_gt": "8b90b1dece560aeec1df4de25e2a0b16feb2e094878c83c611a649d7899aa73c"
+          }
+        },
+        {
+          "image": "21-11_09_50_IMG_3562.JPG",
+          "original": {
+            "psnr": 13.577911376953125,
+            "ssim": 0.7213817834854126,
+            "lpips": 0.33707690238952637
+          },
+          "v2": {
+            "psnr": 13.584356307983398,
+            "ssim": 0.7431772351264954,
+            "lpips": 0.2761230766773224
+          },
+          "images": {
+            "original": "static/images/source_quality/A/original/21-11_09_50_IMG_3562.JPG.png",
+            "v2_final": "static/images/source_quality/A/v2_final/21-11_09_50_IMG_3562.JPG.png",
+            "real_gt": "static/images/source_quality/A/real_gt/21-11_09_50_IMG_3562.JPG.png"
+          },
+          "width": 1280,
+          "height": 847,
+          "image_sha256": {
+            "original": "3d8bf6ae3cb1cf772b441986d38422be9e373d3224118163a46d85477d1786d7",
+            "v2_final": "c6480fd1f5a584b42265aa1c74136c4815b116986f8cb3d7875809903af2d3ad",
+            "real_gt": "33a9f3e3187df091dc2c8352ea1a57e345b62de9670578c24ea4e5a88ff75478"
+          }
+        }
+      ]
+    },
+    "B": {
+      "group": "B",
+      "result": {
+        "scene": "stjohann",
+        "group": "B",
+        "training_seconds": 290.8729147911072,
+        "original_ply_sha256": "ee9eb6083dda14857ef9b44d96f4d8b8ff19546bf2663350bc686f543e56ccb2",
+        "new_ply_sha256": "7bd724813adbe402afae388acc4ecce87d071ea1a672aa84cc2a78ff691bd9be",
+        "original": {
+          "per_view": [
+            {
+              "image": "21-11_15_30_IMG_4557.JPG",
+              "psnr": 13.424947738647461,
+              "ssim": 0.623673141002655,
+              "lpips": 0.35949215292930603
+            },
+            {
+              "image": "08-08_16_00_IMG_8105.JPG",
+              "psnr": 10.521661758422852,
+              "ssim": 0.647031307220459,
+              "lpips": 0.4479276239871979
+            },
+            {
+              "image": "08-08_16_00_IMG_8065.JPG",
+              "psnr": 16.320465087890625,
+              "ssim": 0.7982602119445801,
+              "lpips": 0.29770219326019287
+            },
+            {
+              "image": "21-11_15_30_IMG_4502.JPG",
+              "psnr": 15.863517761230469,
+              "ssim": 0.4931873679161072,
+              "lpips": 0.5453447103500366
+            }
+          ],
+          "mean": {
+            "psnr": 14.032648086547852,
+            "ssim": 0.6405380070209503,
+            "lpips": 0.41261667013168335
+          },
+          "primitives": 584108,
+          "test_exposure": "identity; no test fitting"
+        },
+        "v2": {
+          "per_view": [
+            {
+              "image": "21-11_15_30_IMG_4557.JPG",
+              "psnr": 15.045316696166992,
+              "ssim": 0.6630480885505676,
+              "lpips": 0.2912839651107788
+            },
+            {
+              "image": "08-08_16_00_IMG_8105.JPG",
+              "psnr": 10.44225788116455,
+              "ssim": 0.667667806148529,
+              "lpips": 0.4048190414905548
+            },
+            {
+              "image": "08-08_16_00_IMG_8065.JPG",
+              "psnr": 16.923797607421875,
+              "ssim": 0.8496791124343872,
+              "lpips": 0.20528987050056458
+            },
+            {
+              "image": "21-11_15_30_IMG_4502.JPG",
+              "psnr": 15.810303688049316,
+              "ssim": 0.5426890254020691,
+              "lpips": 0.5106926560401917
+            }
+          ],
+          "mean": {
+            "psnr": 14.555418968200684,
+            "ssim": 0.6807710081338882,
+            "lpips": 0.35302138328552246
+          },
+          "primitives": 809741,
+          "test_exposure": "identity; no test fitting"
+        },
+        "delta": {
+          "psnr": 0.522770881652832,
+          "ssim": 0.04023300111293793,
+          "lpips": -0.05959528684616089
+        },
+        "final_step": 15000,
+        "selected_using_test": false,
+        "note": "Source models only. Fusion/compression benchmark remains on original inputs until explicit validation."
+      },
+      "training_config": {
+        "scene": "stjohann",
+        "group": "B",
+        "seed": 42,
+        "iterations": 15000,
+        "training_images": [
+          "08-08_16_00_IMG_8060.JPG",
+          "08-08_16_00_IMG_8070.JPG",
+          "08-08_16_00_IMG_8075.JPG",
+          "08-08_16_00_IMG_8080.JPG",
+          "08-08_16_00_IMG_8085.JPG",
+          "08-08_16_00_IMG_8090.JPG",
+          "08-08_16_00_IMG_8095.JPG",
+          "08-08_16_00_IMG_8100.JPG",
+          "08-08_16_00_IMG_8110.JPG",
+          "08-08_16_00_IMG_8115.JPG",
+          "08-08_16_00_IMG_8120.JPG",
+          "08-08_16_00_IMG_8125.JPG",
+          "08-08_16_00_IMG_8130.JPG",
+          "08-08_16_00_IMG_8135.JPG",
+          "08-08_16_00_IMG_8140.JPG",
+          "08-08_16_00_IMG_8145.JPG",
+          "08-08_16_00_IMG_8150.JPG",
+          "19-11_15_50_IMG_2722.JPG",
+          "19-11_15_50_IMG_2727.JPG",
+          "19-11_15_50_IMG_2732.JPG",
+          "19-11_15_50_IMG_2737.JPG",
+          "19-11_15_50_IMG_2742.JPG",
+          "19-11_15_50_IMG_2747.JPG",
+          "19-11_15_50_IMG_2752.JPG",
+          "19-11_15_50_IMG_2757.JPG",
+          "19-11_15_50_IMG_2762.JPG",
+          "19-11_15_50_IMG_2767.JPG",
+          "19-11_15_50_IMG_2772.JPG",
+          "19-11_15_50_IMG_2777.JPG",
+          "19-11_15_50_IMG_2782.JPG",
+          "19-11_15_50_IMG_2787.JPG",
+          "19-11_15_50_IMG_2792.JPG",
+          "19-11_15_50_IMG_2797.JPG",
+          "19-11_15_50_IMG_2802.JPG",
+          "19-11_15_50_IMG_2807.JPG",
+          "19-11_15_50_IMG_2812.JPG",
+          "19-11_15_50_IMG_2817.JPG",
+          "19-11_15_50_IMG_2822.JPG",
+          "19-11_15_50_IMG_2827.JPG",
+          "19-11_15_50_IMG_2832.JPG",
+          "19-11_15_50_IMG_2837.JPG",
+          "21-11_15_30_IMG_4477.JPG",
+          "21-11_15_30_IMG_4482.JPG",
+          "21-11_15_30_IMG_4487.JPG",
+          "21-11_15_30_IMG_4492.JPG",
+          "21-11_15_30_IMG_4497.JPG",
+          "21-11_15_30_IMG_4507.JPG",
+          "21-11_15_30_IMG_4512.JPG",
+          "21-11_15_30_IMG_4517.JPG",
+          "21-11_15_30_IMG_4522.JPG",
+          "21-11_15_30_IMG_4527.JPG",
+          "21-11_15_30_IMG_4532.JPG",
+          "21-11_15_30_IMG_4537.JPG",
+          "21-11_15_30_IMG_4542.JPG",
+          "21-11_15_30_IMG_4547.JPG",
+          "21-11_15_30_IMG_4552.JPG",
+          "21-11_15_30_IMG_4562.JPG",
+          "21-11_15_30_IMG_4567.JPG",
+          "21-11_15_30_IMG_4572.JPG",
+          "21-11_15_30_IMG_4577.JPG"
+        ],
+        "test_images": [
+          "21-11_15_30_IMG_4557.JPG",
+          "08-08_16_00_IMG_8105.JPG",
+          "08-08_16_00_IMG_8065.JPG",
+          "21-11_15_30_IMG_4502.JPG"
+        ],
+        "selection": "fixed final iteration; no held-out checkpoint selection",
+        "initialization": "train-only fixed-camera triangulation",
+        "initial_points": 40830,
+        "geometry_sha256": "d4825ef54dd2649a10987a374be5dd74a7a4e11f3afbb6054325b852615e0cc5",
+        "geometry_manifest": {
+          "scene": "stjohann",
+          "group": "B",
+          "timestamp_iso": "2026-11-10T14:44:19.778733",
+          "method": "RootSIFT mutual ratio matching; fixed-camera epipolar filtering; multi-view DLT triangulation",
+          "coordinate_frame": "Existing kai_cameras_normalized.json world frame; normalized units, not metric units",
+          "train_camera_names": [
+            "08-08_16_00_IMG_8060.JPG",
+            "08-08_16_00_IMG_8070.JPG",
+            "08-08_16_00_IMG_8075.JPG",
+            "08-08_16_00_IMG_8080.JPG",
+            "08-08_16_00_IMG_8085.JPG",
+            "08-08_16_00_IMG_8090.JPG",
+            "08-08_16_00_IMG_8095.JPG",
+            "08-08_16_00_IMG_8100.JPG",
+            "08-08_16_00_IMG_8110.JPG",
+            "08-08_16_00_IMG_8115.JPG",
+            "08-08_16_00_IMG_8120.JPG",
+            "08-08_16_00_IMG_8125.JPG",
+            "08-08_16_00_IMG_8130.JPG",
+            "08-08_16_00_IMG_8135.JPG",
+            "08-08_16_00_IMG_8140.JPG",
+            "08-08_16_00_IMG_8145.JPG",
+            "08-08_16_00_IMG_8150.JPG",
+            "19-11_15_50_IMG_2722.JPG",
+            "19-11_15_50_IMG_2727.JPG",
+            "19-11_15_50_IMG_2732.JPG",
+            "19-11_15_50_IMG_2737.JPG",
+            "19-11_15_50_IMG_2742.JPG",
+            "19-11_15_50_IMG_2747.JPG",
+            "19-11_15_50_IMG_2752.JPG",
+            "19-11_15_50_IMG_2757.JPG",
+            "19-11_15_50_IMG_2762.JPG",
+            "19-11_15_50_IMG_2767.JPG",
+            "19-11_15_50_IMG_2772.JPG",
+            "19-11_15_50_IMG_2777.JPG",
+            "19-11_15_50_IMG_2782.JPG",
+            "19-11_15_50_IMG_2787.JPG",
+            "19-11_15_50_IMG_2792.JPG",
+            "19-11_15_50_IMG_2797.JPG",
+            "19-11_15_50_IMG_2802.JPG",
+            "19-11_15_50_IMG_2807.JPG",
+            "19-11_15_50_IMG_2812.JPG",
+            "19-11_15_50_IMG_2817.JPG",
+            "19-11_15_50_IMG_2822.JPG",
+            "19-11_15_50_IMG_2827.JPG",
+            "19-11_15_50_IMG_2832.JPG",
+            "19-11_15_50_IMG_2837.JPG",
+            "21-11_15_30_IMG_4477.JPG",
+            "21-11_15_30_IMG_4482.JPG",
+            "21-11_15_30_IMG_4487.JPG",
+            "21-11_15_30_IMG_4492.JPG",
+            "21-11_15_30_IMG_4497.JPG",
+            "21-11_15_30_IMG_4507.JPG",
+            "21-11_15_30_IMG_4512.JPG",
+            "21-11_15_30_IMG_4517.JPG",
+            "21-11_15_30_IMG_4522.JPG",
+            "21-11_15_30_IMG_4527.JPG",
+            "21-11_15_30_IMG_4532.JPG",
+            "21-11_15_30_IMG_4537.JPG",
+            "21-11_15_30_IMG_4542.JPG",
+            "21-11_15_30_IMG_4547.JPG",
+            "21-11_15_30_IMG_4552.JPG",
+            "21-11_15_30_IMG_4562.JPG",
+            "21-11_15_30_IMG_4567.JPG",
+            "21-11_15_30_IMG_4572.JPG",
+            "21-11_15_30_IMG_4577.JPG"
+          ],
+          "excluded_heldout_names": [
+            "01-08_07_30_IMG_6570.JPG",
+            "01-08_07_30_IMG_6600.JPG",
+            "01-08_07_30_IMG_6610.JPG",
+            "08-08_16_00_IMG_8065.JPG",
+            "08-08_16_00_IMG_8105.JPG",
+            "21-11_09_50_IMG_3562.JPG",
+            "21-11_15_30_IMG_4502.JPG",
+            "21-11_15_30_IMG_4557.JPG"
+          ],
+          "train_view_count": 60,
+          "heldout_rgb_or_features_used": false,
+          "camera_poses_optimized": false,
+          "random_or_planar_points_added": false,
+          "mask_semantics": "255 keeps a pixel; 0 excludes it. Dataset masks target dynamic objects; sky is NOT masked.",
+          "mask_source": "https://github.com/r00tman/NeRF-OSR#data",
+          "opencv_version": "4.12.0",
+          "parameters": {
+            "group": "all",
+            "max_features": 10000,
+            "neighbors": 12,
+            "ratio": 0.8,
+            "epipolar_px": 1.5,
+            "reprojection_px": 2.0,
+            "min_angle_deg": 1.5,
+            "threads": 6
+          },
+          "camera_json_sha256": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45",
+          "split_manifest_sha256": "9f6449d2220842c023f98f6b5b6f217c00ea153c831c914b47c967c5aa89de78",
+          "preparation_script_sha256": "bd7eec9425c495e7b994711235ee419040ecf2257e5068ba8c9daa947ec70205",
+          "input_sha256": {
+            "08-08_16_00_IMG_8060.JPG": {
+              "rgb": "5c69b1c72e552ba6904fddea58fae763ae5e77826b7399cd189fac8c3583353f",
+              "mask": "bf3b3a6c90ba734f9b35bf420b00c55df5baab437d84e116ee3a13b2c17002f1"
+            },
+            "08-08_16_00_IMG_8070.JPG": {
+              "rgb": "b8851e696fdd67c1507eb9fd3987856d2030662978ff12620f382de5728c712c",
+              "mask": "de0767b598bdb000d89e211364e6d63725c42eb3f37aa2fe111698c5780e73ee"
+            },
+            "08-08_16_00_IMG_8075.JPG": {
+              "rgb": "62dd5028545423838495558160d616a29dde3954bfcc5e21d293a16a6a3934bb",
+              "mask": "ddfd1428c696ee5d48a743e5fdf7d62acc86ad2cf447aa984f267339f336314c"
+            },
+            "08-08_16_00_IMG_8080.JPG": {
+              "rgb": "55f112033b2a4c238cf7104bd52d9be5a27662dd77e631db234d090c44070267",
+              "mask": "56aeee61569f6952314dc1c0613882b6f335f6c9c6759ba16536e9bb0997ab8f"
+            },
+            "08-08_16_00_IMG_8085.JPG": {
+              "rgb": "f0ce4aff16286c4f9aae89492f85cc013c5a1c1711a65cea6e1328f340396e4a",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "08-08_16_00_IMG_8090.JPG": {
+              "rgb": "5b5dc59efe259f185799a858defe7bb235a02e4442885ca33d594752a9a79c1c",
+              "mask": "59a11df8d8adeee60d8d766ab84c6f7f6e59a7bdd2f952a18835bbf3860d20cb"
+            },
+            "08-08_16_00_IMG_8095.JPG": {
+              "rgb": "3021982faea178510918b76ba72efebb6eb6714723a59e38a4229e3c13b1639a",
+              "mask": "5184471074db5d93de24d62d61f2f012c4adf501f011a5f32b25512c24ee34c9"
+            },
+            "08-08_16_00_IMG_8100.JPG": {
+              "rgb": "811313ad2d00be7ae463c05410f7754e5a8dc51c192b55869d83691ecba7eb4a",
+              "mask": "d7077d33ed6ab7bd206baffad1fe7edbc00a794b12fc178bbdf7bec7ce9617f2"
+            },
+            "08-08_16_00_IMG_8110.JPG": {
+              "rgb": "c1a7c411e2c66db6fbbf7f925a0e163db5451f9b05d968c9e58d791a762addb5",
+              "mask": "76576210068d4bf6360fdad4963bedae95cfac6df05c290f01c82496f839ab74"
+            },
+            "08-08_16_00_IMG_8115.JPG": {
+              "rgb": "a016f621b2c1adfbe1d6435211269bfceddd0a91e11452a684e3a3c8544bcfd6",
+              "mask": "61cab03b82f24629fee737aa175dd6e75f4b19b0b7221902c4412d624b8ebf2b"
+            },
+            "08-08_16_00_IMG_8120.JPG": {
+              "rgb": "4d46fb8256980dd161c7364958640d37e83417bd6f2b4fac8c10787eeb7d5882",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "08-08_16_00_IMG_8125.JPG": {
+              "rgb": "b248b2fff17d882884a0010166135bf52aa2c053b6a852d18fd58e10430de3c8",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "08-08_16_00_IMG_8130.JPG": {
+              "rgb": "636720addd0d85184752f57f7fd28dd3754fd498a9a499b4b2fbd12bd779e80b",
+              "mask": "857eda2e955c05608f03ce621033be63d99075b8454bcde998babb3d714f8e50"
+            },
+            "08-08_16_00_IMG_8135.JPG": {
+              "rgb": "60ca63cb24a42c533c0cf9c959ac008121aa3f2d2acb96bb573bda5d1b9dee6f",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "08-08_16_00_IMG_8140.JPG": {
+              "rgb": "9701c44fe4f873c5baefbf049555ae8c4e13e54bb5bebb670c8a1d45e2efd053",
+              "mask": "a35f12481ff6869c62f8c060d2921599a717c73d97e887c48fa62fb8624ea50c"
+            },
+            "08-08_16_00_IMG_8145.JPG": {
+              "rgb": "8c1f8a020faded39bda3d85863d61172c60dfc76e1c0b3981ea9a3d02e95915a",
+              "mask": "7b946ad44ea249d452b8e730cadcb95c925bc528201777aec1b044f51370af2f"
+            },
+            "08-08_16_00_IMG_8150.JPG": {
+              "rgb": "1ff8c8f7572ed880b145a3bafdb6cdb0c500e7534f96ecc41e59c88387ee7fe5",
+              "mask": "a52667cb29283ecfa67a9673b9f8f111c47d2bf8f72e4216d21929eb710d3e2d"
+            },
+            "19-11_15_50_IMG_2722.JPG": {
+              "rgb": "6b95d6c6a514cd325e1389ec07a48955b865dc05d5f2aa3ee03775f2c41c1a8d",
+              "mask": "0d165acf9f3e28bb8e03e0ac776a9509d66b4d5a98154eba3939249711b08473"
+            },
+            "19-11_15_50_IMG_2727.JPG": {
+              "rgb": "b886564325e069237b93237dbfac63766aa19a9898b66fd936cfa2beaa4d192f",
+              "mask": "069d752c3f1cbe4e9364457ca7961461226f738d1dc710e949ce43fc7cae8d40"
+            },
+            "19-11_15_50_IMG_2732.JPG": {
+              "rgb": "7e41cf13d7b217426a9f604d8b01fab0c04d8a55d28835088e6b880250455e5c",
+              "mask": "8fa0235f67a5c8c2cce7f831e7274e7c57ad312e44177942defdd31d59ffd94a"
+            },
+            "19-11_15_50_IMG_2737.JPG": {
+              "rgb": "13066581130932e34f967eaa8a06d25fa180a8144b81cea87a8b0fc948813b64",
+              "mask": "c8473f3c021e30e3d2ad013a92c30492c64bacf454532dd59275584f2a14440d"
+            },
+            "19-11_15_50_IMG_2742.JPG": {
+              "rgb": "02f1c3672f09ef546e5dd4e729e899bdae3ae4d217cf0dad3c1f25ed929b4ab8",
+              "mask": "20401482811f949af3a8c5d58a6befb76d76924bf4514cef657bc3837c658c87"
+            },
+            "19-11_15_50_IMG_2747.JPG": {
+              "rgb": "c471361c86024c937fc80ddf2fd9919f3e575f1731de2c46a671d2ae13a96d7f",
+              "mask": "5e3fae2f20920f1d41f66b08eb749bd227a0088127cb46278dcdab59678dfff6"
+            },
+            "19-11_15_50_IMG_2752.JPG": {
+              "rgb": "03aa759d9d318e1dee89fcab17a0426f9bafb06033fba95e6a978410161a9b6a",
+              "mask": "de404a842b04b33bc39a1e4e92e905a671407d0afce08cefa733a3043ebfe744"
+            },
+            "19-11_15_50_IMG_2757.JPG": {
+              "rgb": "ac622376b0bb7905eb63359540ff80f092a86be2984a804d2286ae6033237fdb",
+              "mask": "83e2163a8609a41dbeec0e7acfeaffc267ae25934e8ff387635cea0093802ab9"
+            },
+            "19-11_15_50_IMG_2762.JPG": {
+              "rgb": "a4c4a169b02ade9cd68404c355aaf18e8960c4572e105bac5348eadbfd6f02bd",
+              "mask": "d2db30bee2f95749a52ccf09e5ab8ac2e6725a240c90e4324b15f9a7b29f83b1"
+            },
+            "19-11_15_50_IMG_2767.JPG": {
+              "rgb": "d9536637c7b051be21537f4d701941d20f9aab0b55315f69980e51983b5b50f4",
+              "mask": "5b247803d5dc5c325b25c4772188344d1404a7d41427f12700d20c08cb32c27d"
+            },
+            "19-11_15_50_IMG_2772.JPG": {
+              "rgb": "9836835597eed733de3bbaed32703a052cb3097eea906cf24f01769f3fbb8af6",
+              "mask": "dd4e5a7c5cde830936b0ddfcef23882dbd865dfd91c9cf35f0a29072b7084571"
+            },
+            "19-11_15_50_IMG_2777.JPG": {
+              "rgb": "b18c681dab15d83483d46db596a17ba07964d33247edfdc6480faeccd33d59d6",
+              "mask": "c1779f66b3e12ec6e8aea2ec6b5a454418d525e15e35db06d90c63c2a5ba855a"
+            },
+            "19-11_15_50_IMG_2782.JPG": {
+              "rgb": "cbaf5827b3f77cda04665dfb9f967681418bc61f347215619ec8d93b23f64d5d",
+              "mask": "39727636981d8bde8d11c8e8de3cbf85b77f33e1dba5e3b2ff01eb0b9c29bcc7"
+            },
+            "19-11_15_50_IMG_2787.JPG": {
+              "rgb": "d65f4ea0a0183443e51d71a15e17980125e575ee910f082455779e14b9e2a5ec",
+              "mask": "1f93085df4801abe0bc5e0eb6facb13110209ed4645926c1757c4c595c749884"
+            },
+            "19-11_15_50_IMG_2792.JPG": {
+              "rgb": "00ddf4fe489c73f1e228598f1be6dfa09ec20344529f50d94d08c0f8cca1f18e",
+              "mask": "4c31b95bcaa0a171283c7a1aa31b89b9d5d62c3469d040584249e13edf640d13"
+            },
+            "19-11_15_50_IMG_2797.JPG": {
+              "rgb": "2cec85b2bb90a83f7c1d50f57ddf2e2da321a6c4249f435af144e039a471bfbc",
+              "mask": "35f5e69ecd50423be03efa5ee5d5937d9735776eeaae194349220712c7eb7acd"
+            },
+            "19-11_15_50_IMG_2802.JPG": {
+              "rgb": "2e65fcfa4f4ee3708e85b1f5900b9329dfded8498c8e1a265123f5ae5a95acb6",
+              "mask": "0ec57bcdc9889a1c398203109f05ac5976c5e38ddd26f1d2ff68694c993f225e"
+            },
+            "19-11_15_50_IMG_2807.JPG": {
+              "rgb": "fd8e9163dbc23e6498ba406e9f9b464572291ee6c3656bdfef3ee73c06a917bc",
+              "mask": "2b1e71db9a96ce287b2d9c76079337c917d960d7fbec2689e679d47c6a12e8b1"
+            },
+            "19-11_15_50_IMG_2812.JPG": {
+              "rgb": "200bc6ca4b9e9e03c7d4473e8fe5491871d32f4571b0ed8b658f237ce9509698",
+              "mask": "4fe7c91901e5d7809b33c16cb89f47466b91ac537de646b2705920c13c16744a"
+            },
+            "19-11_15_50_IMG_2817.JPG": {
+              "rgb": "dacdbc9eefb506cca13fa84e1f0829a1091062d9268fe163bf11d39d21457d6d",
+              "mask": "e162a6d7492db2cbfb4edbd976d60e7fd7cbd7f99252c86de1dd8caf4f8db6dd"
+            },
+            "19-11_15_50_IMG_2822.JPG": {
+              "rgb": "0c75b420baa93133dec1d97c8c97a72d760bc98f8b2486f70937481fcfd10739",
+              "mask": "786f5581a643c846e45d7ceea847c51562729cd03c2086cc8d9c1eb5b434d693"
+            },
+            "19-11_15_50_IMG_2827.JPG": {
+              "rgb": "d507110ed99588f0117013dd5dce80927adeae5dff17fe576ed4e784b9fa7c36",
+              "mask": "70f1721bffc2234e4bc15a87d3d20fe826a3c16fe3a32ef1634ce5d15ec4437b"
+            },
+            "19-11_15_50_IMG_2832.JPG": {
+              "rgb": "fa84e22fc273aaf5fc3b8a72ecb021c30c5e735bd168ca72ec5e214a52b73b1d",
+              "mask": "39bccc0220a7990f11606f613d41cb5da0f2683aa2b58419c64e533d59f74e97"
+            },
+            "19-11_15_50_IMG_2837.JPG": {
+              "rgb": "d20c2cc5be373a078630079515157385afb92dbaf6efd1fe7bb91ff4b25e9644",
+              "mask": "2ac2059fe61db2cda11140ae3d6043a626695a38cdf2fb393ba85c44e26df702"
+            },
+            "21-11_15_30_IMG_4477.JPG": {
+              "rgb": "f532ee0e916607c9e71bd65eb4bbd9f88ead7f6f489cfa9ec0e8a010af29a926",
+              "mask": "a5e0e606a4cb3c0d73e9e4cb21b6426bbbbc5dd5062f3c7ca69c3e391c7aec86"
+            },
+            "21-11_15_30_IMG_4482.JPG": {
+              "rgb": "948612466f57bbb4049c9ff9ba46aae66a3d95f0a02ccd3dcd291ecf6a0bd750",
+              "mask": "e1495659dcd91a4bb5bcb098a11e52b7a7c2fb9448492d1d60d2dd3d7a3548e1"
+            },
+            "21-11_15_30_IMG_4487.JPG": {
+              "rgb": "540e69842c54268f250ea283676fc55d9cbb2fbee5b481b1045c85bd5945d045",
+              "mask": "019c8c3d1a0ef5d18183134d89713b4a8b6fcf6247ee257ca9a0adf9681c36ec"
+            },
+            "21-11_15_30_IMG_4492.JPG": {
+              "rgb": "4ef9d28c178ce15aaf75af86906603fcfeafa70916a6625276cb4852d3f15265",
+              "mask": "e45e0f76cdbb3af0c38f9c3d1799e45d413f9892bb1f63f6eccc43ace956e6cc"
+            },
+            "21-11_15_30_IMG_4497.JPG": {
+              "rgb": "0039e01ec54b9575e444ce48ae2fea3b5e5f445d4495473ca3e7fb49c69b0479",
+              "mask": "156e915163db5f364db950d30488a9593debb25e6ba41e55e0de7106fa1ca148"
+            },
+            "21-11_15_30_IMG_4507.JPG": {
+              "rgb": "a885d4a6d4492503a4548447668764bf3c1678fcf60a31d4a87a2890f778c564",
+              "mask": "b85b3cf739e0a315992423c2d1654224a94baaae29f68fcffef5c5a250ddedf4"
+            },
+            "21-11_15_30_IMG_4512.JPG": {
+              "rgb": "bb6e77fe82d46ae50cc003cd422a3aa51c6ff24ad3e1b4586f8cd9a407548646",
+              "mask": "ef848d41f3484892a5d636c4d6aeb41514e1ac79cfc5bfd601aca5ef5b902d88"
+            },
+            "21-11_15_30_IMG_4517.JPG": {
+              "rgb": "67a7d8cccf4fa8f08c355a2173fcbf7d969d7e33270d1d1dc2d0b1f37d5a89d3",
+              "mask": "bb4293c5a0ee93d8cb7745820221d11a720e29709e85c69097e443cac53dd0e1"
+            },
+            "21-11_15_30_IMG_4522.JPG": {
+              "rgb": "2ce6b337a7b260e82b11a039fe5b6a5c1d8615162fb3f199856addab3fda1d39",
+              "mask": "6f40da5e7d6dccbd88427851b6b04e58c775ae6f4c4a45c9ec555c1d1b2cb720"
+            },
+            "21-11_15_30_IMG_4527.JPG": {
+              "rgb": "c1f46776b69037ec8d4fad6d98976144a2758c17a7297fa061b086df76cd32ad",
+              "mask": "617442db8cf788b1a2a5cb5f6638998019bfd07b8ac2396e6aa289abda721403"
+            },
+            "21-11_15_30_IMG_4532.JPG": {
+              "rgb": "9eee1862b212811d403cb4b8067ee00b5d74de525b3e8b95a51fdac9fd916fb1",
+              "mask": "6f52b3f02c28a308f1d63cd95b35298dbe55a039e107bb90971de41defc60f1a"
+            },
+            "21-11_15_30_IMG_4537.JPG": {
+              "rgb": "34fc326c77f76adb70135ed8ffdd4538489f0b003dd76bf760402bf820bb8df7",
+              "mask": "c7188d96ee9cec5cdad2fb6b87c80ab4482e391e94852673e6d73bdeac5d4e43"
+            },
+            "21-11_15_30_IMG_4542.JPG": {
+              "rgb": "1ff7a27ef9ce9b4d690b087c3d15ce2079f3888deb16e320312531a96d57549c",
+              "mask": "f47e8731e851946a69cf116b2e2f5d05c15df81460ffa1e1735b07a9b5d8434f"
+            },
+            "21-11_15_30_IMG_4547.JPG": {
+              "rgb": "d19a0497db2df5dddbf373b2cb3c821f5992c30929251947d5300aa91d1c222e",
+              "mask": "6f40da5e7d6dccbd88427851b6b04e58c775ae6f4c4a45c9ec555c1d1b2cb720"
+            },
+            "21-11_15_30_IMG_4552.JPG": {
+              "rgb": "4ce56a65c2f8f5b4b43f23e606251e940029d9786bd92c46e8bc3665d9f1faf4",
+              "mask": "5b86a7e167cd949bd35100dcd7f918c10d8f3c094f02bf7842f290589341df47"
+            },
+            "21-11_15_30_IMG_4562.JPG": {
+              "rgb": "3b1f156b956cb9e10e30b4a4765f1e9fef9bef26b823af03ac99d717ccc799ed",
+              "mask": "40e31ac3416d2cb722e85b73944512668c952f7ba7b4f092e6c293446037e9b6"
+            },
+            "21-11_15_30_IMG_4567.JPG": {
+              "rgb": "11a75ebd399a0226d5c1d126c38bce830e3a956a88dae72151d6ef6cca1f5264",
+              "mask": "80abf72eef8799da3f6877fe16d0bb24c53b8997abd83dc063fd0dc5379a3935"
+            },
+            "21-11_15_30_IMG_4572.JPG": {
+              "rgb": "d8ae76f0dfa5ce99018b9b8f9f8f3c46f855c782c4b6070d98df8a0ac0d84056",
+              "mask": "28e5d92512de24c244d8af4c79a2592b7c05572e48b5e7fa15c9e521ef4b2c4c"
+            },
+            "21-11_15_30_IMG_4577.JPG": {
+              "rgb": "6f802264ee0e2f815e7254b7cc9cf63f00dd9aea48874b74d605ef7c3d3ccfc6",
+              "mask": "66e009619caff41d0bd72e594c3c41ae74da7ffff996170bd8548ce43588e552"
+            }
+          },
+          "pair_count": 408,
+          "accepted_pair_edges": 315634,
+          "track_camera_conflicts_rejected": 1636,
+          "candidate_tracks": 40837,
+          "point_count": 40830,
+          "reprojection_error_px": {
+            "count": 40830,
+            "min": 3.649798600235954e-06,
+            "median": 0.2592133730649948,
+            "mean": 0.3671260122052657,
+            "p90": 0.820806735754013,
+            "max": 1.9997402429580688
+          },
+          "track_length": {
+            "count": 40830,
+            "min": 2.0,
+            "median": 3.0,
+            "mean": 5.209282390399216,
+            "p90": 11.0,
+            "max": 48.0
+          },
+          "triangulation_angle_deg": {
+            "count": 40830,
+            "min": 1.5000176429748535,
+            "median": 11.361992835998535,
+            "mean": 17.852806680234018,
+            "p90": 42.38149757385253,
+            "max": 129.3685302734375
+          },
+          "camera_median_baseline_normalized": 0.15243470283809496,
+          "points_bounds": {
+            "min": [
+              -0.506873369216919,
+              -0.5162011981010437,
+              -0.7578432559967041
+            ],
+            "max": [
+              0.6835814714431763,
+              0.12534908950328827,
+              0.5332227349281311
+            ],
+            "median": [
+              0.03651915118098259,
+              -0.03898965194821358,
+              -0.43691346049308777
+            ]
+          },
+          "view_coverage": [
+            {
+              "image": "08-08_16_00_IMG_8060.JPG",
+              "sift_features": 4799,
+              "reconstructed_track_observations": 2844,
+              "occupied_8x8_image_cells": 26,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.999999076536643
+            },
+            {
+              "image": "08-08_16_00_IMG_8070.JPG",
+              "sift_features": 9761,
+              "reconstructed_track_observations": 4788,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9858248374704491
+            },
+            {
+              "image": "08-08_16_00_IMG_8075.JPG",
+              "sift_features": 9898,
+              "reconstructed_track_observations": 2270,
+              "occupied_8x8_image_cells": 54,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9945552600472813
+            },
+            {
+              "image": "08-08_16_00_IMG_8080.JPG",
+              "sift_features": 9515,
+              "reconstructed_track_observations": 2971,
+              "occupied_8x8_image_cells": 50,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.994424128250591
+            },
+            {
+              "image": "08-08_16_00_IMG_8085.JPG",
+              "sift_features": 7261,
+              "reconstructed_track_observations": 1877,
+              "occupied_8x8_image_cells": 39,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "08-08_16_00_IMG_8090.JPG",
+              "sift_features": 9531,
+              "reconstructed_track_observations": 1787,
+              "occupied_8x8_image_cells": 42,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9773788001770957
+            },
+            {
+              "image": "08-08_16_00_IMG_8095.JPG",
+              "sift_features": 8655,
+              "reconstructed_track_observations": 1826,
+              "occupied_8x8_image_cells": 37,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9686808220188902
+            },
+            {
+              "image": "08-08_16_00_IMG_8100.JPG",
+              "sift_features": 7985,
+              "reconstructed_track_observations": 3729,
+              "occupied_8x8_image_cells": 36,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999926122931442
+            },
+            {
+              "image": "08-08_16_00_IMG_8110.JPG",
+              "sift_features": 9734,
+              "reconstructed_track_observations": 5025,
+              "occupied_8x8_image_cells": 56,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9820238622931442
+            },
+            {
+              "image": "08-08_16_00_IMG_8115.JPG",
+              "sift_features": 9948,
+              "reconstructed_track_observations": 1860,
+              "occupied_8x8_image_cells": 52,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9984642804373522
+            },
+            {
+              "image": "08-08_16_00_IMG_8120.JPG",
+              "sift_features": 7561,
+              "reconstructed_track_observations": 1546,
+              "occupied_8x8_image_cells": 38,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "08-08_16_00_IMG_8125.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 2216,
+              "occupied_8x8_image_cells": 52,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "08-08_16_00_IMG_8130.JPG",
+              "sift_features": 9869,
+              "reconstructed_track_observations": 1526,
+              "occupied_8x8_image_cells": 49,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.992879279811098
+            },
+            {
+              "image": "08-08_16_00_IMG_8135.JPG",
+              "sift_features": 7519,
+              "reconstructed_track_observations": 1374,
+              "occupied_8x8_image_cells": 38,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "08-08_16_00_IMG_8140.JPG",
+              "sift_features": 9434,
+              "reconstructed_track_observations": 1037,
+              "occupied_8x8_image_cells": 42,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9767137691853601
+            },
+            {
+              "image": "08-08_16_00_IMG_8145.JPG",
+              "sift_features": 9830,
+              "reconstructed_track_observations": 1713,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9910437573789846
+            },
+            {
+              "image": "08-08_16_00_IMG_8150.JPG",
+              "sift_features": 9546,
+              "reconstructed_track_observations": 3556,
+              "occupied_8x8_image_cells": 47,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9720124335891381
+            },
+            {
+              "image": "19-11_15_50_IMG_2722.JPG",
+              "sift_features": 5407,
+              "reconstructed_track_observations": 3496,
+              "occupied_8x8_image_cells": 33,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9996767878250591
+            },
+            {
+              "image": "19-11_15_50_IMG_2727.JPG",
+              "sift_features": 9594,
+              "reconstructed_track_observations": 4995,
+              "occupied_8x8_image_cells": 51,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9726784131205674
+            },
+            {
+              "image": "19-11_15_50_IMG_2732.JPG",
+              "sift_features": 9550,
+              "reconstructed_track_observations": 5287,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9709219858156029
+            },
+            {
+              "image": "19-11_15_50_IMG_2737.JPG",
+              "sift_features": 4044,
+              "reconstructed_track_observations": 2972,
+              "occupied_8x8_image_cells": 32,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9994625443262412
+            },
+            {
+              "image": "19-11_15_50_IMG_2742.JPG",
+              "sift_features": 4880,
+              "reconstructed_track_observations": 2847,
+              "occupied_8x8_image_cells": 33,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9996924867021276
+            },
+            {
+              "image": "19-11_15_50_IMG_2747.JPG",
+              "sift_features": 9872,
+              "reconstructed_track_observations": 5066,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9940565898345154
+            },
+            {
+              "image": "19-11_15_50_IMG_2752.JPG",
+              "sift_features": 9921,
+              "reconstructed_track_observations": 3255,
+              "occupied_8x8_image_cells": 57,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9952423996458087
+            },
+            {
+              "image": "19-11_15_50_IMG_2757.JPG",
+              "sift_features": 9046,
+              "reconstructed_track_observations": 1485,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9434101654846335
+            },
+            {
+              "image": "19-11_15_50_IMG_2762.JPG",
+              "sift_features": 9964,
+              "reconstructed_track_observations": 4655,
+              "occupied_8x8_image_cells": 55,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9975943779550828
+            },
+            {
+              "image": "19-11_15_50_IMG_2767.JPG",
+              "sift_features": 9818,
+              "reconstructed_track_observations": 3117,
+              "occupied_8x8_image_cells": 60,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9815070266272189
+            },
+            {
+              "image": "19-11_15_50_IMG_2772.JPG",
+              "sift_features": 7215,
+              "reconstructed_track_observations": 3337,
+              "occupied_8x8_image_cells": 43,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9992621527777777
+            },
+            {
+              "image": "19-11_15_50_IMG_2777.JPG",
+              "sift_features": 5389,
+              "reconstructed_track_observations": 3219,
+              "occupied_8x8_image_cells": 32,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999760182998819
+            },
+            {
+              "image": "19-11_15_50_IMG_2782.JPG",
+              "sift_features": 9906,
+              "reconstructed_track_observations": 5659,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9934004206021252
+            },
+            {
+              "image": "19-11_15_50_IMG_2787.JPG",
+              "sift_features": 9972,
+              "reconstructed_track_observations": 5855,
+              "occupied_8x8_image_cells": 46,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9986957644628099
+            },
+            {
+              "image": "19-11_15_50_IMG_2792.JPG",
+              "sift_features": 9564,
+              "reconstructed_track_observations": 4442,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9627207077423168
+            },
+            {
+              "image": "19-11_15_50_IMG_2797.JPG",
+              "sift_features": 9747,
+              "reconstructed_track_observations": 4927,
+              "occupied_8x8_image_cells": 56,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9585355718085107
+            },
+            {
+              "image": "19-11_15_50_IMG_2802.JPG",
+              "sift_features": 9755,
+              "reconstructed_track_observations": 5728,
+              "occupied_8x8_image_cells": 59,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.961968085106383
+            },
+            {
+              "image": "19-11_15_50_IMG_2807.JPG",
+              "sift_features": 2832,
+              "reconstructed_track_observations": 1946,
+              "occupied_8x8_image_cells": 31,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "19-11_15_50_IMG_2812.JPG",
+              "sift_features": 9726,
+              "reconstructed_track_observations": 5080,
+              "occupied_8x8_image_cells": 63,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9624085771276596
+            },
+            {
+              "image": "19-11_15_50_IMG_2817.JPG",
+              "sift_features": 5135,
+              "reconstructed_track_observations": 3078,
+              "occupied_8x8_image_cells": 42,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9988706043144208
+            },
+            {
+              "image": "19-11_15_50_IMG_2822.JPG",
+              "sift_features": 9332,
+              "reconstructed_track_observations": 2756,
+              "occupied_8x8_image_cells": 34,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9990700723995272
+            },
+            {
+              "image": "19-11_15_50_IMG_2827.JPG",
+              "sift_features": 9735,
+              "reconstructed_track_observations": 3818,
+              "occupied_8x8_image_cells": 49,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9837775192080378
+            },
+            {
+              "image": "19-11_15_50_IMG_2832.JPG",
+              "sift_features": 9235,
+              "reconstructed_track_observations": 1490,
+              "occupied_8x8_image_cells": 32,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9349697104018913
+            },
+            {
+              "image": "19-11_15_50_IMG_2837.JPG",
+              "sift_features": 9979,
+              "reconstructed_track_observations": 5074,
+              "occupied_8x8_image_cells": 53,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9990562204491725
+            },
+            {
+              "image": "21-11_15_30_IMG_4477.JPG",
+              "sift_features": 9993,
+              "reconstructed_track_observations": 5916,
+              "occupied_8x8_image_cells": 46,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.999688419117647
+            },
+            {
+              "image": "21-11_15_30_IMG_4482.JPG",
+              "sift_features": 1716,
+              "reconstructed_track_observations": 1091,
+              "occupied_8x8_image_cells": 23,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.998592830882353
+            },
+            {
+              "image": "21-11_15_30_IMG_4487.JPG",
+              "sift_features": 9498,
+              "reconstructed_track_observations": 4787,
+              "occupied_8x8_image_cells": 54,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9501185661764706
+            },
+            {
+              "image": "21-11_15_30_IMG_4492.JPG",
+              "sift_features": 9911,
+              "reconstructed_track_observations": 6824,
+              "occupied_8x8_image_cells": 55,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9950661764705883
+            },
+            {
+              "image": "21-11_15_30_IMG_4497.JPG",
+              "sift_features": 4391,
+              "reconstructed_track_observations": 2971,
+              "occupied_8x8_image_cells": 33,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9997196691176471
+            },
+            {
+              "image": "21-11_15_30_IMG_4507.JPG",
+              "sift_features": 6412,
+              "reconstructed_track_observations": 2893,
+              "occupied_8x8_image_cells": 38,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9874807212103408
+            },
+            {
+              "image": "21-11_15_30_IMG_4512.JPG",
+              "sift_features": 9972,
+              "reconstructed_track_observations": 4454,
+              "occupied_8x8_image_cells": 61,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9990349264705882
+            },
+            {
+              "image": "21-11_15_30_IMG_4517.JPG",
+              "sift_features": 5378,
+              "reconstructed_track_observations": 2422,
+              "occupied_8x8_image_cells": 36,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9992903569330199
+            },
+            {
+              "image": "21-11_15_30_IMG_4522.JPG",
+              "sift_features": 8081,
+              "reconstructed_track_observations": 4432,
+              "occupied_8x8_image_cells": 41,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_15_30_IMG_4527.JPG",
+              "sift_features": 9830,
+              "reconstructed_track_observations": 6541,
+              "occupied_8x8_image_cells": 56,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9866167279411765
+            },
+            {
+              "image": "21-11_15_30_IMG_4532.JPG",
+              "sift_features": 3605,
+              "reconstructed_track_observations": 2483,
+              "occupied_8x8_image_cells": 34,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9990965073529412
+            },
+            {
+              "image": "21-11_15_30_IMG_4537.JPG",
+              "sift_features": 9939,
+              "reconstructed_track_observations": 5628,
+              "occupied_8x8_image_cells": 64,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9868354779411764
+            },
+            {
+              "image": "21-11_15_30_IMG_4542.JPG",
+              "sift_features": 6425,
+              "reconstructed_track_observations": 3820,
+              "occupied_8x8_image_cells": 44,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9997380514705883
+            },
+            {
+              "image": "21-11_15_30_IMG_4547.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 4660,
+              "occupied_8x8_image_cells": 63,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 1.0
+            },
+            {
+              "image": "21-11_15_30_IMG_4552.JPG",
+              "sift_features": 3658,
+              "reconstructed_track_observations": 1798,
+              "occupied_8x8_image_cells": 35,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9998760649236192
+            },
+            {
+              "image": "21-11_15_30_IMG_4562.JPG",
+              "sift_features": 9348,
+              "reconstructed_track_observations": 2288,
+              "occupied_8x8_image_cells": 38,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9637209900117509
+            },
+            {
+              "image": "21-11_15_30_IMG_4567.JPG",
+              "sift_features": 10000,
+              "reconstructed_track_observations": 5811,
+              "occupied_8x8_image_cells": 55,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9999825367647058
+            },
+            {
+              "image": "21-11_15_30_IMG_4572.JPG",
+              "sift_features": 9877,
+              "reconstructed_track_observations": 6540,
+              "occupied_8x8_image_cells": 54,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9917086397058823
+            },
+            {
+              "image": "21-11_15_30_IMG_4577.JPG",
+              "sift_features": 2795,
+              "reconstructed_track_observations": 1807,
+              "occupied_8x8_image_cells": 30,
+              "total_image_cells": 64,
+              "valid_mask_fraction": 0.9998170955882353
+            }
+          ],
+          "preparation_wall_s": 184.87198534805793,
+          "geometry_init_sha256": "d4825ef54dd2649a10987a374be5dd74a7a4e11f3afbb6054325b852615e0cc5",
+          "train_names": [
+            "08-08_16_00_IMG_8060.JPG",
+            "08-08_16_00_IMG_8070.JPG",
+            "08-08_16_00_IMG_8075.JPG",
+            "08-08_16_00_IMG_8080.JPG",
+            "08-08_16_00_IMG_8085.JPG",
+            "08-08_16_00_IMG_8090.JPG",
+            "08-08_16_00_IMG_8095.JPG",
+            "08-08_16_00_IMG_8100.JPG",
+            "08-08_16_00_IMG_8110.JPG",
+            "08-08_16_00_IMG_8115.JPG",
+            "08-08_16_00_IMG_8120.JPG",
+            "08-08_16_00_IMG_8125.JPG",
+            "08-08_16_00_IMG_8130.JPG",
+            "08-08_16_00_IMG_8135.JPG",
+            "08-08_16_00_IMG_8140.JPG",
+            "08-08_16_00_IMG_8145.JPG",
+            "08-08_16_00_IMG_8150.JPG",
+            "19-11_15_50_IMG_2722.JPG",
+            "19-11_15_50_IMG_2727.JPG",
+            "19-11_15_50_IMG_2732.JPG",
+            "19-11_15_50_IMG_2737.JPG",
+            "19-11_15_50_IMG_2742.JPG",
+            "19-11_15_50_IMG_2747.JPG",
+            "19-11_15_50_IMG_2752.JPG",
+            "19-11_15_50_IMG_2757.JPG",
+            "19-11_15_50_IMG_2762.JPG",
+            "19-11_15_50_IMG_2767.JPG",
+            "19-11_15_50_IMG_2772.JPG",
+            "19-11_15_50_IMG_2777.JPG",
+            "19-11_15_50_IMG_2782.JPG",
+            "19-11_15_50_IMG_2787.JPG",
+            "19-11_15_50_IMG_2792.JPG",
+            "19-11_15_50_IMG_2797.JPG",
+            "19-11_15_50_IMG_2802.JPG",
+            "19-11_15_50_IMG_2807.JPG",
+            "19-11_15_50_IMG_2812.JPG",
+            "19-11_15_50_IMG_2817.JPG",
+            "19-11_15_50_IMG_2822.JPG",
+            "19-11_15_50_IMG_2827.JPG",
+            "19-11_15_50_IMG_2832.JPG",
+            "19-11_15_50_IMG_2837.JPG",
+            "21-11_15_30_IMG_4477.JPG",
+            "21-11_15_30_IMG_4482.JPG",
+            "21-11_15_30_IMG_4487.JPG",
+            "21-11_15_30_IMG_4492.JPG",
+            "21-11_15_30_IMG_4497.JPG",
+            "21-11_15_30_IMG_4507.JPG",
+            "21-11_15_30_IMG_4512.JPG",
+            "21-11_15_30_IMG_4517.JPG",
+            "21-11_15_30_IMG_4522.JPG",
+            "21-11_15_30_IMG_4527.JPG",
+            "21-11_15_30_IMG_4532.JPG",
+            "21-11_15_30_IMG_4537.JPG",
+            "21-11_15_30_IMG_4542.JPG",
+            "21-11_15_30_IMG_4547.JPG",
+            "21-11_15_30_IMG_4552.JPG",
+            "21-11_15_30_IMG_4562.JPG",
+            "21-11_15_30_IMG_4567.JPG",
+            "21-11_15_30_IMG_4572.JPG",
+            "21-11_15_30_IMG_4577.JPG"
+          ],
+          "training_images": [
+            "08-08_16_00_IMG_8060.JPG",
+            "08-08_16_00_IMG_8070.JPG",
+            "08-08_16_00_IMG_8075.JPG",
+            "08-08_16_00_IMG_8080.JPG",
+            "08-08_16_00_IMG_8085.JPG",
+            "08-08_16_00_IMG_8090.JPG",
+            "08-08_16_00_IMG_8095.JPG",
+            "08-08_16_00_IMG_8100.JPG",
+            "08-08_16_00_IMG_8110.JPG",
+            "08-08_16_00_IMG_8115.JPG",
+            "08-08_16_00_IMG_8120.JPG",
+            "08-08_16_00_IMG_8125.JPG",
+            "08-08_16_00_IMG_8130.JPG",
+            "08-08_16_00_IMG_8135.JPG",
+            "08-08_16_00_IMG_8140.JPG",
+            "08-08_16_00_IMG_8145.JPG",
+            "08-08_16_00_IMG_8150.JPG",
+            "19-11_15_50_IMG_2722.JPG",
+            "19-11_15_50_IMG_2727.JPG",
+            "19-11_15_50_IMG_2732.JPG",
+            "19-11_15_50_IMG_2737.JPG",
+            "19-11_15_50_IMG_2742.JPG",
+            "19-11_15_50_IMG_2747.JPG",
+            "19-11_15_50_IMG_2752.JPG",
+            "19-11_15_50_IMG_2757.JPG",
+            "19-11_15_50_IMG_2762.JPG",
+            "19-11_15_50_IMG_2767.JPG",
+            "19-11_15_50_IMG_2772.JPG",
+            "19-11_15_50_IMG_2777.JPG",
+            "19-11_15_50_IMG_2782.JPG",
+            "19-11_15_50_IMG_2787.JPG",
+            "19-11_15_50_IMG_2792.JPG",
+            "19-11_15_50_IMG_2797.JPG",
+            "19-11_15_50_IMG_2802.JPG",
+            "19-11_15_50_IMG_2807.JPG",
+            "19-11_15_50_IMG_2812.JPG",
+            "19-11_15_50_IMG_2817.JPG",
+            "19-11_15_50_IMG_2822.JPG",
+            "19-11_15_50_IMG_2827.JPG",
+            "19-11_15_50_IMG_2832.JPG",
+            "19-11_15_50_IMG_2837.JPG",
+            "21-11_15_30_IMG_4477.JPG",
+            "21-11_15_30_IMG_4482.JPG",
+            "21-11_15_30_IMG_4487.JPG",
+            "21-11_15_30_IMG_4492.JPG",
+            "21-11_15_30_IMG_4497.JPG",
+            "21-11_15_30_IMG_4507.JPG",
+            "21-11_15_30_IMG_4512.JPG",
+            "21-11_15_30_IMG_4517.JPG",
+            "21-11_15_30_IMG_4522.JPG",
+            "21-11_15_30_IMG_4527.JPG",
+            "21-11_15_30_IMG_4532.JPG",
+            "21-11_15_30_IMG_4537.JPG",
+            "21-11_15_30_IMG_4542.JPG",
+            "21-11_15_30_IMG_4547.JPG",
+            "21-11_15_30_IMG_4552.JPG",
+            "21-11_15_30_IMG_4562.JPG",
+            "21-11_15_30_IMG_4567.JPG",
+            "21-11_15_30_IMG_4572.JPG",
+            "21-11_15_30_IMG_4577.JPG"
+          ]
+        },
+        "camera_sha256": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45",
+        "exposure": "train-only diagonal RGB affine; mean-zero log-gain/bias gauge; identity at test",
+        "exposure_lr": 0.001,
+        "exposure_gain_penalty": 0.01,
+        "exposure_bias_penalty": 0.1,
+        "background": [
+          0.87,
+          0.87,
+          0.89
+        ],
+        "downscale": 1,
+        "density_stop": 10000,
+        "density_cap": 800000,
+        "loss": "0.8 full RGB L1 + 0.2 SSIM + exposure regularization",
+        "scope": "bundled source-pipeline repair; not a single-factor causal ablation",
+        "torch_version": "2.5.1",
+        "script_sha256": "bcdc874f9e3ea5c5046e66015dac2ab7809312724ef1cb2f407e2f61dfd31e80",
+        "exposure_first_gradient_l1": 1.270863652229309
+      },
+      "source": {
+        "result_file": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\B\\source_quality_results.json",
+        "result_sha256": "d4816cd7008b702016c0bcd02de3be0ee30791c75966dd798a8881c3d164ec11",
+        "training_config_file": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\B\\training_config.json",
+        "training_config_sha256": "3a9e9491923eda3f9f49d3e391c42752e1e4d3deb5b71aa22c48f2d0d254befa"
+      },
+      "views": [
+        {
+          "image": "21-11_15_30_IMG_4557.JPG",
+          "original": {
+            "psnr": 13.424947738647461,
+            "ssim": 0.623673141002655,
+            "lpips": 0.35949215292930603
+          },
+          "v2": {
+            "psnr": 15.045316696166992,
+            "ssim": 0.6630480885505676,
+            "lpips": 0.2912839651107788
+          },
+          "images": {
+            "original": "static/images/source_quality/B/original/21-11_15_30_IMG_4557.JPG.png",
+            "v2_final": "static/images/source_quality/B/v2_final/21-11_15_30_IMG_4557.JPG.png",
+            "real_gt": "static/images/source_quality/B/real_gt/21-11_15_30_IMG_4557.JPG.png"
+          },
+          "width": 1280,
+          "height": 851,
+          "image_sha256": {
+            "original": "ba4ddd4b1e1ea5f3a1f673c5887410cc8c4721cb05fcee5dbd1d894dec639c66",
+            "v2_final": "2dafbbd3d6d083f0b99e8969f70494ba503faca6e9095f68fe2259a3f2a5dea7",
+            "real_gt": "bbb17e06866889bde838c6d445c08a0b8563249e921fd9102c5c379eedbad4ab"
+          }
+        },
+        {
+          "image": "08-08_16_00_IMG_8105.JPG",
+          "original": {
+            "psnr": 10.521661758422852,
+            "ssim": 0.647031307220459,
+            "lpips": 0.4479276239871979
+          },
+          "v2": {
+            "psnr": 10.44225788116455,
+            "ssim": 0.667667806148529,
+            "lpips": 0.4048190414905548
+          },
+          "images": {
+            "original": "static/images/source_quality/B/original/08-08_16_00_IMG_8105.JPG.png",
+            "v2_final": "static/images/source_quality/B/v2_final/08-08_16_00_IMG_8105.JPG.png",
+            "real_gt": "static/images/source_quality/B/real_gt/08-08_16_00_IMG_8105.JPG.png"
+          },
+          "width": 1280,
+          "height": 845,
+          "image_sha256": {
+            "original": "da44592ab063bb4d4fb9b6ec3b89e5962176e9a9e22183f331091654ddd825ca",
+            "v2_final": "dad3e84985106330a0005d8c128dc0a7c18fb38b89f8348c81ffea2242f92f31",
+            "real_gt": "64f8b8158bd281a86e859033350993befbe816ae27f7d391d41f0686a10879fd"
+          }
+        },
+        {
+          "image": "08-08_16_00_IMG_8065.JPG",
+          "original": {
+            "psnr": 16.320465087890625,
+            "ssim": 0.7982602119445801,
+            "lpips": 0.29770219326019287
+          },
+          "v2": {
+            "psnr": 16.923797607421875,
+            "ssim": 0.8496791124343872,
+            "lpips": 0.20528987050056458
+          },
+          "images": {
+            "original": "static/images/source_quality/B/original/08-08_16_00_IMG_8065.JPG.png",
+            "v2_final": "static/images/source_quality/B/v2_final/08-08_16_00_IMG_8065.JPG.png",
+            "real_gt": "static/images/source_quality/B/real_gt/08-08_16_00_IMG_8065.JPG.png"
+          },
+          "width": 1280,
+          "height": 846,
+          "image_sha256": {
+            "original": "e3b8296929c499869433209a6026ba2f9e8daed679eff36df79ab660f3fbeb52",
+            "v2_final": "f786daeb6af3bf82b01ce2d7b5dc1ed69dbb62c22b846d997272c55c7185afab",
+            "real_gt": "cfd330644e27d6777101eb02504b015d118a3ea4f288d7a6dd80932337f674e8"
+          }
+        },
+        {
+          "image": "21-11_15_30_IMG_4502.JPG",
+          "original": {
+            "psnr": 15.863517761230469,
+            "ssim": 0.4931873679161072,
+            "lpips": 0.5453447103500366
+          },
+          "v2": {
+            "psnr": 15.810303688049316,
+            "ssim": 0.5426890254020691,
+            "lpips": 0.5106926560401917
+          },
+          "images": {
+            "original": "static/images/source_quality/B/original/21-11_15_30_IMG_4502.JPG.png",
+            "v2_final": "static/images/source_quality/B/v2_final/21-11_15_30_IMG_4502.JPG.png",
+            "real_gt": "static/images/source_quality/B/real_gt/21-11_15_30_IMG_4502.JPG.png"
+          },
+          "width": 1280,
+          "height": 850,
+          "image_sha256": {
+            "original": "bbd52c7b9165bf0ba41498e21094916713a5c41860e7ec3ceb44224ba201aab6",
+            "v2_final": "db5511faf81c40724cba378f2f4a32b0ea61759fafd0bf156d111d22e1329cc5",
+            "real_gt": "18e243c2dda81bea110f155e9adeb77b1328992af8d0b97df54d0e85fbd99807"
+          }
+        }
+      ]
+    }
+  },
+  "scene_mean": {
+    "original": {
+      "psnr": 14.770140409469604,
+      "ssim": 0.6578545048832893,
+      "lpips": 0.38948242366313934
+    },
+    "v2": {
+      "psnr": 15.068133354187012,
+      "ssim": 0.6936588920652866,
+      "lpips": 0.3350148815661669
+    },
+    "delta": {
+      "psnr": 0.2979929447174072,
+      "ssim": 0.0358043871819973,
+      "lpips": -0.054467542096972466
+    }
+  },
+  "held_out_views": 8,
+  "scope": "Independent source-quality review and optional new-input single-scene fusion retest; original three-scene results are unchanged.",
+  "comparison": "Bundled pipeline repair, not a single-factor causal ablation.",
+  "original_iterations": 7000,
+  "evaluation": "Same held-out images, cameras and background; identity test exposure, no test fitting; fixed final step.",
+  "image_processing": "Original PNG bytes copied unchanged; no sharpening, recoloring, enhancement or image resampling.",
+  "aggregation": "Arithmetic mean of per-view metrics over eight held-out images; A/B contain four views each.",
+  "fusion_review": {
+    "status": "complete",
+    "scene": "stjohann",
+    "rows": {
+      "Naive_Concat": {
+        "label": "Naive Concat (full)",
+        "primitives": 1622321,
+        "metrics": {
+          "bi_psnr": 14.545425966083947,
+          "am_ssim": 0.6849654391407967,
+          "am_lpips": 0.3805529847741127,
+          "warp": 0.025852648017462343,
+          "render_ms": 4.342374267578125
+        }
+      },
+      "Hard_Crop": {
+        "label": "Hard Crop",
+        "primitives": 922848,
+        "metrics": {
+          "bi_psnr": 13.357813051782003,
+          "am_ssim": 0.6781490370631218,
+          "am_lpips": 0.4004597067832947,
+          "warp": 0.020793643915870536,
+          "render_ms": 2.3431875610351565
+        }
+      },
+      "Simple_Pruning": {
+        "label": "Simple Pruning",
+        "primitives": 922821,
+        "metrics": {
+          "bi_psnr": 13.924144770427706,
+          "am_ssim": 0.6783225983381271,
+          "am_lpips": 0.3975880667567253,
+          "warp": 0.02345242170849815,
+          "render_ms": 2.426480712890625
+        }
+      },
+      "NanoGS": {
+        "label": "NanoGS",
+        "primitives": 922822,
+        "metrics": {
+          "bi_psnr": 14.379378978676172,
+          "am_ssim": 0.665118545293808,
+          "am_lpips": 0.41751256585121155,
+          "warp": 0.0265863441163674,
+          "render_ms": 3.2427212524414064
+        }
+      },
+      "FlexGaussian_Prune": {
+        "label": "FlexGaussian (row pruning)",
+        "primitives": 922821,
+        "metrics": {
+          "bi_psnr": 14.53663585833003,
+          "am_ssim": 0.6847157776355743,
+          "am_lpips": 0.38220124691724777,
+          "warp": 0.025802329978129517,
+          "render_ms": 3.2184820556640625
+        }
+      },
+      "Ours_Gauge_Aligned": {
+        "label": "Ours: Gauge-Aligned SLERP",
+        "primitives": 922821,
+        "metrics": {
+          "bi_psnr": 13.594684719955634,
+          "am_ssim": 0.6777330860495567,
+          "am_lpips": 0.3983605206012726,
+          "warp": 0.020072249928489327,
+          "render_ms": 2.3357029724121094
+        }
+      },
+      "Ours_Factored_McCann": {
+        "label": "Factored McCann (reference)",
+        "primitives": 922821,
+        "metrics": {
+          "bi_psnr": 13.615260133418424,
+          "am_ssim": 0.6819669902324677,
+          "am_lpips": 0.3962026834487915,
+          "warp": 0.0199622021173127,
+          "render_ms": 2.2984774780273436
+        }
+      }
+    },
+    "ranks": {
+      "Naive_Concat": {},
+      "Hard_Crop": {
+        "am_ssim": 3,
+        "warp": 2,
+        "render_ms": 1
+      },
+      "Simple_Pruning": {
+        "bi_psnr": 3,
+        "am_ssim": 2,
+        "am_lpips": 2,
+        "warp": 3,
+        "render_ms": 2
+      },
+      "NanoGS": {
+        "bi_psnr": 2
+      },
+      "FlexGaussian_Prune": {
+        "bi_psnr": 1,
+        "am_ssim": 1,
+        "am_lpips": 1,
+        "render_ms": 3
+      },
+      "Ours_Gauge_Aligned": {
+        "am_lpips": 3,
+        "warp": 1,
+        "render_ms": 1
+      },
+      "Ours_Factored_McCann": {}
+    },
+    "full_primitives": 1622321,
+    "matched_primitives": 922821,
+    "shared_coverage": 0.7915559434646792,
+    "budget_deltas": {
+      "Naive_Concat": 699500,
+      "Hard_Crop": 27,
+      "Simple_Pruning": 0,
+      "NanoGS": 1,
+      "FlexGaussian_Prune": 0,
+      "Ours_Gauge_Aligned": 0,
+      "Ours_Factored_McCann": 0
+    },
+    "nano_configuration": {
+      "k": 16,
+      "merge_cap": 0.2,
+      "opacity_threshold": 0.0,
+      "reason": "Disable preliminary opacity pruning to reach the fixed output primitive budget with official NanoGS merging; not selected using test quality"
+    },
+    "config": {
+      "scene": "stjohann",
+      "dataset": "NeRF-OSR",
+      "protocol_version": "v1.2_flex_seven_method_shared_mask",
+      "timestamp_iso": "2026-11-10T15:06:08.987380",
+      "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+      "python_version": "3.9.24",
+      "torch_version": "2.5.1",
+      "cuda_version": "12.4",
+      "gpu_device_name": "NVIDIA GeForce RTX 4090",
+      "system_methods": [
+        "Naive_Concat",
+        "Hard_Crop",
+        "Simple_Pruning",
+        "NanoGS",
+        "FlexGaussian_Prune",
+        "Ours_Gauge_Aligned",
+        "Ours_Factored_McCann"
+      ],
+      "shared_mask_method_count": 7,
+      "background_rgb": [
+        0.87,
+        0.87,
+        0.89
+      ],
+      "lpips_backbone": "alex",
+      "render_timing": {
+        "warmup_frames": 20,
+        "timed_frames": 100,
+        "camera_set": "morning_test_all"
+      },
+      "input_sha256": {
+        "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/submap_a_morning.ply": "d3a74120f641711b058b1cfac27b7ccfad4237425e623c4d758613f38dc90527",
+        "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/submap_b_sunset.ply": "7bd724813adbe402afae388acc4ecce87d071ea1a672aa84cc2a78ff691bd9be",
+        "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/manifest_test_views.json": "9f6449d2220842c023f98f6b5b6f217c00ea153c831c914b47c967c5aa89de78",
+        "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/data/nerf_osr/stjohann/kai_cameras_normalized.json": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45"
+      },
+      "benchmark_script_sha256": "43e386a93a5e4e4c6d64997941f9b423861e32a8283d79d6d8c4f15b38416f9d",
+      "flexgaussian_configuration": {
+        "method_key": "FlexGaussian_Prune",
+        "method_label": "FlexGaussian (row-pruning configuration; no SH pruning or quantization)",
+        "scene": "stjohann",
+        "timestamp_iso": "2026-11-10T14:58:10.380265",
+        "official_repository": "https://github.com/Supercomputing-System-AI-Lab/FlexGaussian",
+        "official_commit": "16f7644735d539a90f51d0de18a9d8a9d697b397",
+        "official_git_status": " M submodules/LightGS-rasterizer/cuda_rasterizer/rasterizer_impl.h\n?? submodules/LightGS-rasterizer/diff_gaussian_rasterization_LightGS.egg-info/\n",
+        "official_source_sha256": {
+          "gaussian_renderer/__init__.py": "f332e135c42b31f4e0b52a3189dae4020aaecb7c4da65f479001f6ddc0b58948",
+          "prune.py": "47f52167e9c52a4f466ce2086028587b161c4cfd0997a3b68618af2c99a12ed5",
+          "modules.py": "5f4bb1797eeef0e833ba08b0e54745ffd177aa9c50edd8664c02a5d436c15531"
+        },
+        "input_sha256": {
+          "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/submap_a_morning.ply": "d3a74120f641711b058b1cfac27b7ccfad4237425e623c4d758613f38dc90527",
+          "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/submap_b_sunset.ply": "7bd724813adbe402afae388acc4ecce87d071ea1a672aa84cc2a78ff691bd9be",
+          "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/nerfosr_multitemporal/stjohann/manifest_test_views.json": "9f6449d2220842c023f98f6b5b6f217c00ea153c831c914b47c967c5aa89de78",
+          "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/data/nerf_osr/stjohann/kai_cameras_normalized.json": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45"
+        },
+        "adapter_sha256": "03af8707ead5a3ea3bb7329a8180bff3fa9d6deae0827de1b2f79881cd0946ff",
+        "calibration_camera_names": [
+          "01-08_07_30_IMG_6530.JPG",
+          "01-08_07_30_IMG_6580.JPG",
+          "01-08_07_30_IMG_6620.JPG",
+          "01-08_07_30_IMG_6625.JPG",
+          "01-08_07_30_IMG_6630.JPG",
+          "08-08_16_00_IMG_8060.JPG",
+          "08-08_16_00_IMG_8080.JPG",
+          "08-08_16_00_IMG_8095.JPG",
+          "08-08_16_00_IMG_8120.JPG",
+          "08-08_16_00_IMG_8140.JPG",
+          "19-11_15_50_IMG_2732.JPG",
+          "19-11_15_50_IMG_2742.JPG",
+          "19-11_15_50_IMG_2772.JPG",
+          "19-11_15_50_IMG_2777.JPG",
+          "19-11_15_50_IMG_2787.JPG",
+          "19-11_15_50_IMG_2797.JPG",
+          "19-11_15_50_IMG_2812.JPG",
+          "19-11_15_50_IMG_2822.JPG",
+          "21-11_09_50_IMG_3502.JPG",
+          "21-11_09_50_IMG_3512.JPG",
+          "21-11_09_50_IMG_3517.JPG",
+          "21-11_09_50_IMG_3532.JPG",
+          "21-11_09_50_IMG_3542.JPG",
+          "21-11_09_50_IMG_3557.JPG",
+          "21-11_09_50_IMG_3572.JPG",
+          "21-11_15_30_IMG_4487.JPG",
+          "21-11_15_30_IMG_4492.JPG",
+          "21-11_15_30_IMG_4507.JPG",
+          "21-11_15_30_IMG_4537.JPG",
+          "21-11_15_30_IMG_4562.JPG"
+        ],
+        "calibration_seed": 42,
+        "calibration_selection": "30 sorted-then-seeded non-heldout camera poses; RGB used only for dimensions",
+        "excluded_heldout_camera_names": [
+          "01-08_07_30_IMG_6570.JPG",
+          "01-08_07_30_IMG_6600.JPG",
+          "01-08_07_30_IMG_6610.JPG",
+          "08-08_16_00_IMG_8065.JPG",
+          "08-08_16_00_IMG_8105.JPG",
+          "21-11_09_50_IMG_3562.JPG",
+          "21-11_15_30_IMG_4502.JPG",
+          "21-11_15_30_IMG_4557.JPG"
+        ],
+        "test_image_values_used_for_selection": false,
+        "v_pow": 0.1,
+        "sh_rate": 0.0,
+        "quantization": false,
+        "prune_rate": 0.43117252997403105,
+        "input_primitives": 1622321,
+        "primitives": 922821,
+        "background_rgb": [
+          0.87,
+          0.87,
+          0.89
+        ],
+        "score_wall_s": 0.2683065999299288,
+        "score_cuda_ms": 268.2101745605469,
+        "prune_gather_wall_s": 0.2974525149911642,
+        "core_pruning_time_s": 0.565759114921093,
+        "input_load_s": 2.843055494944565,
+        "m2_concat_prepare_s": 1.26290145306848,
+        "build_with_load_m2_warmup_and_ply_write_s": 16.50187876704149,
+        "timing_note": "Core = 30-view official importance + volume score + CPU ranking/pruning + GPU gather. File I/O, M2 and warmup excluded.",
+        "output_ply": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/protocol_v1_acceptance/stjohann/flexgaussian_prune_stjohann.ply",
+        "output_sha256": "2e673382c0cc97e57899172e64bd17553273245db09b35a48169b00275a89c8f",
+        "output_size_bytes": 228861139,
+        "official_pruner_selection_verified": true,
+        "ply_roundtrip_max_abs_error": {
+          "means": 0.0,
+          "scales": 1.4901161193847656e-08,
+          "quats": 1.7881393432617188e-07,
+          "opacities": 5.960464477539063e-08,
+          "shs": 0.0,
+          "colors": 0.0
+        },
+        "evaluation": "Common protocol runner only; no independent metric values written here."
+      },
+      "timing_scope": {
+        "end_to_end_latency_s": "Legacy key: measured M2 stage + recorded method core stage. Not full file-to-file wall time.",
+        "NanoGS": "Recorded external CLI wall time, including subprocess and internal I/O; not directly equivalent to resident GPU stage.",
+        "FlexGaussian_Prune": "Recorded importance scoring + official row pruning + gather; calibration camera load, M2, warmup and PLY I/O excluded.",
+        "Ours": "Overlap matching + covariance interpolation/tensor assembly; shared attribute preparation not included."
+      },
+      "hyperplane_parameters": {
+        "center_a_offset": [
+          -0.4,
+          0.0,
+          0.0
+        ],
+        "center_b_offset": [
+          0.4,
+          0.0,
+          0.0
+        ],
+        "overlap_half_width": 0.6,
+        "hyperplane_normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "w2_threshold": 0.2
+      },
+      "trajectory_parameters": {
+        "n_frames": 25,
+        "start_cam": "21-11_09_50_IMG_3562.JPG",
+        "end_cam": "01-08_07_30_IMG_6600.JPG",
+        "measured_endpoint_0_angular_error_deg": 0.0,
+        "measured_endpoint_1_angular_error_deg": 0.0
+      },
+      "evaluation_counts": {
+        "submap_a_gaussians": 812580,
+        "submap_b_gaussians": 809741,
+        "morning_test_views": 4,
+        "sunset_test_views": 4,
+        "mutual_matched_pairs": 158265,
+        "fixed_reference_surfel_pairs": 17515
+      }
+    },
+    "validation": {
+      "passed": true,
+      "scene": "stjohann",
+      "scope": "v2 single-scene review, separate from legacy three-scene results",
+      "matched_primitives": 922821,
+      "method_count": 7,
+      "actual_budget_delta": {
+        "Hard_Crop": 27,
+        "Simple_Pruning": 0,
+        "NanoGS": 1,
+        "FlexGaussian_Prune": 0,
+        "Ours_Gauge_Aligned": 0,
+        "Ours_Factored_McCann": 0
+      },
+      "nanogs_ceil_rounding_tolerance": 1,
+      "other_matched_methods_budget_tolerance": 0,
+      "hard_crop_budget_note": "Native same-plane crop count recorded, not forced to exact matched budget",
+      "shared_trajectory_pair_count": 24,
+      "shared_coverage": 0.7915559434646792,
+      "per_view_and_trajectory_aggregate_checks": true,
+      "source_models": {
+        "A": {
+          "path": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/A/submap_a_morning.ply",
+          "sha256": "d3a74120f641711b058b1cfac27b7ccfad4237425e623c4d758613f38dc90527",
+          "training_result_sha256": "529702dc0c0cc4069b2add04b31f48bca5f8a35ed0ab1615ddd241bae68eb886",
+          "final_step": 15000,
+          "training_images": [
+            "01-08_07_30_IMG_6530.JPG",
+            "01-08_07_30_IMG_6550.JPG",
+            "01-08_07_30_IMG_6555.JPG",
+            "01-08_07_30_IMG_6575.JPG",
+            "01-08_07_30_IMG_6580.JPG",
+            "01-08_07_30_IMG_6585.JPG",
+            "01-08_07_30_IMG_6590.JPG",
+            "01-08_07_30_IMG_6595.JPG",
+            "01-08_07_30_IMG_6615.JPG",
+            "01-08_07_30_IMG_6620.JPG",
+            "01-08_07_30_IMG_6625.JPG",
+            "01-08_07_30_IMG_6630.JPG",
+            "21-11_09_50_IMG_3457.JPG",
+            "21-11_09_50_IMG_3462.JPG",
+            "21-11_09_50_IMG_3467.JPG",
+            "21-11_09_50_IMG_3472.JPG",
+            "21-11_09_50_IMG_3477.JPG",
+            "21-11_09_50_IMG_3482.JPG",
+            "21-11_09_50_IMG_3487.JPG",
+            "21-11_09_50_IMG_3492.JPG",
+            "21-11_09_50_IMG_3497.JPG",
+            "21-11_09_50_IMG_3502.JPG",
+            "21-11_09_50_IMG_3507.JPG",
+            "21-11_09_50_IMG_3512.JPG",
+            "21-11_09_50_IMG_3517.JPG",
+            "21-11_09_50_IMG_3522.JPG",
+            "21-11_09_50_IMG_3527.JPG",
+            "21-11_09_50_IMG_3532.JPG",
+            "21-11_09_50_IMG_3537.JPG",
+            "21-11_09_50_IMG_3542.JPG",
+            "21-11_09_50_IMG_3547.JPG",
+            "21-11_09_50_IMG_3552.JPG",
+            "21-11_09_50_IMG_3557.JPG",
+            "21-11_09_50_IMG_3567.JPG",
+            "21-11_09_50_IMG_3572.JPG",
+            "21-11_09_50_IMG_3577.JPG",
+            "21-11_09_50_IMG_3582.JPG"
+          ]
+        },
+        "B": {
+          "path": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/B/submap_b_sunset.ply",
+          "sha256": "7bd724813adbe402afae388acc4ecce87d071ea1a672aa84cc2a78ff691bd9be",
+          "training_result_sha256": "d4816cd7008b702016c0bcd02de3be0ee30791c75966dd798a8881c3d164ec11",
+          "final_step": 15000,
+          "training_images": [
+            "08-08_16_00_IMG_8060.JPG",
+            "08-08_16_00_IMG_8070.JPG",
+            "08-08_16_00_IMG_8075.JPG",
+            "08-08_16_00_IMG_8080.JPG",
+            "08-08_16_00_IMG_8085.JPG",
+            "08-08_16_00_IMG_8090.JPG",
+            "08-08_16_00_IMG_8095.JPG",
+            "08-08_16_00_IMG_8100.JPG",
+            "08-08_16_00_IMG_8110.JPG",
+            "08-08_16_00_IMG_8115.JPG",
+            "08-08_16_00_IMG_8120.JPG",
+            "08-08_16_00_IMG_8125.JPG",
+            "08-08_16_00_IMG_8130.JPG",
+            "08-08_16_00_IMG_8135.JPG",
+            "08-08_16_00_IMG_8140.JPG",
+            "08-08_16_00_IMG_8145.JPG",
+            "08-08_16_00_IMG_8150.JPG",
+            "19-11_15_50_IMG_2722.JPG",
+            "19-11_15_50_IMG_2727.JPG",
+            "19-11_15_50_IMG_2732.JPG",
+            "19-11_15_50_IMG_2737.JPG",
+            "19-11_15_50_IMG_2742.JPG",
+            "19-11_15_50_IMG_2747.JPG",
+            "19-11_15_50_IMG_2752.JPG",
+            "19-11_15_50_IMG_2757.JPG",
+            "19-11_15_50_IMG_2762.JPG",
+            "19-11_15_50_IMG_2767.JPG",
+            "19-11_15_50_IMG_2772.JPG",
+            "19-11_15_50_IMG_2777.JPG",
+            "19-11_15_50_IMG_2782.JPG",
+            "19-11_15_50_IMG_2787.JPG",
+            "19-11_15_50_IMG_2792.JPG",
+            "19-11_15_50_IMG_2797.JPG",
+            "19-11_15_50_IMG_2802.JPG",
+            "19-11_15_50_IMG_2807.JPG",
+            "19-11_15_50_IMG_2812.JPG",
+            "19-11_15_50_IMG_2817.JPG",
+            "19-11_15_50_IMG_2822.JPG",
+            "19-11_15_50_IMG_2827.JPG",
+            "19-11_15_50_IMG_2832.JPG",
+            "19-11_15_50_IMG_2837.JPG",
+            "21-11_15_30_IMG_4477.JPG",
+            "21-11_15_30_IMG_4482.JPG",
+            "21-11_15_30_IMG_4487.JPG",
+            "21-11_15_30_IMG_4492.JPG",
+            "21-11_15_30_IMG_4497.JPG",
+            "21-11_15_30_IMG_4507.JPG",
+            "21-11_15_30_IMG_4512.JPG",
+            "21-11_15_30_IMG_4517.JPG",
+            "21-11_15_30_IMG_4522.JPG",
+            "21-11_15_30_IMG_4527.JPG",
+            "21-11_15_30_IMG_4532.JPG",
+            "21-11_15_30_IMG_4537.JPG",
+            "21-11_15_30_IMG_4542.JPG",
+            "21-11_15_30_IMG_4547.JPG",
+            "21-11_15_30_IMG_4552.JPG",
+            "21-11_15_30_IMG_4562.JPG",
+            "21-11_15_30_IMG_4567.JPG",
+            "21-11_15_30_IMG_4572.JPG",
+            "21-11_15_30_IMG_4577.JPG"
+          ]
+        }
+      },
+      "results_sha256": "e1a777172b512f31f3af399881bc9eea4d230aedc9ba31fd21dcef23ab36d945",
+      "final_config_sha256": "459324efcad0ff5465da9410e9a5d865ec14ed9924f12bab89b828935868ef95"
+    },
+    "input_manifest": {
+      "scene": "stjohann",
+      "evaluation_scope": "New stjohann inputs only; not part of the old three-scene mean",
+      "created_at": "2026-11-10T15:00:02.706019",
+      "source_models": {
+        "A": {
+          "path": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/A/submap_a_morning.ply",
+          "sha256": "d3a74120f641711b058b1cfac27b7ccfad4237425e623c4d758613f38dc90527",
+          "training_result_sha256": "529702dc0c0cc4069b2add04b31f48bca5f8a35ed0ab1615ddd241bae68eb886",
+          "final_step": 15000,
+          "training_images": [
+            "01-08_07_30_IMG_6530.JPG",
+            "01-08_07_30_IMG_6550.JPG",
+            "01-08_07_30_IMG_6555.JPG",
+            "01-08_07_30_IMG_6575.JPG",
+            "01-08_07_30_IMG_6580.JPG",
+            "01-08_07_30_IMG_6585.JPG",
+            "01-08_07_30_IMG_6590.JPG",
+            "01-08_07_30_IMG_6595.JPG",
+            "01-08_07_30_IMG_6615.JPG",
+            "01-08_07_30_IMG_6620.JPG",
+            "01-08_07_30_IMG_6625.JPG",
+            "01-08_07_30_IMG_6630.JPG",
+            "21-11_09_50_IMG_3457.JPG",
+            "21-11_09_50_IMG_3462.JPG",
+            "21-11_09_50_IMG_3467.JPG",
+            "21-11_09_50_IMG_3472.JPG",
+            "21-11_09_50_IMG_3477.JPG",
+            "21-11_09_50_IMG_3482.JPG",
+            "21-11_09_50_IMG_3487.JPG",
+            "21-11_09_50_IMG_3492.JPG",
+            "21-11_09_50_IMG_3497.JPG",
+            "21-11_09_50_IMG_3502.JPG",
+            "21-11_09_50_IMG_3507.JPG",
+            "21-11_09_50_IMG_3512.JPG",
+            "21-11_09_50_IMG_3517.JPG",
+            "21-11_09_50_IMG_3522.JPG",
+            "21-11_09_50_IMG_3527.JPG",
+            "21-11_09_50_IMG_3532.JPG",
+            "21-11_09_50_IMG_3537.JPG",
+            "21-11_09_50_IMG_3542.JPG",
+            "21-11_09_50_IMG_3547.JPG",
+            "21-11_09_50_IMG_3552.JPG",
+            "21-11_09_50_IMG_3557.JPG",
+            "21-11_09_50_IMG_3567.JPG",
+            "21-11_09_50_IMG_3572.JPG",
+            "21-11_09_50_IMG_3577.JPG",
+            "21-11_09_50_IMG_3582.JPG"
+          ]
+        },
+        "B": {
+          "path": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/B/submap_b_sunset.ply",
+          "sha256": "7bd724813adbe402afae388acc4ecce87d071ea1a672aa84cc2a78ff691bd9be",
+          "training_result_sha256": "d4816cd7008b702016c0bcd02de3be0ee30791c75966dd798a8881c3d164ec11",
+          "final_step": 15000,
+          "training_images": [
+            "08-08_16_00_IMG_8060.JPG",
+            "08-08_16_00_IMG_8070.JPG",
+            "08-08_16_00_IMG_8075.JPG",
+            "08-08_16_00_IMG_8080.JPG",
+            "08-08_16_00_IMG_8085.JPG",
+            "08-08_16_00_IMG_8090.JPG",
+            "08-08_16_00_IMG_8095.JPG",
+            "08-08_16_00_IMG_8100.JPG",
+            "08-08_16_00_IMG_8110.JPG",
+            "08-08_16_00_IMG_8115.JPG",
+            "08-08_16_00_IMG_8120.JPG",
+            "08-08_16_00_IMG_8125.JPG",
+            "08-08_16_00_IMG_8130.JPG",
+            "08-08_16_00_IMG_8135.JPG",
+            "08-08_16_00_IMG_8140.JPG",
+            "08-08_16_00_IMG_8145.JPG",
+            "08-08_16_00_IMG_8150.JPG",
+            "19-11_15_50_IMG_2722.JPG",
+            "19-11_15_50_IMG_2727.JPG",
+            "19-11_15_50_IMG_2732.JPG",
+            "19-11_15_50_IMG_2737.JPG",
+            "19-11_15_50_IMG_2742.JPG",
+            "19-11_15_50_IMG_2747.JPG",
+            "19-11_15_50_IMG_2752.JPG",
+            "19-11_15_50_IMG_2757.JPG",
+            "19-11_15_50_IMG_2762.JPG",
+            "19-11_15_50_IMG_2767.JPG",
+            "19-11_15_50_IMG_2772.JPG",
+            "19-11_15_50_IMG_2777.JPG",
+            "19-11_15_50_IMG_2782.JPG",
+            "19-11_15_50_IMG_2787.JPG",
+            "19-11_15_50_IMG_2792.JPG",
+            "19-11_15_50_IMG_2797.JPG",
+            "19-11_15_50_IMG_2802.JPG",
+            "19-11_15_50_IMG_2807.JPG",
+            "19-11_15_50_IMG_2812.JPG",
+            "19-11_15_50_IMG_2817.JPG",
+            "19-11_15_50_IMG_2822.JPG",
+            "19-11_15_50_IMG_2827.JPG",
+            "19-11_15_50_IMG_2832.JPG",
+            "19-11_15_50_IMG_2837.JPG",
+            "21-11_15_30_IMG_4477.JPG",
+            "21-11_15_30_IMG_4482.JPG",
+            "21-11_15_30_IMG_4487.JPG",
+            "21-11_15_30_IMG_4492.JPG",
+            "21-11_15_30_IMG_4497.JPG",
+            "21-11_15_30_IMG_4507.JPG",
+            "21-11_15_30_IMG_4512.JPG",
+            "21-11_15_30_IMG_4517.JPG",
+            "21-11_15_30_IMG_4522.JPG",
+            "21-11_15_30_IMG_4527.JPG",
+            "21-11_15_30_IMG_4532.JPG",
+            "21-11_15_30_IMG_4537.JPG",
+            "21-11_15_30_IMG_4542.JPG",
+            "21-11_15_30_IMG_4547.JPG",
+            "21-11_15_30_IMG_4552.JPG",
+            "21-11_15_30_IMG_4562.JPG",
+            "21-11_15_30_IMG_4567.JPG",
+            "21-11_15_30_IMG_4572.JPG",
+            "21-11_15_30_IMG_4577.JPG"
+          ]
+        }
+      },
+      "original_split_sha256": "9f6449d2220842c023f98f6b5b6f217c00ea153c831c914b47c967c5aa89de78",
+      "workspace": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace",
+      "test_model_selection": false,
+      "budget_source": "New v2 Ours_Gauge_Aligned primitive count",
+      "heldout_names": [
+        "01-08_07_30_IMG_6600.JPG",
+        "01-08_07_30_IMG_6570.JPG",
+        "01-08_07_30_IMG_6610.JPG",
+        "21-11_09_50_IMG_3562.JPG",
+        "21-11_15_30_IMG_4557.JPG",
+        "08-08_16_00_IMG_8105.JPG",
+        "08-08_16_00_IMG_8065.JPG",
+        "21-11_15_30_IMG_4502.JPG"
+      ],
+      "background_rgb": [
+        0.87,
+        0.87,
+        0.89
+      ],
+      "lpips": "alex",
+      "trajectory_frames": 25,
+      "nanogs_configuration": {
+        "k": 16,
+        "merge_cap": 0.2,
+        "opacity_threshold": 0.0,
+        "reason": "Disable preliminary opacity pruning to reach the fixed output primitive budget with official NanoGS merging; not selected using test quality"
+      },
+      "final_shared_mask_methods": [
+        "FlexGaussian_Prune",
+        "Hard_Crop",
+        "Naive_Concat",
+        "NanoGS",
+        "Ours_Factored_McCann",
+        "Ours_Gauge_Aligned",
+        "Simple_Pruning"
+      ],
+      "runner_sha256": "09fbcfb2b3be64fc9a71f58a79fcedb1296c6f4ebcb3ff901a9531df1c00ae2a",
+      "source_script_sha256": {
+        "run_protocol_v1_acceptance_multiscene.py": "43e386a93a5e4e4c6d64997941f9b423861e32a8283d79d6d8c4f15b38416f9d",
+        "benchmark_nanogs_baseline.py": "0f80872f0ca6cdead4ba3a552e878c4ee108d9516f057ea0a15c09f9a4a11388",
+        "run_flexgaussian_benchmark.py": "03af8707ead5a3ea3bb7329a8180bff3fa9d6deae0827de1b2f79881cd0946ff"
+      }
+    },
+    "raw_results": {
+      "Naive_Concat": {
+        "primitives": 1622321,
+        "morning_psnr": 15.617295607869888,
+        "sunset_psnr": 13.473556324298006,
+        "bidirectional_mean_psnr": 14.545425966083947,
+        "morning_ssim": 0.6849654391407967,
+        "sunset_ssim": 0.5931425541639328,
+        "morning_lpips": 0.3805529847741127,
+        "pure_render_latency_ms": 4.342374267578125,
+        "fps": 230.28876333078736,
+        "model_tensor_vram_mb": 383.69713592529297,
+        "isolated_model_and_render_vram_mb": 1033.10693359375,
+        "peak_vram_mb": 2207.39111328125,
+        "fusion_stage_latency_s": 0.0014694080352783204,
+        "end_to_end_latency_s": 1.2039413240170107,
+        "shared_mask_warped_l1": 0.025852648017462343,
+        "individual_warped_l1": 0.02913921809522435,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.9184424270095435,
+        "reduction_pct": 0.0
+      },
+      "Hard_Crop": {
+        "primitives": 922848,
+        "morning_psnr": 13.481681394093073,
+        "sunset_psnr": 13.233944709470931,
+        "bidirectional_mean_psnr": 13.357813051782003,
+        "morning_ssim": 0.6781490370631218,
+        "sunset_ssim": 0.5933821946382523,
+        "morning_lpips": 0.4004597067832947,
+        "pure_render_latency_ms": 2.3431875610351565,
+        "fps": 426.7690801321202,
+        "model_tensor_vram_mb": 218.263916015625,
+        "isolated_model_and_render_vram_mb": 567.2138671875,
+        "peak_vram_mb": 1753.9052734375,
+        "fusion_stage_latency_s": 0.0028483200073242186,
+        "end_to_end_latency_s": 1.2053202359890565,
+        "shared_mask_warped_l1": 0.020793643915870536,
+        "individual_warped_l1": 0.02221395946495856,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.8432240167502952,
+        "reduction_pct": 43.11557330515971,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 27
+      },
+      "Simple_Pruning": {
+        "primitives": 922821,
+        "morning_psnr": 14.42904122512733,
+        "sunset_psnr": 13.41924831572808,
+        "bidirectional_mean_psnr": 13.924144770427706,
+        "morning_ssim": 0.6783225983381271,
+        "sunset_ssim": 0.5963215529918671,
+        "morning_lpips": 0.3975880667567253,
+        "pure_render_latency_ms": 2.426480712890625,
+        "fps": 412.11949251750576,
+        "model_tensor_vram_mb": 218.25753021240234,
+        "isolated_model_and_render_vram_mb": 573.29248046875,
+        "peak_vram_mb": 1761.53173828125,
+        "fusion_stage_latency_s": 0.9900585838453844,
+        "end_to_end_latency_s": 2.1925304998271167,
+        "shared_mask_warped_l1": 0.02345242170849815,
+        "individual_warped_l1": 0.024912867539872725,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.8467466748450413,
+        "reduction_pct": 43.11723758738252,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 0
+      },
+      "NanoGS": {
+        "primitives": 922822,
+        "morning_psnr": 15.393774040727926,
+        "sunset_psnr": 13.364983916624418,
+        "bidirectional_mean_psnr": 14.379378978676172,
+        "morning_ssim": 0.665118545293808,
+        "sunset_ssim": 0.5766548663377762,
+        "morning_lpips": 0.41751256585121155,
+        "pure_render_latency_ms": 3.2427212524414064,
+        "fps": 308.38296669721825,
+        "model_tensor_vram_mb": 218.2577667236328,
+        "isolated_model_and_render_vram_mb": 679.357421875,
+        "peak_vram_mb": 1867.5966796875,
+        "fusion_stage_latency_s": 278.4397581369849,
+        "end_to_end_latency_s": 279.6422300529666,
+        "shared_mask_warped_l1": 0.0265863441163674,
+        "individual_warped_l1": 0.029877114303720493,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.9230762756419718,
+        "reduction_pct": 43.11717594730019,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 1,
+        "budget_note": "Official ceil(N * ratio) floating-point rounding yields target + 1; no post hoc point deletion"
+      },
+      "FlexGaussian_Prune": {
+        "primitives": 922821,
+        "morning_psnr": 15.59849878191928,
+        "sunset_psnr": 13.47477293474078,
+        "bidirectional_mean_psnr": 14.53663585833003,
+        "morning_ssim": 0.6847157776355743,
+        "sunset_ssim": 0.5928414314985275,
+        "morning_lpips": 0.38220124691724777,
+        "pure_render_latency_ms": 3.2184820556640625,
+        "fps": 310.70547627883917,
+        "model_tensor_vram_mb": 218.25753021240234,
+        "isolated_model_and_render_vram_mb": 687.1904296875,
+        "peak_vram_mb": 1875.4296875,
+        "fusion_stage_latency_s": 0.565759114921093,
+        "end_to_end_latency_s": 1.7682310309028253,
+        "shared_mask_warped_l1": 0.025802329978129517,
+        "individual_warped_l1": 0.0290849922845761,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.9182384672619048,
+        "reduction_pct": 43.11723758738252,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 0
+      },
+      "Ours_Gauge_Aligned": {
+        "primitives": 922821,
+        "morning_psnr": 13.89565099282676,
+        "sunset_psnr": 13.293718447084508,
+        "bidirectional_mean_psnr": 13.594684719955634,
+        "morning_ssim": 0.6777330860495567,
+        "sunset_ssim": 0.5921851247549057,
+        "morning_lpips": 0.3983605206012726,
+        "pure_render_latency_ms": 2.3357029724121094,
+        "fps": 428.13663030418957,
+        "model_tensor_vram_mb": 218.25753021240234,
+        "isolated_model_and_render_vram_mb": 561.65966796875,
+        "peak_vram_mb": 1749.89892578125,
+        "fusion_stage_latency_s": 1.029032342066057,
+        "end_to_end_latency_s": 2.2315042580477895,
+        "shared_mask_warped_l1": 0.020072249928489327,
+        "individual_warped_l1": 0.02144572912948206,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.8457056615259742,
+        "reduction_pct": 43.11723758738252,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 0
+      },
+      "Ours_Factored_McCann": {
+        "primitives": 922821,
+        "morning_psnr": 13.91536105638872,
+        "sunset_psnr": 13.315159210448126,
+        "bidirectional_mean_psnr": 13.615260133418424,
+        "morning_ssim": 0.6819669902324677,
+        "sunset_ssim": 0.5951290875673294,
+        "morning_lpips": 0.3962026834487915,
+        "pure_render_latency_ms": 2.2984774780273436,
+        "fps": 435.0706106801816,
+        "model_tensor_vram_mb": 218.25753021240234,
+        "isolated_model_and_render_vram_mb": 558.0380859375,
+        "peak_vram_mb": 1746.27734375,
+        "fusion_stage_latency_s": 1.0660144244330003,
+        "end_to_end_latency_s": 2.2684863404147326,
+        "shared_mask_warped_l1": 0.0199622021173127,
+        "individual_warped_l1": 0.02141082475039487,
+        "shared_mask_coverage": 0.7915559434646792,
+        "individual_coverage": 0.8472185839728454,
+        "reduction_pct": 43.11723758738252,
+        "matched_budget_target": 922821,
+        "actual_budget_delta": 0
+      }
+    },
+    "provenance": {
+      "status": {
+        "path": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\benchmark_workspace\\review_status.json",
+        "sha256": "a05551104c7d647da09f57a541ff40b709e74e86680adbd800e06f83aef991e9"
+      },
+      "manifest": {
+        "path": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\benchmark_workspace\\input_manifest.json",
+        "sha256": "edd63fbe91f9ee2e32e066fda792ae29abaa602f2ee98b897a849324dc9b91d5"
+      },
+      "results": {
+        "path": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\benchmark_workspace\\outputs\\protocol_v1_acceptance\\stjohann\\fusion_benchmark_results.json",
+        "sha256": "e1a777172b512f31f3af399881bc9eea4d230aedc9ba31fd21dcef23ab36d945"
+      },
+      "config": {
+        "path": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\benchmark_workspace\\outputs\\protocol_v1_acceptance\\stjohann\\execution_config.json",
+        "sha256": "459324efcad0ff5465da9410e9a5d865ec14ed9924f12bab89b828935868ef95"
+      },
+      "validation": {
+        "path": "D:\\3DGS\\outputs\\source_quality_v2\\stjohann\\benchmark_workspace\\outputs\\protocol_v1_acceptance\\stjohann\\source_quality_review_validation.json",
+        "sha256": "3a7dd8f95d3ce63eb729a45764d473a0df9dc4d0a9a850c3541029576b65b9f1"
+      }
+    },
+    "ranking": "Displayed-precision dense ranks among compressed engineering methods; full Concat and McCann are unranked references.",
+    "qualitative": {
+      "camera": "01-08_07_30_IMG_6600.JPG",
+      "dimensions": [
+        1280,
+        847
+      ],
+      "images": {
+        "real_gt": {
+          "url": "static/images/source_quality/fusion_view0/real_gt.png",
+          "sha256": "39f7491ec7d19c0d8be52912acaecbafc8ce42340a5f97bfe342300c95c2cb6d",
+          "filename": "real_gt.png"
+        },
+        "raw_submap_a_render": {
+          "url": "static/images/source_quality/fusion_view0/raw_submap_a_render.png",
+          "sha256": "fdc4853cb626d91736aae2b781840b7f5e3b763d10e160f3a72bab4ca403d00b",
+          "filename": "raw_submap_a_render.png"
+        },
+        "raw_submap_b_render": {
+          "url": "static/images/source_quality/fusion_view0/raw_submap_b_render.png",
+          "sha256": "c85e704f21b5dcfd7112e5c4776892cb4f87fbb910ffdb3296ea1b3af12c9c7b",
+          "filename": "raw_submap_b_render.png"
+        },
+        "m2_submap_b_render": {
+          "url": "static/images/source_quality/fusion_view0/m2_submap_b_render.png",
+          "sha256": "6bfc6136d490d13dba5a60d34a971115a982a1540872bffe84624d438affda5b",
+          "filename": "m2_submap_b_render.png"
+        },
+        "Naive_Concat": {
+          "url": "static/images/source_quality/fusion_view0/Naive_Concat.png",
+          "sha256": "7a6c010c2330710d6ada2ee1114f86e43f5facd64f95decf326050e67f1815f9",
+          "filename": "Naive_Concat.png"
+        },
+        "Hard_Crop": {
+          "url": "static/images/source_quality/fusion_view0/Hard_Crop.png",
+          "sha256": "2a895a3c4e9e50f17d7e82ba064b596a549ffeea975780d6f4862d8100057477",
+          "filename": "Hard_Crop.png"
+        },
+        "Simple_Pruning": {
+          "url": "static/images/source_quality/fusion_view0/Simple_Pruning.png",
+          "sha256": "9a6bbad2cd61d32b308c74a669bcfdf6b2029704b13195e617e8a2d11adb1b22",
+          "filename": "Simple_Pruning.png"
+        },
+        "Ours_Gauge_Aligned": {
+          "url": "static/images/source_quality/fusion_view0/Ours_Gauge_Aligned.png",
+          "sha256": "307813f8178d7ce891b4ceee4e9646c7de88384cec093ce5204b9d6a56763fda",
+          "filename": "Ours_Gauge_Aligned.png"
+        },
+        "NanoGS": {
+          "url": "static/images/source_quality/fusion_view0/NanoGS.png",
+          "sha256": "43d437ed1fec6bdccefd27214d106727eca956cdd4cf9cb506800cd5ac6498f0",
+          "filename": "NanoGS.png"
+        },
+        "FlexGaussian_Prune": {
+          "url": "static/images/source_quality/fusion_view0/FlexGaussian_Prune.png",
+          "sha256": "e229c9de5d3ad6da34aa2dfa618355b37d6ff32df5ac14f7fd4798864bedb49e",
+          "filename": "FlexGaussian_Prune.png"
+        }
+      },
+      "manifest": {
+        "scene": "stjohann",
+        "input_version": "source_quality_v2",
+        "camera": "01-08_07_30_IMG_6600.JPG",
+        "selection": "Fixed first morning held-out view, without searching or ranking images",
+        "background_rgb": [
+          0.87,
+          0.87,
+          0.89
+        ],
+        "downscale": 1,
+        "dimensions": [
+          1280,
+          847
+        ],
+        "counts": {
+          "A": 812580,
+          "B": 809741,
+          "Full": 1622321,
+          "Ours": 922821
+        },
+        "raw_submap_meaning": "A/B images are renders of trained submap PLYs at this common camera, not raw photographs",
+        "postprocessing": "Direct clipping to display range and uint8 PNG export only",
+        "camera_json_sha256": "8286cab6ec3cd7aec06e364e9e398f7129aa3c5de75b60ddb16c59cbe909df45",
+        "reference_photo_sha256": "6eab67755e74133975a0743516dea653bb77a5df5efd416fc7ee269aabc1abfa",
+        "input_manifest_sha256": "edd63fbe91f9ee2e32e066fda792ae29abaa602f2ee98b897a849324dc9b91d5",
+        "helper_sha256": "ef7a28eb06ee58e3a97d4a6f644ba6ed6c5eeb08df9c405a7cc96f23a7f3b306",
+        "renderer_sha256": "143571c37ed5ad9041be9b902631dc3aa579f04821d4b491db8a1d745e813bb0",
+        "export_script_sha256": "fd19f52e0b3f2eb35e2ac583410d4ce5dd09f58752a7997882b6b92385d98e50",
+        "models": {
+          "NanoGS": {
+            "ply": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/protocol_v1_acceptance/stjohann/nanogs_simplified_stjohann.ply",
+            "sha256": "ca792335d7dbbb64920872b9060a86f2b796ae4975b41009cea928c0f2671e56",
+            "primitives": 922822
+          },
+          "FlexGaussian_Prune": {
+            "ply": "/data2/Hairo/ElasticSubmap-GS/outputs/source_quality_v2/stjohann/benchmark_workspace/outputs/protocol_v1_acceptance/stjohann/flexgaussian_prune_stjohann.ply",
+            "sha256": "2e673382c0cc97e57899172e64bd17553273245db09b35a48169b00275a89c8f",
+            "primitives": 922821
+          }
+        },
+        "images": {
+          "real_gt": {
+            "filename": "real_gt.png",
+            "sha256": "39f7491ec7d19c0d8be52912acaecbafc8ce42340a5f97bfe342300c95c2cb6d"
+          },
+          "raw_submap_a_render": {
+            "filename": "raw_submap_a_render.png",
+            "sha256": "fdc4853cb626d91736aae2b781840b7f5e3b763d10e160f3a72bab4ca403d00b"
+          },
+          "raw_submap_b_render": {
+            "filename": "raw_submap_b_render.png",
+            "sha256": "c85e704f21b5dcfd7112e5c4776892cb4f87fbb910ffdb3296ea1b3af12c9c7b"
+          },
+          "m2_submap_b_render": {
+            "filename": "m2_submap_b_render.png",
+            "sha256": "6bfc6136d490d13dba5a60d34a971115a982a1540872bffe84624d438affda5b"
+          },
+          "Naive_Concat": {
+            "psnr_float_render": 18.300649642944336,
+            "benchmark_psnr": 18.300647966669995,
+            "absolute_parity_error_db": 1.6762743406673053e-06,
+            "filename": "Naive_Concat.png",
+            "sha256": "7a6c010c2330710d6ada2ee1114f86e43f5facd64f95decf326050e67f1815f9"
+          },
+          "Hard_Crop": {
+            "psnr_float_render": 13.92912483215332,
+            "benchmark_psnr": 13.929124880061782,
+            "absolute_parity_error_db": 4.7908461198176155e-08,
+            "filename": "Hard_Crop.png",
+            "sha256": "2a895a3c4e9e50f17d7e82ba064b596a549ffeea975780d6f4862d8100057477"
+          },
+          "Simple_Pruning": {
+            "psnr_float_render": 15.86683464050293,
+            "benchmark_psnr": 15.866836396321705,
+            "absolute_parity_error_db": 1.755818775706075e-06,
+            "filename": "Simple_Pruning.png",
+            "sha256": "9a6bbad2cd61d32b308c74a669bcfdf6b2029704b13195e617e8a2d11adb1b22"
+          },
+          "Ours_Gauge_Aligned": {
+            "psnr_float_render": 14.438490867614746,
+            "benchmark_psnr": 14.438488154131226,
+            "absolute_parity_error_db": 2.713483519656279e-06,
+            "filename": "Ours_Gauge_Aligned.png",
+            "sha256": "307813f8178d7ce891b4ceee4e9646c7de88384cec093ce5204b9d6a56763fda"
+          },
+          "NanoGS": {
+            "psnr_float_render": 18.295909881591797,
+            "benchmark_psnr": 18.295910611226873,
+            "absolute_parity_error_db": 7.296350759133929e-07,
+            "filename": "NanoGS.png",
+            "sha256": "43d437ed1fec6bdccefd27214d106727eca956cdd4cf9cb506800cd5ac6498f0"
+          },
+          "FlexGaussian_Prune": {
+            "psnr_float_render": 18.243240356445312,
+            "benchmark_psnr": 18.243239874640572,
+            "absolute_parity_error_db": 4.818047401045078e-07,
+            "filename": "FlexGaussian_Prune.png",
+            "sha256": "e229c9de5d3ad6da34aa2dfa618355b37d6ff32df5ac14f7fd4798864bedb49e"
+          }
+        }
+      },
+      "manifest_url": "static/images/source_quality/fusion_view0/manifest.json",
+      "manifest_sha256": "8740a0e05f29ef563023fb3b2bee523f9074e7635d2d5d71732236123aa65e72"
+    }
+  }
+}
