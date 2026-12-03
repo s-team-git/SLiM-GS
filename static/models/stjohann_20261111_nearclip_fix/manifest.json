@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "scene": "stjohann",
+  "method": "Ours_Gauge_Aligned",
+  "revision_id": "20261118_coverage_v9",
+  "input_version": "20261111_nearclip_fix",
+  "model_url": "ours_gauge_aligned.ply",
+  "format": "Full standard 3DGS PLY, uncompressed, all attributes retained",
+  "bytes": 199609291,
+  "sha256": "de3e641d10f4fc9f83754eda86b98c6520959757096b4cb64344733d20977558",
+  "primitive_count": 804870,
+  "sh_degree": 3,
+  "properties": [
+    "x",
+    "y",
+    "z",
+    "nx",
+    "ny",
+    "nz",
+    "f_dc_0",
+    "f_dc_1",
+    "f_dc_2",
+    "f_rest_0",
+    "f_rest_1",
+    "f_rest_2",
+    "f_rest_3",
+    "f_rest_4",
+    "f_rest_5",
+    "f_rest_6",
+    "f_rest_7",
+    "f_rest_8",
+    "f_rest_9",
+    "f_rest_10",
+    "f_rest_11",
+    "f_rest_12",
+    "f_rest_13",
+    "f_rest_14",
+    "f_rest_15",
+    "f_rest_16",
+    "f_rest_17",
+    "f_rest_18",
+    "f_rest_19",
+    "f_rest_20",
+    "f_rest_21",
+    "f_rest_22",
+    "f_rest_23",
+    "f_rest_24",
+    "f_rest_25",
+    "f_rest_26",
+    "f_rest_27",
+    "f_rest_28",
+    "f_rest_29",
+    "f_rest_30",
+    "f_rest_31",
+    "f_rest_32",
+    "f_rest_33",
+    "f_rest_34",
+    "f_rest_35",
+    "f_rest_36",
+    "f_rest_37",
+    "f_rest_38",
+    "f_rest_39",
+    "f_rest_40",
+    "f_rest_41",
+    "f_rest_42",
+    "f_rest_43",
+    "f_rest_44",
+    "opacity",
+    "scale_0",
+    "scale_1",
+    "scale_2",
+    "rot_0",
+    "rot_1",
+    "rot_2",
+    "rot_3"
+  ],
+  "bounds_min": [
+    -1.8751060962677002,
+    -0.5593903064727783,
+    -0.7246984243392944
+  ],
+  "bounds_max": [
+    0.9778323769569397,
+    0.47068479657173157,
+    1.3753228187561035
+  ],
+  "logit_opacity_endpoints": {
+    "positive_infinity": 0,
+    "negative_infinity": 0
+  },
+  "initial_camera_visible_centers": 347481,
+  "initial_source_projection_visible_centers": 347481,
+  "initial_additional_near_rejected_centers_in_image": 0,
+  "initial_focus_distance": 0.30060386550431534,
+  "coordinate_frame": "Unchanged normalized COLMAP/Kai world frame",
+  "geometry_transform": "identity",
+  "sampling": false,
+  "lod": false,
+  "camera": {
+    "name": "01-08_07_30_IMG_6600.JPG",
+    "width": 1280,
+    "height": 847,
+    "K_4x4": [
+      [
+        1016.9478928843226,
+        0.0,
+        640.0,
+        0.0
+      ],
+      [
+        0.0,
+        1017.5311897374406,
+        423.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K_3x3": [
+      [
+        1016.9478928843226,
+        0.0,
+        640.0
+      ],
+      [
+        0.0,
+        1017.5311897374406,
+        423.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "W2C": [
+      [
+        0.9096178141229408,
+        0.13270492956930674,
+        0.39368113226088064,
+        0.12023268345283729
+      ],
+      [
+        -0.26031955337427254,
+        0.9205737262575829,
+        0.29116618047989046,
+        0.24813722448790704
+      ],
+      [
+        -0.3237733194091553,
+        -0.36733284115667386,
+        0.8719159486134791,
+        0.6400791843839366
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "C2W": [
+      [
+        0.9096178141229403,
+        -0.2603195533742724,
+        -0.3237733194091551,
+        0.16246974295841007
+      ],
+      [
+        0.13270492956930666,
+        0.9205737262575828,
+        -0.3673328411566738,
+        -0.009261973794586556
+      ],
+      [
+        0.3936811322608804,
+        0.2911661804798903,
+        0.8719159486134788,
+        -0.6776777560853638
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "convention": "COLMAP/OpenCV x right, y down, z forward, row-major matrices",
+    "background_rgb": [
+      0.87,
+      0.87,
+      0.89
+    ],
+    "znear": 0.01,
+    "zfar": 100.0
+  },
+  "renderer": {
+    "library": "Spark",
+    "version": "2.4.0",
+    "three_version": "0.180.0",
+    "ext_splats": true,
+    "max_sh_degree": 3,
+    "enable_lod": false,
+    "sort_radial": false,
+    "pre_blur_amount": 0.3,
+    "blur_amount": 0,
+    "pixel_ratio": 1,
+    "output_color_space": "SRGBColorSpace",
+    "tone_mapping": "NoToneMapping",
+    "effective_center_near": 0.01,
+    "center_near_rule": "Reject OpenCV view depth <= 0.01, matching the CUDA in_frustum cutoff recorded for this model. WebGL uses native fx/fy/cx/cy and this center cutoff.",
+    "cuda_reference": {
+      "verified_benchmark_source": "/data2/Hairo/ElasticSubmap-GS/outputs/renderer_backends/nearclip_001/cuda_rasterizer/auxiliary.h",
+      "line": 154,
+      "condition": "p_view.z <= 0.01f",
+      "xy_center_test": "commented out",
+      "extension_sha256": "95adac4308278fc4e2b69c67898ac849154c75d1093045c49448946ab653df0d",
+      "manifest_sha256": "352251740246c47640387f8cd9f0c3066af302ef298a71544daba7a54d040898"
+    },
+    "clip_xy": 1000000,
+    "clip_xy_note": "Disable practical lateral center culling for this finite scene, matching CUDA's commented-out XY center test; viewport clips rasterized splats normally.",
+    "note": "Browser GPU packing/rasterization differs from the CUDA benchmark; interactive preview, not metric reproduction."
+  },
+  "source_provenance": "provenance.json",
+  "source_provenance_sha256": "0accf4f7c9516bd3062cb6a3bd7e29361519dde2d5c5390d890edb9f301cc971",
+  "calibration": {
+    "path": "color_alignment.json",
+    "sha256": "39de4224207d9c8770c8d5374be25fca04135cf51d9dc4ec9612d6cb656c3952"
+  },
+  "official_documentation": [
+    "https://sparkjs.dev/docs/splat-mesh/",
+    "https://sparkjs.dev/docs/spark-renderer/",
+    "https://sparkjs.dev/docs/ext-splats/",
+    "https://github.com/graphdeco-inria/diff-gaussian-rasterization/blob/main/cuda_rasterizer/auxiliary.h#L139"
+  ],
+  "chunk_encoding": "gzip",
+  "compressed_bytes": 181087285,
+  "model_chunks": [
+    "ours_gauge_aligned.ply.gz.part00",
+    "ours_gauge_aligned.ply.gz.part01",
+    "ours_gauge_aligned.ply.gz.part02",
+    "ours_gauge_aligned.ply.gz.part03",
+    "ours_gauge_aligned.ply.gz.part04"
+  ]
+}
