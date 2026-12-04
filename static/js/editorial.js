@@ -263,8 +263,8 @@
       activeKey = key;
       const sc = COMPLEMENTARY_SCENES[key];
       const wk = sc.weak;
-      baseImg.src = `${SHOWCASE}/${key}/Ours.png`;
-      leftImg.src = `${SHOWCASE}/${key}/${wk}.png`;
+      baseImg.src = `${SHOWCASE}/${key}/Ours.webp`;
+      leftImg.src = `${SHOWCASE}/${key}/${wk}.webp`;
       leftTag.textContent = `${sc.metrics[wk].label} · ${sc.metrics[wk].psnr.toFixed(2)} dB`;
       rightTag.textContent = `SLiM-GS · ${sc.metrics.Ours.psnr.toFixed(2)} dB`;
       footNote.innerHTML = `${sc.tag} · <code>+${(sc.metrics.Ours.psnr - sc.metrics[wk].psnr).toFixed(2)} dB</code>`;
@@ -302,8 +302,8 @@
 
     function updateLoupe() {
       const sc = COMPLEMENTARY_SCENES[scKey];
-      const uL = `${SHOWCASE}/${scKey}/${leftMethod}.png`;
-      const uR = `${SHOWCASE}/${scKey}/Ours.png`;
+      const uL = `${SHOWCASE}/${scKey}/${leftMethod}.webp`;
+      const uR = `${SHOWCASE}/${scKey}/Ours.webp`;
       const px = `${(focus.x * 100).toFixed(1)}% ${(focus.y * 100).toFixed(1)}%`;
       loupeL.style.backgroundImage = `url('${uL}')`;
       loupeL.style.backgroundSize = '320%';
@@ -318,8 +318,8 @@
       const sc = COMPLEMENTARY_SCENES[scKey];
       const mL = sc.metrics[leftMethod];
       const mO = sc.metrics.Ours;
-      baseImg.src = `${SHOWCASE}/${scKey}/Ours.png`;
-      leftImg.src = `${SHOWCASE}/${scKey}/${leftMethod}.png`;
+      baseImg.src = `${SHOWCASE}/${scKey}/Ours.webp`;
+      leftImg.src = `${SHOWCASE}/${scKey}/${leftMethod}.webp`;
       leftTag.textContent = mL.psnr !== null ? `${mL.label} · ${mL.psnr.toFixed(2)} dB` : mL.label;
       rightTag.textContent = `Ours (Fused) · ${mO.psnr.toFixed(2)} dB`;
 
@@ -349,10 +349,10 @@
         fig.className = 'film-tile' + (k === sc.weak ? ' degraded' : k === 'Ours' ? ' ours-tile' : '');
         const mk = sc.metrics[k];
         const badge = mk.psnr !== null ? `${mk.psnr.toFixed(2)} dB` : 'Ground Truth';
-        fig.innerHTML = `<img src="${SHOWCASE}/${scKey}/${k}.png" alt="${mk.label}" loading="lazy"><figcaption><b>${k === 'SubmapA' ? 'Submap A Only' : k === 'SubmapB' ? 'Submap B Only' : k === 'Ours' ? 'Ours (Fused)' : 'Real Photo'}</b><code>${badge}</code></figcaption>`;
+        fig.innerHTML = `<img src="${SHOWCASE}/${scKey}/${k}.webp" alt="${mk.label}" loading="lazy"><figcaption><b>${k === 'SubmapA' ? 'Submap A Only' : k === 'SubmapB' ? 'Submap B Only' : k === 'Ours' ? 'Ours (Fused)' : 'Real Photo'}</b><code>${badge}</code></figcaption>`;
         fig.addEventListener('click', () => {
           if (k !== 'Ours') { leftMethod = k; renderStudio(); }
-          else openLightbox(`${SHOWCASE}/${scKey}/Ours.png`, `${sc.label} · Ours (SLiM-GS)`);
+          else openLightbox(`${SHOWCASE}/${scKey}/Ours.webp`, `${sc.label} · Ours (SLiM-GS)`);
         });
         filmstrip.append(fig);
       }
@@ -530,30 +530,50 @@
     }
 
     let phase = 0;
+    let gaugeRaf = 0;
+    let gaugeVisible = false;
     function loop() {
-      if (playing) {
-        phase += 0.016;
-        tVal = 0.5 + 0.45 * Math.sin(phase);
-        slider.value = String(Math.round(tVal * 100));
-        tLabel.textContent = `t = ${tVal.toFixed(2)}`;
-      }
+      gaugeRaf = 0;
+      if (!gaugeVisible || !playing) return;
+      phase += 0.016;
+      tVal = 0.5 + 0.45 * Math.sin(phase);
+      slider.value = String(Math.round(tVal * 100));
+      tLabel.textContent = `t = ${tVal.toFixed(2)}`;
       draw();
-      requestAnimationFrame(loop);
+      gaugeRaf = requestAnimationFrame(loop);
+    }
+    function ensureLoop() {
+      draw();
+      if (gaugeVisible && playing && !gaugeRaf) {
+        gaugeRaf = requestAnimationFrame(loop);
+      }
     }
 
     slider.addEventListener('input', e => {
       playing = false; playBtn.textContent = '▶ Play';
       tVal = Number(e.target.value) / 100;
       tLabel.textContent = `t = ${tVal.toFixed(2)}`;
+      draw();
     });
     playBtn.addEventListener('click', () => {
       playing = !playing;
       playBtn.textContent = playing ? '❚❚ Pause' : '▶ Play';
+      ensureLoop();
     });
     document.querySelectorAll('[data-gauge-mode]').forEach(b =>
-      b.addEventListener('click', () => { mode = b.dataset.gaugeMode; updateStats(); }));
+      b.addEventListener('click', () => { mode = b.dataset.gaugeMode; updateStats(); draw(); }));
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(obs => {
+        gaugeVisible = obs.some(o => o.isIntersecting);
+        if (gaugeVisible) ensureLoop();
+        else if (gaugeRaf) { cancelAnimationFrame(gaugeRaf); gaugeRaf = 0; }
+      }, { threshold: 0.05 }).observe(cvs);
+    } else {
+      gaugeVisible = true;
+    }
     updateStats();
-    loop();
+    draw();
   }
 
   /* ==================== 6. PARETO FRONTIER SVG & INTERACTIVE TABLES ==================== */
@@ -939,7 +959,16 @@
       }
     }
 
+    function ensureVideoSources() {
+      entries.forEach(e => {
+        if (!e.video.getAttribute('src') && e.video.dataset.src) {
+          e.video.src = e.video.dataset.src;
+        }
+      });
+    }
+
     async function startPlayback(fromStart = false) {
+      ensureVideoSources();
       if (fromStart) resetPositions();
       applyPlaybackRates();
       isPlaying = true;
@@ -979,7 +1008,7 @@
         return `
         <article class="vid-card ${cardCls}" data-card-id="${c.id}">
           <div class="vid-stage">
-            <video src="${base}/${c.file}" muted loop playsinline preload="auto"></video>
+            <video data-src="${base}/${c.file}" muted loop playsinline preload="none"></video>
             <canvas class="cadence-canvas" aria-hidden="true"></canvas>
             <div class="hud-top">
               <span class="hud-pill" data-hud-left>LAP 1 · 0%</span>
@@ -1098,8 +1127,8 @@
     const AG_DIR = 'static/images/yixian_airground';
     const STORIES = {
       entry_recovery: {
-        leftImg:  `${AG_DIR}/ground_0026/aerial.png`,
-        rightImg: `${AG_DIR}/ground_0026/v9.png`,
+        leftImg:  `${AG_DIR}/ground_0026/aerial.webp`,
+        rightImg: `${AG_DIR}/ground_0026/v9.webp`,
         leftTag:  'Drone Only · 13.53 dB',
         rightTag: 'SLiM-GS (50%) · 24.30 dB',
         leftCap:  'Drone Only (Foggy)',
@@ -1110,8 +1139,8 @@
         deltaSub: 'Entry Arch ROI (11.05 → 24.03 dB) · 553 FPS'
       },
       aerial_clean: {
-        leftImg:  `${AG_DIR}/air_000017/concat.png`,
-        rightImg: `${AG_DIR}/air_000017/v9.png`,
+        leftImg:  `${AG_DIR}/air_000017/concat.webp`,
+        rightImg: `${AG_DIR}/air_000017/v9.webp`,
         leftTag:  'Direct Concat (2×) · 13.53 dB',
         rightTag: 'SLiM-GS (50%) · 24.09 dB',
         leftCap:  'Concat (2×, Floaters)',
@@ -1122,8 +1151,8 @@
         deltaSub: 'Aerial Overview · 2.62× faster than Concat'
       },
       lighting_shift: {
-        leftImg:  `${AG_DIR}/lighting_demo/0026_aerial_exp.png`,
-        rightImg: `${AG_DIR}/lighting_demo/0026_ground_exp.png`,
+        leftImg:  `${AG_DIR}/lighting_demo/0026_aerial_exp.webp`,
+        rightImg: `${AG_DIR}/lighting_demo/0026_ground_exp.webp`,
         leftTag:  'Jan Cold Daylight (Drone Exp.)',
         rightTag: 'Dec Golden Sunset (360 Exp.)',
         leftCap:  'Jan Cold Daylight',

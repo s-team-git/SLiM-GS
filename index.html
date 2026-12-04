@@ -4,13 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SLiM-GS · Sharp and Lightweight Fusion of Multi-Temporal 3D Gaussian Submaps</title>
-  <meta name="description" content="SLiM-GS merges independently trained multi-temporal 3D Gaussian submaps into one sharp, lightweight canonical model, sweeping rank 1 across 5 NeRF-OSR scenes.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/editorial.css?v=20261203a">
+  <meta name="description" content="SLiM-GS merges independently trained multi-temporal 3D Gaussian submaps into one sharp, lightweight canonical model, sweeping rank 1 across 5 NeRF-OSR scenes.">  <link rel="stylesheet" href="static/css/editorial.css?v=20261204a">
   <script type="importmap">{"imports":{"three":"./static/vendor/three-0.180.0/three.module.js","three/addons/":"./static/vendor/three-0.180.0/addons/"}}</script>
-  <script defer src="static/js/editorial.js?v=20261203a"></script>
+  <script defer src="static/js/editorial.js?v=20261204a"></script>
 </head>
 <body>
 
@@ -64,9 +60,9 @@
             </div>
           </div>
           <div class="optic-wipe">
-            <img id="hero-base-img" src="static/images/v10_showcase/europa_B0/Ours.png" alt="SLiM-GS Fused">
+            <img id="hero-base-img" src="static/images/v10_showcase/europa_B0/Ours.webp" alt="SLiM-GS Fused" fetchpriority="high" decoding="async">
             <div class="wipe-left" id="hero-wipe-left">
-              <img id="hero-left-img" src="static/images/v10_showcase/europa_B0/SubmapA.png" alt="Degraded Submap">
+              <img id="hero-left-img" src="static/images/v10_showcase/europa_B0/SubmapA.webp" alt="Degraded Submap" fetchpriority="high" decoding="async">
             </div>
             <span class="optic-tag left" id="hero-left-tag">Submap A · 8.83 dB</span>
             <span class="optic-tag right" id="hero-right-tag">SLiM-GS · 19.46 dB</span>
@@ -139,9 +135,9 @@
 
         <div class="studio-stage-wrap">
           <div class="optic-wipe studio-optic" id="studio-optic">
-            <img id="studio-base" src="static/images/v10_showcase/europa_B0/Ours.png" alt="SLiM-GS">
+            <img id="studio-base" src="static/images/v10_showcase/europa_B0/Ours.webp" alt="SLiM-GS" loading="lazy" decoding="async">
             <div class="wipe-left" id="studio-wipe-left">
-              <img id="studio-left" src="static/images/v10_showcase/europa_B0/SubmapA.png" alt="Compared method">
+              <img id="studio-left" src="static/images/v10_showcase/europa_B0/SubmapA.webp" alt="Compared method" loading="lazy" decoding="async">
             </div>
             <span class="optic-tag left" id="studio-left-tag">Submap A</span>
             <span class="optic-tag right" id="studio-right-tag">SLiM-GS</span>
@@ -194,8 +190,8 @@
         </div>
       </div>
 
-      <figure class="arch-showcase" data-lightbox="static/images/v10_showcase/fig_pipeline.png?v=20261130f" data-lightbox-title="Fig. 1 · SLiM-GS Pipeline Architecture">
-        <img src="static/images/v10_showcase/fig_pipeline.png?v=20261130f" alt="SLiM-GS Architecture Diagram">
+      <figure class="arch-showcase" data-lightbox="static/images/v10_showcase/fig_pipeline.webp?v=20261130f" data-lightbox-title="Fig. 1 · SLiM-GS Pipeline Architecture">
+        <img src="static/images/v10_showcase/fig_pipeline.webp?v=20261130f" alt="SLiM-GS Architecture Diagram" loading="lazy" decoding="async">
         <figcaption class="arch-cap">
           <span><strong>Fig. 1 · SLiM-GS Overview.</strong> Leak-free scoring → exact O(3)→V₄ merging &amp; budget cut → exposure-decoupled tile-safe refinement.</span>
           <span style="font-family: var(--font-mono); color: var(--accent);">Click to inspect full resolution ↗</span>
@@ -394,9 +390,9 @@
 
         <div class="ag-hero-stage">
           <div class="optic-wipe ag-hero-optic" id="ag-hero-optic">
-            <img id="ag-base-img" src="static/images/yixian_airground/ground_0026/v9.png" alt="SLiM-GS Air-Ground">
+            <img id="ag-base-img" src="static/images/yixian_airground/ground_0026/v9.webp" alt="SLiM-GS Air-Ground" loading="lazy" decoding="async">
             <div class="wipe-left" id="ag-wipe-left">
-              <img id="ag-left-img" src="static/images/yixian_airground/ground_0026/aerial.png" alt="Compared Air-Ground input">
+              <img id="ag-left-img" src="static/images/yixian_airground/ground_0026/aerial.webp" alt="Compared Air-Ground input" loading="lazy" decoding="async">
             </div>
             <span class="optic-tag left" id="ag-left-tag">Drone Only · 13.53 dB</span>
             <span class="optic-tag right" id="ag-right-tag">SLiM-GS (50%) · 24.30 dB</span>
@@ -430,11 +426,11 @@
 
             <div class="ag-mini-sources">
               <div class="ag-src-chip">
-                <img src="static/images/yixian_airground/capture_aerial.webp" alt="Drone input">
+                <img src="static/images/yixian_airground/capture_aerial.webp" alt="Drone input" loading="lazy" decoding="async">
                 <div><strong>Jan Drone</strong><span>290k · Cold Sun</span></div>
               </div>
               <div class="ag-src-chip">
-                <img src="static/images/yixian_airground/capture_ground.webp" alt="Insta360 input">
+                <img src="static/images/yixian_airground/capture_ground.webp" alt="Insta360 input" loading="lazy" decoding="async">
                 <div><strong>Dec Insta360</strong><span>302k · Sunset</span></div>
               </div>
             </div>
@@ -456,14 +452,14 @@
       <div class="ag-video-pair ag-video-wide">
         <figure class="ag-vid-box">
           <div class="ag-vid-wrap">
-            <video id="ag-vid-aerial" src="static/videos/yixian_airground/aerial_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="auto"></video>
+            <video id="ag-vid-aerial" src="static/videos/yixian_airground/aerial_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="none"></video>
             <span class="hud-pill slow-pill ag-vid-badge">Drone Only · 13.30 dB · 351 FPS</span>
           </div>
           <figcaption><span>Drone Aerial Submap Only (290k)</span><code>Severe ground-level fog &amp; washed stonework</code></figcaption>
         </figure>
         <figure class="ag-vid-box ours-ag-vid">
           <div class="ag-vid-wrap">
-            <video id="ag-vid-ours" src="static/videos/yixian_airground/v9_exposure_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="auto"></video>
+            <video id="ag-vid-ours" src="static/videos/yixian_airground/v9_exposure_tour.mp4" poster="static/videos/yixian_airground/poster.jpg" muted loop playsinline preload="none"></video>
             <span class="hud-pill ours-pill ag-vid-badge">SLiM-GS (Ours) · 24.47 dB · 553 FPS</span>
           </div>
           <figcaption><span>SLiM-GS Air–Ground Fused (296k, 50% budget)</span><code>Crisp brick arches · 1.61× faster · lowest VRAM</code></figcaption>
@@ -480,28 +476,28 @@
       </div>
       <div class="ag-prog-grid">
         <figure class="ag-prog-card bad-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
-          <img src="static/images/yixian_airground/ground_0026/aerial.png" alt="Drone Only">
+          <img src="static/images/yixian_airground/ground_0026/aerial.webp" alt="Drone Only" loading="lazy" decoding="async">
           <figcaption>
             <div class="ag-prog-top"><strong>Drone Only</strong><code class="bad-num">11.05 dB ROI</code></div>
             <span>Heavy white fog hides entrance arches · 351 FPS</span>
           </figcaption>
         </figure>
         <figure class="ag-prog-card bad-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
-          <img src="static/images/yixian_airground/ground_0026/nanogs.png" alt="NanoGS">
+          <img src="static/images/yixian_airground/ground_0026/nanogs.webp" alt="NanoGS" loading="lazy" decoding="async">
           <figcaption>
             <div class="ag-prog-top"><strong>NanoGS (50%)</strong><code class="bad-num">12.44 dB ROI</code></div>
             <span>Training-free pruning fails to clear aerial fog · 500 FPS</span>
           </figcaption>
         </figure>
         <figure class="ag-prog-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
-          <img src="static/images/yixian_airground/ground_0026/light.png" alt="LightGaussian">
+          <img src="static/images/yixian_airground/ground_0026/light.webp" alt="LightGaussian" loading="lazy" decoding="async">
           <figcaption>
             <div class="ag-prog-top"><strong>LightGaussian (50%)</strong><code>22.36 dB ROI</code></div>
             <span>Softer arch edges · 344 FPS · 2,018 MiB VRAM</span>
           </figcaption>
         </figure>
         <figure class="ag-prog-card ours-prog-card" data-lightbox="static/images/yixian_airground/yixian_9method_ground_entry.jpg" data-lightbox-title="Yixian Hall · Complete 9-Method Ground Entry Comparison">
-          <img src="static/images/yixian_airground/ground_0026/v9.png" alt="SLiM-GS">
+          <img src="static/images/yixian_airground/ground_0026/v9.webp" alt="SLiM-GS" loading="lazy" decoding="async">
           <figcaption>
             <div class="ag-prog-top"><strong>SLiM-GS (Ours, 50%)</strong><code class="good-num">24.03 dB ROI</code></div>
             <span>Sharpest arches · <strong>553 FPS</strong> · <strong>1,436 MiB</strong> VRAM</span>
@@ -608,8 +604,8 @@
         </div>
       </div>
 
-      <figure class="full-fig-card" data-lightbox="static/images/v10_showcase/fig_complementary_baselines.jpg" data-lightbox-title="Fig. 2 · Complementary Submap Fusion vs. Budget-Matched Baselines">
-        <img src="static/images/v10_showcase/fig_complementary_baselines.jpg" alt="Unified 7-column Complementary Fusion Comparison">
+      <figure class="full-fig-card" data-lightbox="static/images/v10_showcase/fig_complementary_baselines.webp" data-lightbox-title="Fig. 2 · Complementary Submap Fusion vs. Budget-Matched Baselines">
+        <img src="static/images/v10_showcase/fig_complementary_baselines.webp" alt="Unified 7-column Complementary Fusion Comparison" loading="lazy" decoding="async">
         <figcaption class="arch-cap">
           <span><strong>Fig. 2 · Multi-Temporal Fusion vs. Baselines.</strong> Left: Submap A &amp; B inputs. Right: five 50%-budget fusion/compression methods.</span>
           <span style="font-family: var(--font-mono); color: var(--accent);">Click to zoom ↗</span>
